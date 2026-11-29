@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T08:56:34.641Z",
-  "runStartedAt": "2026-11-28T08:54:12.706Z",
-  "runFinishedAt": "2026-11-28T08:56:34.641Z",
+  "updatedAt": "2026-11-29T08:47:32.897Z",
+  "runStartedAt": "2026-11-29T08:44:25.505Z",
+  "runFinishedAt": "2026-11-29T08:47:32.897Z",
   "scope": "all",
   "status": "success",
   "sources": [
@@ -11,8 +11,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版 FDA RSS 命中条目。",
       "status": "success",
-      "startedAt": "2026-11-28T08:54:12.715Z",
-      "finishedAt": "2026-11-28T08:54:12.867Z",
+      "startedAt": "2026-11-29T08:44:25.514Z",
+      "finishedAt": "2026-11-29T08:44:25.649Z",
       "count": 0
     },
     {
@@ -21,8 +21,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版 PubMed 文献信息流。",
       "status": "success",
-      "startedAt": "2026-11-28T08:54:12.715Z",
-      "finishedAt": "2026-11-28T08:54:13.669Z",
+      "startedAt": "2026-11-29T08:44:25.514Z",
+      "finishedAt": "2026-11-29T08:44:26.642Z",
       "count": 16
     },
     {
@@ -31,9 +31,9 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版近 7 天研究摘要。",
       "status": "success",
-      "startedAt": "2026-11-28T08:54:14.068Z",
-      "finishedAt": "2026-11-28T08:56:03.594Z",
-      "count": 20
+      "startedAt": "2026-11-29T08:44:27.043Z",
+      "finishedAt": "2026-11-29T08:47:03.169Z",
+      "count": 25
     },
     {
       "name": "china-research",
@@ -41,8 +41,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版中国研究列表。",
       "status": "success",
-      "startedAt": "2026-11-28T08:56:03.995Z",
-      "finishedAt": "2026-11-28T08:56:06.900Z",
+      "startedAt": "2026-11-29T08:47:03.570Z",
+      "finishedAt": "2026-11-29T08:47:06.260Z",
       "count": 100
     },
     {
@@ -51,8 +51,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版华山 MG 团队论文列表。",
       "status": "success",
-      "startedAt": "2026-11-28T08:56:07.301Z",
-      "finishedAt": "2026-11-28T08:56:34.517Z",
+      "startedAt": "2026-11-29T08:47:06.660Z",
+      "finishedAt": "2026-11-29T08:47:32.666Z",
       "count": 109
     },
     {
@@ -61,8 +61,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版临床试验雷达。",
       "status": "success",
-      "startedAt": "2026-11-28T08:56:34.518Z",
-      "finishedAt": "2026-11-28T08:56:34.628Z",
+      "startedAt": "2026-11-29T08:47:32.666Z",
+      "finishedAt": "2026-11-29T08:47:32.881Z",
       "count": 30
     }
   ],
@@ -74,7 +74,7 @@
     },
     {
       "file": "data/latest-research.json",
-      "count": 21,
+      "count": 26,
       "status": "success"
     },
     {
