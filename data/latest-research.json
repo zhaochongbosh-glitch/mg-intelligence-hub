@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T02:03:23.705Z",
+  "updatedAt": "2026-12-05T09:04:08.997Z",
   "windowHours": 168,
   "windowDays": 7,
   "translationStatus": "translated",
@@ -7,7 +7,7 @@
     "sourceType": "PubMed",
     "evidenceLevel": "文献摘要",
     "reviewStatus": "自动更新",
-    "lastChecked": "2026-12-04",
+    "lastChecked": "2026-12-05",
     "reviewNote": "中文摘要为阅读辅助，不能替代英文摘要、全文和同行评议结论。"
   },
   "updatePolicy": {
@@ -17,6 +17,121 @@
   },
   "scopeNote": "展示 PubMed 过去 7 天内新上线或更新的重症肌无力研究。配置 OPENAI_API_KEY 后，自动生成中文摘要。",
   "items": [
+    {
+      "id": "latest-43136160",
+      "pmid": "43136160",
+      "title": "Complement C5 inhibitors in generalized myasthenia gravis: a network meta-analysis and number needed to treat analysis from the Japanese healthcare perspective.",
+      "journal": "Journal of comparative effectiveness research",
+      "authors": "Mieko Ogino, Akiyuki Uzawa, Koichi Shiraishi, Eiko Yamamura, Kazuhiko Tawara, Hicham Benhaddi",
+      "date": "2026-12-04",
+      "indexedAt": "2026-12-04",
+      "issn": "2042-6313",
+      "eissn": "2042-6313",
+      "abstract": "Aim: This study compares efficacy, number needed to treat (NNT) and cost per improved outcome (CPIO) of complement C5 inhibitors (zilucoplan, eculizumab, ravulizumab) for generalized myasthenia gravis (gMG) treatment from the Japanese healthcare perspective. Materials & methods: A systematic literature review was conducted to identify relevant studies. Following feasibility assessment, a Bayesian network meta-analysis (NMA) was conducted. Outcomes included changes from baseline (CFB) in MG-Activities of Daily Living (MG-ADL), MG Composite (MGC), Quantitative MG (QMG), 15-item MG Quality of Life (MG-QoL15r) scores, and MG-ADL and QMG responders. CPIO was calculated in million Japanese Yen (¥), by multiplying NNT by annual drug cost. Results: Three Phase III trials were identified by the literature review; RAISE (zilucoplan), REGAIN (eculizumab) and CHAMPION MG (ravulizumab). In the NMA, each intervention demonstrated superior efficacy versus placebo across all outcomes where assessment was feasible, aside from ravulizumab for MG-QoL15r. Numerical differences in estimated NNT were observed across treatments and outcomes, with overlapping credible intervals and no statistically significant superiority of any active treatment over another. Zilucoplan was associated with numerically lower CPIO values across all outcomes under Japanese cost assumptions (zilucoplan vs eculizumab vs ravulizumab); CFB in MG-ADL (¥16.4 m vs ¥33.7 m vs ¥27.8 m, respectively), CFB in MGC (¥10.7 m vs ¥19.3 m vs N/A, respectively), CFB in QMG (¥11.7 m vs ¥21.4 m vs ¥23.6 m, respectively), CFB in MG-QoL15r (¥13.8 m vs N/A vs ¥27.8 m, respectively), MG-ADL responders (¥139.6 m vs ¥351.9 m vs ¥224.5 m, respectively), QMG responders (¥203.5 m vs ¥289.6 m vs ¥217.1 m, respectively). Conclusion: Numerical differences in NNT and CPIO estimates were observed across treatments; however, the current analysis did not demonstrate statistically significant superiority of any treatment over another. These findings should be interpreted descriptively and in light of the uncertainty associated with indirect comparisons. What was the aim of this research? The study compared three newer medicines used to treat myasthenia gravis, a condition that causes muscle weakness. The medicines were zilucoplan, eculizumab and ravulizumab. All three work by protecting muscles from damage caused by the disease. As no study had yet directly compared these medicines, we used existing study results to compare how well each medicine performed and how much benefit patients received for the cost, from a Japanese healthcare perspective. How was the research carried out? Three studies were identified where each medicine was compared with placebo (a treatment with no active medicine). A statistical method was used to indirectly compare the results from these studies. We also determined how many patients needed to be treated to achieve one additional point of improvement, compared with placebo. The cost of achieving this benefit was calculated in Japanese Yen. What were the results? All three medicines helped patients feel better and improved their muscle strength compared with placebo, where results could be measured. The number of patients that needed to be treated to achieve a benefit compared with placebo was lowest for zilucoplan and eculizumab. In this study, zilucoplan appeared to give the most benefit from a cost-perspective, based on medicine prices in Japan. What do the results of the study mean? Zilucoplan may be a useful treatment option in Japan for myasthenia gravis, as it worked well and may offer better value from a cost perspective. As the medicines were not compared directly, cost is only one of several factors to consider.",
+      "zhSummary": "本研究通过系统文献回顾并采用贝叶斯网络Meta分析，比较了在日本医疗视角下，三种补体C5抑制剂（zilucoplan、eculizumab、ravulizumab）治疗广义型重症肌无力的疗效、需治疗人数（NNT）及每改善患者费用（CPIO）。结果显示，三药均优于安慰剂，有不同数值上的NNT和CPIO，但无统计学显著差异。Zilucoplan在日本成本假设下显示较低的CPIO，提示成本效益优势。该结论依据间接对比结果，存在不确定性，需要审慎解读。",
+      "keyPoints": [
+        "三种补体C5抑制剂均改善广义型重症肌无力患者的功能和生活质量。",
+        "网络Meta分析未发现药物间显著优劣差异。",
+        "Zilucoplan在日本价格体系下显示较低的治疗成本。",
+        "研究基于间接比较，结果需谨慎解读。"
+      ],
+      "intelligence": {
+        "studyType": "系统综述和网络Meta分析",
+        "population": "广义型重症肌无力患者",
+        "keyFinding": "所有治疗均优于安慰剂，NNT和CPIO数值存在差异但无统计学显著优势，zilucoplan成本相对较低",
+        "clinicalImplication": "为日本广义型重症肌无力补体C5抑制剂治疗策略提供参考，提示zilucoplan或具成本效益优势，需结合更多证据整体评估",
+        "reviewFocus": "重点关注网络Meta分析方法、主要功能及生活质量终点、NNT和成本效益评价、研究间接比较的局限性"
+      },
+      "translationStatus": "translated",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136160/",
+      "trust": {
+        "sourceType": "PubMed",
+        "evidenceLevel": "文献摘要",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-05",
+        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
+      },
+      "tags": [
+        "latest",
+        "PubMed",
+        "免疫机制"
+      ]
+    },
+    {
+      "id": "latest-43136410",
+      "pmid": "43136410",
+      "title": "Abstract Supplement: Basic Science and Pathogenesis.",
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "authors": "Mohamed I Mohamed, Rana Sameh, Dana Farghaly, Basmalla Ashraf, Nadeen Hossam Mahmoud, Bishoy Kamel",
+      "date": "2026-12-01",
+      "indexedAt": "2026-12-04",
+      "issn": "1552-5279",
+      "eissn": "1552-5279",
+      "abstract": "Evidence regarding the independent risk of dementia associated with immune-mediated neurological conditions (IMNCs) is inconsistent. In light of ongoing debate over Alzheimer's disease pathogenesis and the proposed autoimmune-autoinflammatory hypothesis, this study aims to provide disease-specific insights into the associations between IMNCs and distinct dementia subtypes. We performed a PRISMA-compliant meta-analysis with prospective PROSPERO registration (CRD420251031380). PubMed, Scopus, and Web of Science were searched from inception to December 18, 2025, using MeSH terms with expert librarian support. Most fully adjusted risk ratios (RRs) for ICD-coded dementia outcomes were pooled, with odds and hazard ratios converted to RRs using established methods when required. Random-effects meta-analyses using restricted maximum likelihood estimation with Hartung-Knapp adjustment were applied. Twenty-five studies were included (4.2 million individuals with any immune-mediated condition and 29.6 million controls) from 23,129 references. IMNCs were associated with a 40% increased risk of all-cause dementia after outlier removal (aRR 1.40, 95% CI, 1.22-1.60). Alzheimer's disease risk was modestly increased, whereas vascular dementia was not. Multiple sclerosis showed a substantial increase in all-cause dementia risk - particularly among females - without corresponding increases in Alzheimer's or vascular dementia. Neuromyelitis optica was consistently associated with higher dementia risk, while myasthenia gravis, Guillain-Barré syndrome, and myositis showed no significant associations. Mendelian randomization and neuropathological evidence did not support a genetically driven or β-amyloid-mediated mechanism. The association between IMNCs and dementia risk is heterogeneous and disease-dependent. Although an increased risk of all-cause dementia was observed, associations with specific dementia subtypes varied across conditions, and genetic and neuropathological evidence did not support a causal autoimmune or β-amyloid-driven mechanism. These findings highlight the importance of cautious interpretation and emphasize the need for condition-specific investigations.",
+      "zhSummary": "该研究通过纳入25项队列研究，汇总分析了免疫介导的神经疾病（IMNCs）与不同痴呆亚型风险的关联。基于423万患者与近2960万对照的数据，采用随机效应模型评估，发现IMNCs整体与全因痴呆风险增加40%相关。不同疾病间风险差异明显，多发性硬化症与视神经脊髓炎风险较高，肌无力等与痴呆关联不显著。遗传学和神经病理学证据未支持自体免疫或β-淀粉样蛋白介导的因果机制，提示该关联具异质性，需条件特异性进一步研究。研究强调解读时应谨慎，避免概括性结论。",
+      "keyPoints": [
+        "免疫介导神经病与全因痴呆风险增加40%相关",
+        "阿尔茨海默病风险轻微升高，血管性痴呆无显著相关",
+        "多发性硬化症特别是女性痴呆风险显著增加",
+        "肌无力、格林-巴利综合征与肌炎无明显痴呆关联"
+      ],
+      "intelligence": {
+        "studyType": "系统综述/Meta分析",
+        "population": "免疫介导神经疾病患者及对照群体",
+        "keyFinding": "免疫介导神经病整体增加全因痴呆风险，但与特定痴呆亚型关联差异较大且缺乏遗传与神经病理支持的因果机制",
+        "clinicalImplication": "研究非重症肌无力为核心，但提示MG患者痴呆风险不显著，临床需结合具体疾病特点评估痴呆风险",
+        "reviewFocus": "关注痴呆亚型风险差异、疾病特异性分析及遗传和病理证据对因果推断的支持"
+      },
+      "translationStatus": "translated",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136410/",
+      "trust": {
+        "sourceType": "PubMed",
+        "evidenceLevel": "文献摘要",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-05",
+        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
+      },
+      "tags": [
+        "latest",
+        "PubMed",
+        "免疫机制"
+      ]
+    },
+    {
+      "id": "latest-43136048",
+      "pmid": "43136048",
+      "title": "Myasthenia Gravis-Like Symptoms Following a Manic Episode in Bipolar Disorder: A Rare Case Related to Autoimmunity.",
+      "journal": "Bipolar disorders",
+      "authors": "Öykü Tunçözgür, Nazan Dolapoğlu",
+      "date": "2026-12-01",
+      "indexedAt": "2026-12-04",
+      "issn": "1399-5618",
+      "eissn": "1399-5618",
+      "abstract": "",
+      "zhSummary": "PubMed 记录暂未提供摘要。请打开原文查看全文或出版商页面。",
+      "keyPoints": [],
+      "intelligence": {
+        "studyType": "PubMed 记录无摘要",
+        "population": "",
+        "keyFinding": "",
+        "clinicalImplication": "",
+        "reviewFocus": "打开 PubMed 原文或出版商页面，确认题目、文章类型和全文内容。"
+      },
+      "translationStatus": "no-abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136048/",
+      "trust": {
+        "sourceType": "PubMed",
+        "evidenceLevel": "文献摘要",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-05",
+        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
+      },
+      "tags": [
+        "latest",
+        "PubMed",
+        "免疫机制"
+      ]
+    },
     {
       "id": "latest-43131495",
       "pmid": "43131495",
@@ -28,19 +143,19 @@
       "issn": "2163-0933",
       "eissn": "2163-0933",
       "abstract": "Juvenile myasthenia gravis (JMG) is a rare autoimmune disorder of the neuromuscular junction with distinct clinical, diagnostic, and therapeutic considerations compared with adult-onset myasthenia gravis. Limited high-quality pediatric evidence and available treatment options contribute to differences in clinical practice. This consensus guideline provides evidence-informed recommendations for management of children and adolescents with JMG. The European Reference Network for Rare Neuromuscular Disorders (EURO-NMD) Neuromuscular Junction Group convened an international panel of 14 experts in juvenile myasthenia gravis (JMG) and 1 patient representative. The panel selected 9 key topics. An initial systematic review was commissioned externally, following the European Academy of Neurology process. A narrative review, written by members of the panel, complemented the systematic review because of paucity of high-level evidence. The cochairs, methodologist, and 2-3 panellists developed guidance statements for each topic; these were revised based on full-panel input before the first round of voting. The RAND Corporation and the University of California, Los Angeles, Appropriateness Method was used for consensus. Up to 4 rounds of anonymous voting per statement were conducted using an online platform (Welphi), with modifications between rounds based on panel votes and feedback. Statements that obtained agreement as appropriate were accepted. The systematic review results were studies of low evidence or very low evidence. Consensus statements were developed for the following topics: neonatal MG, ocular JMG, JMG associated with muscle-specific kinase antibodies, symptomatic and immunosuppressive treatments, IV immunoglobulin and plasma exchange, management of impending and manifest myasthenic crisis, thymectomy, psychological impact of JMG, exercise in JMG, and new targeted therapies. This European consensus guidance, developed by MG clinicians and patient representative, represents the first step in establishing standards for the management of JMG. It will be updated as newer treatments are approved, and treatment algorithms evolve.",
-      "zhSummary": "该共识指南针对儿童及青少年重症肌无力（JMG）制定证据指导性建议。由欧洲罕见神经肌肉疾病网络（EURO-NMD）专家组通过系统综述和叙述性综述，结合专家多轮匿名投票形成共识。主要涵盖新生儿MG、眼肌型JMG、抗肌肉特异性激酶抗体相关JMG、治疗方案、危象管理、胸腺切除、心理影响、运动以及新靶向疗法。鉴于高质量儿童证据不足，相关建议基于低水平证据与专家意见。该指南为JMG管理建立起欧洲首个标准框架，未来将随新疗法及算法更新完善。",
+      "zhSummary": "本共识指南针对新生儿及青少年重症肌无力（JMG）提供循证管理建议。由欧洲罕见神经肌肉疾病参考网络组织国际专家小组，结合系统综述与叙述性综述，采用RAND-UCLA方法经过多轮匿名投票达成共识。研究证据多为低或极低质量，内容涵盖JMG多种亚型、治疗选择及心理支持等共9个主题。该指南是JMG管理标准建立的初步步骤，未来将根据新疗法及治疗进展不断更新。",
       "keyPoints": [
-        "JMG与成人MG临床表现、诊断治疗存在差异",
-        "系统综述显示相关证据多为低质量或极低质量",
-        "制定了涵盖9个关键临床管理领域的共识建议",
-        "该欧洲指南为儿童JMG管理提供首个证据指导标准"
+        "JMG为神经肌肉连接罕见自身免疫病，儿童与成人表现和治疗不同",
+        "指南基于系统综述和专家意见，通过多轮匿名投票形成共识",
+        "纳入9个关键主题，包括新生儿型、眼型、特异抗体相关及危机管理等",
+        "现有证据质量较低，指南强调渐进更新以适应新治疗方案"
       ],
       "intelligence": {
-        "studyType": "系统综述结合专家共识制定",
-        "population": "儿童及青少年重症肌无力患者",
-        "keyFinding": "多数相关临床证据等级较低，共识涵盖新生儿MG、眼肌型、抗MuSK抗体相关类型及多种治疗和管理策略",
-        "clinicalImplication": "为JMG临床诊疗提供基于现有证据和专家经验的指导，促进管理标准化，预计将随新疗法获批持续更新",
-        "reviewFocus": "全文包括系统和叙述综述，重点在JMG不同临床亚型及治疗管理，包括危象和心理影响等"
+        "studyType": "共识指南，结合系统综述和叙述性综述",
+        "population": "新生儿及青少年重症肌无力患者",
+        "keyFinding": "专家小组基于低质量证据制定了涉及多亚型JMG及治疗方法的管理共识",
+        "clinicalImplication": "该指南为欧洲范围内JMG管理提供标准化、循证指导，辅助临床决策和规范化治疗",
+        "reviewFocus": "重点关注指南制定过程、证据来源与质量、多轮专家投票及涵盖的临床管理主题"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43131495/",
@@ -48,7 +163,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -68,19 +183,19 @@
       "issn": "1744-5132",
       "eissn": "1744-5132",
       "abstract": "Thyroid eye disease (TED) and ocular myasthenia gravis (OMG) can coexist and produce overlapping diplopia and ocular motility abnormalities. TED typically causes mechanically restrictive strabismus related to extraocular muscle (EOM) enlargement or fibrosis, whereas OMG produces variable, fatigable neuromuscular weakness. This review evaluates ocular motility and orbital imaging findings in concurrent TED and myasthenia gravis (MG)/OMG and proposes motility-imaging discordance as a diagnostic red flag for coexisting OMG. A focused evidence synthesis was conducted using PubMed-indexed records and web-assisted citation chaining through 1 September 2026. Original human reports describing concurrent TED and MG/OMG with clinically interpretable ocular motility, alignment, eyelid, orbital imaging, or MG diagnostic findings were included. Given the rarity of overlap disease and heterogeneity of the available evidence, findings from cohorts, case series, and informative case reports were synthesized by recurring diagnostic themes without quantitative pooling. Concurrent TED and MG/OMG was uncommon but clinically recognizable. The largest TED-based cohort identified MG in 15 of 6,576 patients with TED (0.23%), including 12 with isolated OMG (0.18%); ptosis occurred in 60.0%, vertical strabismus in 53.3%, exotropia in 40.0%, and MRI evidence of EOM inflammation in 73.3%. Across studies, variable or fatigable ptosis, changing or atypical ocular alignment, and ocular motor deficits disproportionate to TED severity were recurring findings. The most informative signal was discordance between the direction, severity, or temporal variability of ocular motility impairment and the anatomical distribution of EOM disease on orbital imaging. Dynamic sustained-gaze testing may provide a quantitative measure of physiological discordance. Serologic and electrophysiologic testing can help adjudicate suspected overlap disease but should be interpreted in conjunction with the clinical and imaging phenotype. EOM enlargement confirms orbital involvement but does not establish that every component of ocular motor dysfunction is mechanically restrictive. Motility-imaging discordance should therefore prompt evaluation for coexisting OMG rather than serve as a diagnostic criterion itself. A provisional, hypothesis-generating three-level concordance framework may facilitate structured clinical assessment and targeted neuromuscular testing; its incremental value beyond ptosis, fatigability, and other established clinical clues has not been demonstrated. Prospective studies incorporating standardized orthoptic measurements, dynamic testing, orbital imaging, serology, and electrophysiology are needed to validate this approach.",
-      "zhSummary": "本综述汇总了多个文献报道，评估甲状腺眼病（TED）与重症肌无力（MG）或眼肌型重症肌无力（OMG）共存时的眼球运动和眼眶影像特征。研究发现TED与OMG罕见共存，但可通过运动-影像不一致性提示OMG存在。该不一致表现为眼球运动受限的方向、严重程度或时间变化与眼肌受累影像范围不符。研究样本包括一个大队列及多例具有临床解读的病例报告。研究强调影像中眼肌肿大并非所有运动障碍均因机械受限，运动-影像不一致应促使进一步 OMG 评估。鉴于证据少且异质，结果为假设性框架，需前瞻研究进一步验证。",
+      "zhSummary": "本综述评估了甲状腺眼病（TED）与重症肌无力（MG）/眼肌型重症肌无力（OMG）共存时的眼球运动和眼眶影像表现，提出眼球运动与影像不一致作为诊断联合OMG的警示信号。通过系统检索和引用追踪，整合了涉及两病共存的临床报告。结果显示，TED与OMG共存虽罕见，但可识别，MG发病率约0.23%，共同表现包括眼睑下垂、垂直斜视及EOM炎症。发现眼球运动障碍与眼肌影像异常不匹配时，应考虑OMG合并可能。提出的三层一致性框架有助临床评估，但需前瞻性研究验证。摘要证据有限，尚未明确诊断标准和长期价值。",
       "keyPoints": [
-        "TED与OMG罕见但可共存，导致复视和运动异常重叠",
-        "运动-影像不一致为提示重复OMG的信号",
-        "影像显示眼肌肿大不意味着运动障碍全因机械限制",
-        "动态持续凝视测试有助定量评价运动-影像不一致"
+        "TED与OMG可共存，表现眼球运动和影像特征重叠",
+        "眼球运动障碍与眼肌影像不符提示可能合并OMG",
+        "MG在TED患者中发病率约0.23%，临床特征多样",
+        "提出三层一致性框架供临床评估使用，待进一步验证"
       ],
       "intelligence": {
         "studyType": "综述",
-        "population": "甲状腺眼病患者及合并重症肌无力/眼肌型重症肌无力患者",
-        "keyFinding": "在6576例TED患者中发现15例合并MG（0.23%），其中12例为OMG（0.18%）；运动-影像不一致为诊断共存OMG的重要提示",
-        "clinicalImplication": "运动与影像不一致应促使临床进一步检验OMG，辅助诊断并优化治疗策略，提示传统仅依赖影像诊断机械受限存在不足",
-        "reviewFocus": "聚焦临床运动表现与影像不一致的诊断价值，提出三层级协调框架以指导临床评估和神经肌肉检测"
+        "population": "患有甲状腺眼病且合并重症肌无力/眼肌型重症肌无力的患者",
+        "keyFinding": "眼球运动功能损害的方向、严重程度或时间变异与眼肌影像分布不符时，提示应排查合并OMG",
+        "clinicalImplication": "提示临床医生在TED患者出现眼球运动异常但影像未见对应损害时，应警惕合并OMG，进行针对性神经肌肉功能检测以辅助诊断",
+        "reviewFocus": "重点评估共存TED与MG/OMG时眼球运动与眼眶影像的诊断价值及结合血清和电生理检测的辅助作用"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43128187/",
@@ -88,13 +203,53 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
         "latest",
         "PubMed",
         "诊断与评估"
+      ]
+    },
+    {
+      "id": "latest-43131549",
+      "pmid": "43131549",
+      "title": "Assessment and management of myasthenia gravis in general practice.",
+      "journal": "Australian journal of general practice",
+      "authors": "Laurie McLaughlin, Gemma O'Leary, Brittany Wakefield, Rebecca Leung, Kristen Lefever, Stefan Blum",
+      "date": "2026-12-01",
+      "indexedAt": "2026-12-03",
+      "issn": "2208-7958",
+      "eissn": "2208-7958",
+      "abstract": "Myasthenia gravis (MG) is an autoimmune antibody-mediated condition targeting the neuromuscular junction resulting in fatigable skeletal muscle weakness. Diagnosis can be challenging because of the variability of clinical presentations, fluctuation of symptoms over time and complexity of diagnostic pathways. It is critical to recognise the condition as it is intrinsically very treatable. This review article provides updates on the key aspects of the clinical presentation, investigation and management of MG relevant to general practice. DISCUSSION: MG is a lifelong illness requiring complex immunotherapy regimens with associated pharmacovigilance necessitating partnership in chronic disease management between patients' general practitioners (GPs) and neurologists. With a recent expansion in treatment options, familiarity with targeted immunotherapies and their potential complications is essential for GPs caring for patients with MG.",
+      "zhSummary": "重症肌无力（MG）是一种自身免疫性抗体介导疾病，主要累及神经肌肉接头，表现为骨骼肌劳累性无力。其诊断具有挑战性，因临床表现多样、症状波动及诊断路径复杂。该综述针对全科医生，更新了MG的临床表现、诊断及管理要点，强调MG为可治疗疾病，贯穿患者终身管理中需全科医生和神经科医生合作，随着新型免疫治疗选择的增加，熟悉靶向治疗及其潜在并发症尤为重要。",
+      "keyPoints": [
+        "MG临床表现多样且症状波动，诊断较复杂。",
+        "MG为可治疗的自身免疫性 neuromuscular 疾病。",
+        "全科医生与神经科需合作管理患者免疫治疗。",
+        "需了解及监测新兴靶向免疫治疗相关并发症。"
+      ],
+      "intelligence": {
+        "studyType": "综述",
+        "population": "重症肌无力患者，全科临床管理场景",
+        "keyFinding": "MG诊断复杂但可有效治疗，需全科医生熟悉治疗方案及监测免疫治疗并发症。",
+        "clinicalImplication": "强调全科医生在MG长期管理中角色，尤其对新免疫疗法的认知与药物安全监测具有指导意义。",
+        "reviewFocus": "重点更新MG临床表现、诊断策略和管理方法，强调多学科合作和新型免疫治疗安全监测。"
+      },
+      "translationStatus": "translated",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131549/",
+      "trust": {
+        "sourceType": "PubMed",
+        "evidenceLevel": "文献摘要",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-05",
+        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
+      },
+      "tags": [
+        "latest",
+        "PubMed",
+        "综合研究"
       ]
     },
     {
@@ -108,19 +263,19 @@
       "issn": "1755-5949",
       "eissn": "1755-5949",
       "abstract": "Juvenile myasthenia gravis (JMG) is clinically heterogeneous. We investigated factors associated with time to minimal symptom expression (MSE). This retrospective cohort included 143 patients (51 prepubertal and 92 pubertal). MSE was defined as an MG-ADL score of 0 or 1. Cox regression assessed 24-month MSE achievement as the primary endpoint and 6-month achievement as a secondary endpoint. AChR-Ab analyses were restricted to 105 AChR-Ab-positive/MuSK-Ab-negative patients. MSE was achieved by 43.4% of patients within 6 months and 72.7% within 24 months, with no significant difference by age-based pubertal status. Baseline limb involvement was associated with a lower rate of 6-month MSE achievement (adjusted HR 0.293, 95% CI 0.095-0.898; p = 0.032), while higher baseline QMG score was associated with a lower rate of 24-month achievement (adjusted HR per point, 0.924, 95% CI 0.868-0.983; p = 0.012). In the AChR-Ab-positive subgroup, higher baseline AChR-Ab titer was associated with a lower rate of 24-month MSE achievement (adjusted HR, 0.965; 95% CI, 0.939-0.991; p = 0.009). Most patients achieved MSE within 24 months. Baseline limb involvement and disease severity were associated with time to MSE, while higher AChR-Ab titers were additionally associated with slower 24-month MSE achievement among AChR-Ab-positive/MuSK-Ab-negative patients.",
-      "zhSummary": "该回顾性队列研究纳入143例青春期前后不同年龄段的重症肌无力（JMG）患者，旨在探讨影响时间达到最小症状表达（MSE）的临床及血清学因素。MSE定义为MG-ADL评分0或1。结果显示，43.4%患者6个月内达到MSE，72.7%患者24个月内达到MSE，青春期状态无显著差异。基线肢体受累与6个月MSE达成率降低相关，基线疾病严重度（QMG评分）与24个月MSE达成率较低关联。AChR抗体滴度升高亦与24个月MSE达成率降低相关。研究侧重特定抗体阳性亚组，未提及治疗方案及安全性限制。",
+      "zhSummary": "本研究回顾性分析了143例少年重症肌无力（JMG）患者，探讨临床和血清学因素与达到最小症状表达（MSE）时间的关联。MSE定义为MG-ADL评分0或1。结果显示，43.4%患者在6个月内，72.7%患者在24个月内达到MSE，青春期状态无显著影响。基线肢体受累与6个月内MSE率降低相关，基线QMG评分较高与24个月内MSE率降低相关。在AChR抗体阳性亚组中，较高AChR抗体滴度与24个月内MSE率降低有关。研究未报告进一步限制。",
       "keyPoints": [
-        "143例JMG患者中72.7%于24个月内达成MSE。",
-        "基线肢体受累预示6个月内MSE达成率较低。",
-        "基线QMG评分与24个月MSE达成率负相关。",
-        "AChR抗体滴度升高与24个月MSE达成率降低相关。"
+        "43.4%患者6个月内达到最小症状表达",
+        "72.7%患者24个月内达到最小症状表达",
+        "基线肢体受累降低6个月内达标率",
+        "高AChR抗体滴度关联24个月内达标率降低"
       ],
       "intelligence": {
         "studyType": "回顾性队列研究",
-        "population": "青少年重症肌无力患者，分为青春期前后不同年龄组",
-        "keyFinding": "多数JMG患者24个月内可达到MSE，肢体受累、疾病严重度及抗体滴度与达成时间相关",
-        "clinicalImplication": "提示基线临床表现及AChR抗体水平可作为预测JMG缓解速度的潜在指标，有助于患者管理和预后评估",
-        "reviewFocus": "重点关注MSE终点设定、年龄分组及AChR抗体阳性亚组分析"
+        "population": "少年重症肌无力患者，分为青春期前和青春期组",
+        "keyFinding": "大部分JMG患者24个月内可达MSE，肢体受累、疾病严重度及AChR抗体滴度影响达标速度",
+        "clinicalImplication": "提示基线临床表现和抗体水平可能帮助评估JMG患者预后和管理策略",
+        "reviewFocus": "重点审查MSE定义、时效性终点、AChR阳性亚组分析及青春期分组影响"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43130095/",
@@ -128,7 +283,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -148,19 +303,19 @@
       "issn": "2168-8184",
       "eissn": "",
       "abstract": "Immune checkpoint inhibitor (ICI)-associated myocarditis is a serious immune-related adverse event with a variable clinical presentation and challenging management. We present a case of fulminant ICI-associated myocarditis complicated by complete heart block, decompensated heart failure, and cardiogenic shock, followed by neuromuscular toxicity with myasthenia gravis overlap. Our case highlights the clinical challenges of ICI myocarditis and a possible treatment strategy involving high-dose steroids and T-cell antimetabolites.",
-      "zhSummary": "该摘要报告了一例由于双重免疫检查点抑制剂所致的暴发性心肌炎病例。患者出现了完全性心脏传导阻滞、失代偿性心力衰竭及心源性休克，随后伴发重症肌无力重叠的神经肌肉毒性。病例强调了ICI相关心肌炎的临床诊治难点，并提出了可能的治疗方案，包括应用大剂量类固醇和T细胞抗代谢药物。摘要未详细说明治疗效果和病例数据，存在个体报告的局限性。",
+      "zhSummary": "摘要报道了一例由双重免疫检查点抑制剂诱发的暴发性心肌炎病例，伴随完全性房室传导阻滞、失代偿性心力衰竭及心源性休克，随后出现重症肌无力重叠的神经肌肉毒性表现。该病例突出显示了ICI相关心肌炎的临床诊断和治疗挑战，采用大剂量类固醇和T细胞抗代谢药物的治疗策略可能具有一定效果。摘要基于单病例报告，缺乏更大样本和系统性分析，故结果有限。",
       "keyPoints": [
-        "ICI相关心肌炎表现多样，管理复杂",
-        "病例出现完全性心脏传导阻滞及心源性休克",
-        "出现重症肌无力重叠的神经肌肉毒性",
-        "高剂量类固醇和T细胞抗代谢药为可能治疗手段"
+        "双重免疫检查点抑制剂可引发严重心肌炎。",
+        "病例伴随完全性房室传导阻滞和心源性休克。",
+        "随后出现重症肌无力重叠的神经毒性表现。",
+        "高剂量激素和T细胞抗代谢剂可能为治疗选择。"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "免疫检查点抑制剂治疗相关的心肌炎患者",
-        "keyFinding": "暴发性ICI相关心肌炎可并发严重心脏传导阻滞及心源性休克，随后可能出现重症肌无力重叠症状",
-        "clinicalImplication": "提示监测ICI治疗患者的心脏及神经肌肉功能，早期识别并处理重症肌无力相关毒性",
-        "reviewFocus": "病例诊断过程、合并症状、治疗策略及管理挑战"
+        "population": "免疫检查点抑制剂接受者，发生ICI相关心肌炎及重症肌无力重叠病例",
+        "keyFinding": "暴发性ICI相关心肌炎伴严重心脏并发症与重症肌无力重叠，治疗方案涉及大剂量类固醇及T细胞抗代谢药物",
+        "clinicalImplication": "提示需警惕ICI治疗患者中心肌炎及神经肌肉并发症，治疗上可考虑免疫抑制强化策略，与重症肌无力临床管理相关",
+        "reviewFocus": "关注多器官免疫相关不良事件，病例的诊断及综合免疫治疗效果，特别是心肌炎和MG重叠表现"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43129793/",
@@ -168,7 +323,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -188,19 +343,19 @@
       "issn": "1349-7235",
       "eissn": "1349-7235",
       "abstract": "A 70-year-old woman developed ptosis, fatigable weakness, and respiratory failure requiring mechanical ventilation and was diagnosed with thymoma-associated myasthenia gravis. Despite plasma exchange and high-dose intravenous methylprednisolone, her condition did not improve. Ravulizumab was initiated on hospital day 19, resulting in a marked respiratory improvement and extubation the next day. To improve the long-term outcome, early thymectomy was performed on day 28. Although multiple risk factors for postoperative crisis were present, no postoperative crisis occurred. Preoperative ravulizumab may support early thymectomy and prevent postoperative crisis.",
-      "zhSummary": "一名70岁女性患者因胸腺瘤相关重症肌无力出现眼睑下垂、疲劳性无力及呼吸衰竭，机械通气支持下诊断明确。常规血浆置换及大剂量甲泼尼龙治疗无效后，第19天开始使用ravulizumab，翌日呼吸功能明显改善并拔管。为改善长期预后，第28天行早期胸腺切除术，尽管存在多种术后危象风险，但未发生术后危象。提示术前使用ravulizumab可能支持早期胸腺切除并预防术后危象。由于为单病例报告，结果有限，尚需更多数据验证。",
+      "zhSummary": "报告一例70岁女性胸腺瘤相关重症肌无力患者，表现为眼睑下垂、易疲劳性无力及呼吸衰竭。尽管接受血浆置换和大剂量甲泼尼龙治疗，病情未改善。第19天开始使用ravulizumab后，呼吸功能明显改善，翌日拔管。为改善长期预后，第28天行早期胸腺切除术，术后未发生危象。研究提示术前使用ravulizumab可能支持早期胸腺切除，减少术后危象发生风险。摘要未提及随机对照或长期随访数据。",
       "keyPoints": [
-        "70岁女性诊断为胸腺瘤相关重症肌无力伴呼吸衰竭",
-        "血浆置换和高剂量甲泼尼龙无明显改善",
-        "ravulizumab治疗后呼吸功能快速恢复并成功拔管",
-        "术前ravulizumab支持早期胸腺切除并避免术后危象"
+        "患者为70岁女性，诊断为胸腺瘤相关重症肌无力",
+        "血浆置换与甲泼尼龙治疗无效后使用ravulizumab",
+        "ravulizumab后翌日呼吸功能改善并成功拔管",
+        "早期胸腺切除术未出现 postoperative危象"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "胸腺瘤相关重症肌无力患者伴呼吸衰竭",
-        "keyFinding": "ravulizumab治疗后患者呼吸功能快速改善，允许早期胸腺切除且无术后危象",
-        "clinicalImplication": "术前使用ravulizumab可能为胸腺瘤相关MG患者早期胸腺切除提供安全保障和改善预后",
-        "reviewFocus": "重点关注ravulizumab对术后危象风险的影响、治疗时机及其在临床中的应用潜力"
+        "population": "胸腺瘤相关重症肌无力患者",
+        "keyFinding": "ravulizumab治疗后呼吸功能迅速改善，早期胸腺切除未引发术后危象",
+        "clinicalImplication": "术前ravulizumab可能促进早期胸腺切除并减少术后危象风险，提示其在重症肌无力管理中的潜在辅助作用",
+        "reviewFocus": "人工复核应关注用药时机、术前准备、危象定义及缺乏对照组限制"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43127196/",
@@ -208,7 +363,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -228,19 +383,19 @@
       "issn": "1646-0758",
       "eissn": "1646-0758",
       "abstract": "Efgartigimod, a neonatal fragment crystallizable receptor antagonist, has shown efficacy in clinical trials for acetylcholine receptor antibody- (AChR-Ab) positive generalized myasthenia gravis (gMG). Real-world data, particularly in refractory patients, remain limited. This study describes nationwide real-world experience with efgartigimod in Portuguese patients with gMG. We conducted a prospective, multicenter cohort study across eight Portuguese neurology centers, including adult patients with AChR-Ab-positive gMG treated with intravenous efgartigimod through an early access program, the majority of whom had refractory disease. Clinical and laboratory data were collected as part of routine care. Outcomes included changes in Myasthenia Gravis Activities of Daily Living (MG-ADL) scores, Myasthenia Gravis Foundation of America (MGFA) classification, serum immunoglobulin G (IgG) levels, corticosteroid dosage, and adverse events over successive treatment cycles. Analyses were descriptive and exploratory. Sixteen patients completed at least one treatment cycle, and seven completed five cycles, with a median follow-up of 10.9 months. Median MG-ADL scores decreased from 8.0 [interquartile range (IQR) 6.0 -10.0] at baseline to 6.0 (IQR 5.0 - 7.5) after the first cycle and to 4.0 (IQR 1.0 - 4.0) after the fifth cycle. A shift toward lower MGFA classes was observed among patients with longer follow-up. Serum IgG levels declined after treatment initiation, particularly following the first cycle. Median daily prednisolone dose decreased during follow-up. Treatment was generally well tolerated, with no treatment-related serious adverse events reported. In this nationwide real-world cohort of Portuguese patients with predominantly refractory AChR-Ab-positive gMG, efgartigimod treatment was associated with sustained clinical improvement, corticosteroid dose reduction, and a favorable safety profile. Despite limitations related to small sample size, these findings support the feasibility of efgartigimod use in routine clinical practice.",
-      "zhSummary": "本研究基于葡萄牙八个神经科中心的多中心前瞻性队列数据，评估了抗乙酰胆碱受体抗体阳性重症肌无力（gMG）患者使用efgartigimod的真实世界疗效与安全性。16例患者接受至少一个治疗周期，多数为难治病例，随访中MG-ADL评分、MGFA分级及皮质类固醇用量均有所下降，伴随血清IgG水平降低。治疗耐受较好，无严重相关不良事件报道。样本量有限是主要限制，显示该药在临床实践中具有可行性。",
+      "zhSummary": "本研究为一项葡萄牙全国多中心前瞻性队列研究，纳入抗乙酰胆碱受体抗体阳性的广义重症肌无力成年患者，主要为难治性患者，观察静脉注射Efgartigimod的真实世界疗效和安全性。16名患者至少完成1个疗程，7名完成5个疗程，随访中中位MG-ADL评分显著下降，MGFA分级改善，血清IgG水平降低，泼尼松剂量减少。治疗整体耐受良好，无严重相关不良事件报告。样本量较小为主要限制，初步支持Efgartigimod在临床实践中的可行性。",
       "keyPoints": [
-        "efgartigimod用于抗体阳性gMG患者，特别是难治病例",
-        "治疗后MG-ADL评分和MGFA分级均显示临床改善趋势",
-        "血清IgG水平和皮质类固醇用量均有所减少",
-        "未报告治疗相关严重不良事件，耐受性良好"
+        "Efgartigimod用于AChR抗体阳性广义重症肌无力患者",
+        "16名患者完成至少1疗程，7名完成5疗程",
+        "MG-ADL评分和MGFA分级改善，IgG水平下降",
+        "治疗安全性良好，无严重药物相关不良事件"
       ],
       "intelligence": {
         "studyType": "前瞻性多中心队列研究",
-        "population": "抗乙酰胆碱受体抗体阳性弥漫性重症肌无力患者，主要为难治病例",
-        "keyFinding": "治疗周期越多，MG-ADL评分中位数由8.0降至4.0，伴随血清IgG下降和皮质类固醇用量减少",
-        "clinicalImplication": "提示efgartigimod在真实世界中可持续改善临床症状并减少激素依赖，安全性良好，支持其临床应用可行性",
-        "reviewFocus": "重点关注真实世界数据的随访时间、疗效指标变化、血清免疫球蛋白及安全事件情况"
+        "population": "抗乙酰胆碱受体抗体阳性广义重症肌无力成年患者，主要为难治性患者",
+        "keyFinding": "Efgartigimod治疗伴随MG-ADL评分从基线中位8.0下降至第5疗程中位4.0，同时泼尼松剂量减少",
+        "clinicalImplication": "结果提示Efgartigimod在现实临床中的使用可能带来持续改善和激素用量降低，支持其常规应用的可行性",
+        "reviewFocus": "建议重点复核研究设计、疗效终点测量、患者入选标准和不良事件报告"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43125489/",
@@ -248,7 +403,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -268,19 +423,19 @@
       "issn": "2214-3602",
       "eissn": "2214-3602",
       "abstract": "Inclusion body myositis (IBM) typically presents with selective weakness of the finger flexors and knee extensors, whereas ptosis is uncommon. We report a 70-year-old woman who presented with bilateral ptosis and severe dysphagia, initially mimicking oculopharyngeal muscular dystrophy (OPMD). OPMD was initially suspected because of the slowly progressive ptosis and dysphagia, marked weight loss, and absence of characteristic limb weakness of IBM. Finger flexion and knee extension were preserved, and the clinical presentation was atypical for both IBM and OPMD. Serum creatine kinase was normal, and anti-acetylcholine receptor and anti-MuSK antibodies were negative. Repetitive nerve stimulation, the ice-pack test, and the Tensilon test showed no evidence of myasthenia gravis. Genetic testing for PABPN1 excluded OPMD, while screening for CGG repeat expansions associated with oculopharyngodistal myopathy identified no pathogenic expansions. Histopathological examination of the cricopharyngeal and infrahyoid muscles obtained during cricopharyngeal myotomy demonstrated endomysial inflammatory cell infiltration with invasion of non-necrotic fibers and sarcoplasmic protein aggregates, supporting the diagnosis of IBM. The pathological changes were most prominent in the cricopharyngeal muscle, consistent with the predominant clinical manifestation of dysphagia. Although intravenous immunoglobulin therapy was administered, no apparent improvement in dysphagia was observed. This case highlights that IBM may present with severe dysphagia and ptosis without the characteristic pattern of limb muscle weakness and that histopathological evaluation can be crucial for establishing the diagnosis in atypical cases.",
-      "zhSummary": "本摘要报道一例70岁女性包涵体肌炎（IBM）表现为双侧眼睑下垂和严重吞咽困难，临床表现类似眼咽肌营养不良（OPMD），但缺乏典型的肢体无力。多项抗体检测及神经生理检查排除重症肌无力。基因检测排除OPMD与相关肌病。通过咽部肌肉活检发现肌内炎症细胞浸润及肌纤维内蛋白聚集，确诊IBM。虽给予静脉注射免疫球蛋白治疗，吞咽功能无明显改善。该病例强调IBM可无典型肢体弱化，仅表现为眼睑下垂和严重吞咽障碍，病理学检查对诊断非典型病例至关重要。",
+      "zhSummary": "本文报道一例70岁女性患者，表现为双侧眼睑下垂及严重吞咽困难，临床特征初似眼咽肌营养不良症(OPMD)，但缺乏典型肢体肌无力和相关抗体，遗传检测排除OPMD及相关扩展。肌肉活检显示内膜炎症浸润、非坏死肌纤维被侵犯及肌浆蛋白聚集，符合包涵体肌炎(IBM)诊断。治疗免疫球蛋白未见明显改善。该病例提示IBM可不伴典型肢体无力，仅以眼睑下垂和严重吞咽困难呈现，且肌肉病理检查对确诊尤为关键。",
       "keyPoints": [
-        "IBM通常表现为手指屈肌及膝伸肌无力，眼睑下垂少见",
-        "本例表现为眼睑下垂和严重吞咽困难，临床疑似OPMD",
-        "肌肉活检显示肌内炎症和蛋白聚集，支持IBM诊断",
-        "免疫球蛋白治疗未见吞咽功能改善"
+        "IBM患者可表现为眼睑下垂和重度吞咽困难，肢体肌力正常",
+        "排除OPMD的遗传检测和MG相关抗体均为阴性",
+        "肌肉活检显示典型IBM炎症及蛋白质包涵体改变",
+        "免疫球蛋白治疗对吞咽困难改善有限"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "一名70岁女性，包涵体肌炎患者",
-        "keyFinding": "IBM可表现为严重吞咽困难和眼睑下垂，且无典型肢体肌无力，诊断依赖肌肉病理学评估",
-        "clinicalImplication": "提示临床遇到类似表现时应考虑IBM，尤其在排除重症肌无力与眼咽肌营养不良后，病理学诊断具有关键价值；与重症肌无力直接关系较弱",
-        "reviewFocus": "关注 atypical IBM 表现及肌肉活检在鉴别诊断中的作用"
+        "population": "1例70岁女性IBM患者，表现为眼睑下垂及严重吞咽困难",
+        "keyFinding": "IBM可仅表现为眼睑下垂和严重吞咽困难，缺乏典型肢体无力，肌肉病理学对鉴别诊断至关重要",
+        "clinicalImplication": "对于临床疑诊眼咽肌病变的患者，IBM需纳入鉴别，肌肉病理学检查有助明确诊断，与重症肌无力（MG）诊断相关抗体阴性相区分",
+        "reviewFocus": "病例临床表现异常，病理诊断确认，遗传及神经电生理辅助排除其他疾病"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43123785/",
@@ -288,7 +443,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -308,19 +463,19 @@
       "issn": "1432-1459",
       "eissn": "1432-1459",
       "abstract": "Acetylcholine receptor antibodies (AChR-Abs) and decremental response during repetitive nerve stimulation (RNS) reflect different components of myasthenia gravis (MG) diagnostics. Their concordance and complementary diagnostic contribution within the routine clinical diagnosis are incompletely characterized in routine testing cohorts. We performed a single-center retrospective chart-based analysis of 861 patients with AChR-Ab testing between 8th January 2013 and 27th July 2022. After reviewing all medical reports and electrophysiological findings obtained as close as possible to the time of AChR antibody determination, the variables were operationalized and dichotomized as follows: positive versus negative AChR antibody result, presence versus absence of decrement, and presence versus absence of MG. Borderline, uncertain, incomplete, and duplicate assessments were excluded. The associations were tested using Pearson's chi-square test or Fisher's exact test and quantified using the phi coefficient. The diagnostic performance was assessed against the adjudicated clinical diagnosis. MG was diagnosed in 92 of 271 patients. AChR-Abs were positive in 90 patients and an RNS decrement was present in 41; 32 patients had both findings. AChR-Ab positivity had 76.1% sensitivity, 88.8% specificity; (odds ratio (OR) = 25.3, 95%CI 12.4-52.2), whereas RNS decrement had 35.9% sensitivity, 95.5% specificity (OR = 12.0, 95%CI 5.0-31.4). Simultaneous AChR-Ab positivity and decrement had 32.6% sensitivity and 98.9% specificity OR of 42.8 (95% CI 10.2-375.0). AChR-Ab positivity was moderately associated with decrement (p < 0.001; φ = 0.402). AChR-Ab testing and RNS provide complementary rather than interchangeable diagnostic information in routine clinical diagnosis, with AChR-Ab testing being more sensitive and RNS providing confirmatory value.",
-      "zhSummary": "本研究回顾分析了2013年至2022年间861例接受乙酰胆碱受体抗体（AChR-Ab）检测患者的临床和神经生理数据，评估AChR抗体与重复神经刺激（RNS）减幅的相关性及其在重症肌无力（MG）诊断中的互补价值。结果显示，90例AChR抗体阳性，41例RNS减幅阳性，92例诊断为MG。AChR抗体检测灵敏度76.1%，特异度88.8%，RNS减幅灵敏度35.9%，特异度95.5%。两者同时阳性时特异度最高达98.9%。AChR抗体与RNS减幅呈中度相关。研究指出两者提供互补诊断信息，AChR抗体检测更具灵敏性，RNS对诊断有确认价值。本研究限于单中心回顾分析，未涉及干预效果评估。",
+      "zhSummary": "本研究回顾性分析了2013年至2022年间861例接受AChR抗体检测的患者，结合电生理重复神经刺激(RNS)数据，探讨两者在重症肌无力(MG)诊断中的一致性及互补性。结果显示，AChR抗体阳性对MG的敏感性为76.1%，特异性为88.8%；RNS反应减低敏感性为35.9%，特异性为95.5%；两者同时阳性虽敏感性较低(32.6%)，但特异性高达98.9%。两项检测结果具有中等相关性。研究指出，AChR抗体检测更具敏感性，而RNS减低则提供更强确认价值，二者在临床诊断中提供互补信息。",
       "keyPoints": [
-        "AChR抗体检测灵敏度高于RNS减幅",
-        "RNS减幅具有较高特异性，诊断确认价值显著",
-        "AChR抗体与RNS减幅中度相关，诊断信息互补",
-        "两者联合可进一步提高MG诊断的特异性"
+        "AChR抗体检测对MG具有较高敏感性和较好特异性",
+        "RNS减低对MG特异性更高但敏感性较低",
+        "两项检测结果中等相关但非完全一致",
+        "AChR抗体检测与RNS检测互为补充，非可互换"
       ],
       "intelligence": {
         "studyType": "回顾性队列研究",
-        "population": "接受AChR抗体检测的861名疑似重症肌无力患者",
-        "keyFinding": "AChR抗体检测灵敏度76.1%，特异度88.8%；RNS减幅灵敏度35.9%，特异度95.5%；两者同时阳性时特异度达98.9%",
-        "clinicalImplication": "AChR抗体检测与RNS减幅为MG诊断提供互补信息，结合使用可提高诊断准确性，有助于临床确诊及后续管理",
-        "reviewFocus": "建议关注检测时间点、诊断判定标准及数据完整性对结果的影响"
+        "population": "接受AChR抗体检测的疑似MG患者",
+        "keyFinding": "AChR抗体检测敏感性76.1%，特异性88.8%；RNS敏感性35.9%，特异性95.5%；两者联合特异性提高至98.9%",
+        "clinicalImplication": "提示MG诊断时，结合AChR抗体和RNS检测可提升诊断准确性，免于单一检测的局限",
+        "reviewFocus": "需关注诊断标准、检测时间窗及患者筛选标准对结果的潜在影响"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43123339/",
@@ -328,7 +483,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -348,19 +503,19 @@
       "issn": "2168-8184",
       "eissn": "",
       "abstract": "A woman in her 70s presented with a five-hour history of sudden-onset dysarthria. She had no other neurological deficits. CT head was normal, and a provisional diagnosis of lacunar stroke was made. She was started on aspirin and was admitted under the stroke team. Over the following days, her dysarthria fluctuated. She developed left-sided ptosis, dysphagia, and orthopnea. MRI brain was normal. Blood gases showed progressively rising partial pressure of carbon dioxide. A neurology team review suggested myasthenic crisis. She was commenced on intravenous immunoglobulin, pyridostigmine, and prednisolone. She was escalated to the intensive therapy unit. She required intubation and ventilation. She showed a good response to the treatment. Electromyography showed a decremental response confirming the diagnosis of myasthenia gravis (MG). Serum acetylcholine receptor antibody was positive, and CT thorax did not show a thymoma. She was successfully extubated the next day. She was discharged home on pyridostigmine, azathioprine, and prednisolone with neurology follow-up. This case shows that monitoring the clinical course for characteristic features such as diurnal variations in neurological symptoms can help diagnose MG early, especially in patients with risk factors such as autoimmune diseases. This can help prevent delays in diagnosis and treatment, and prevent exposure to unnecessary treatments and side effects.",
-      "zhSummary": "本文报道一例70多岁女性患者，突发构音障碍，最初被误诊为腔隙性脑梗死。随后神经症状波动并出现左侧眼睑下垂、吞咽困难及呼吸困难，MRI正常，动脉血二氧化碳分压升高。神经科诊断肌无力危象，给予免疫球蛋白、吡啶斯的明和泼尼松治疗，患者病情好转，电生理检查和抗乙酰胆碱受体抗体阳性确诊重症肌无力，胸部CT未见胸腺瘤。文章强调动态观察及特殊症状对早期诊断肌无力的重要性，避免误诊及不必要治疗。",
+      "zhSummary": "本文报告一例70多岁女性因急性发作性构音障碍入院，初步诊断为腔隙性卒中，但随访发现症状波动并出现左侧眼睑下垂、吞咽困难及呼吸困难。神经科诊断为重症肌无力危象，给予免疫球蛋白、吡啶斯的明及泼尼松治疗，体外肌电图和乙酰胆碱受体抗体检测确诊重症肌无力。患者经过治疗病情好转并顺利拔管出院。该病例提示在卒中样表现中关注症状波动和相关临床特征，有助于早期诊断重症肌无力，避免误诊和延误治疗。",
       "keyPoints": [
-        "重症肌无力可表现为急性构音障碍，易误诊为脑卒中",
-        "症状波动及眼睑下垂、吞咽困难提示肌无力危象",
-        "电生理及抗乙酰胆碱受体抗体检查有助确诊",
-        "早期识别避免误诊延误治疗及副作用发生"
+        "重症肌无力可能表现为急性构音障碍，易误诊为卒中",
+        "症状波动及眼睑下垂、吞咽困难是重要诊断线索",
+        "体外肌电图及乙酰胆碱受体抗体检测有助确诊",
+        "早期识别可避免治疗延误和不必要风险"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "70多岁女性，急性构音障碍表现的重症肌无力患者",
-        "keyFinding": "患者最初诊断为脑卒中，后确诊为重症肌无力，免疫治疗有效改善病情",
-        "clinicalImplication": "急诊中对急性神经症状应考虑肌无力，及时识别可避免误诊及不当治疗",
-        "reviewFocus": "关注患者临床表现的进展、诊断过程及免疫治疗反应"
+        "population": "一例70多岁女性，急性构音障碍，最终确诊为重症肌无力",
+        "keyFinding": "卒中样表现伴症状波动应考虑重症肌无力，电生理及抗体检测确诊",
+        "clinicalImplication": "提示急诊部门应警惕重症肌无力的卒中假象，及时诊断有助于合理用药和避免误治",
+        "reviewFocus": "病例诊断过程、症状演变、辅助检查及治疗反应"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121879/",
@@ -368,7 +523,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -403,7 +558,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -438,7 +593,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -458,19 +613,19 @@
       "issn": "1537-1611",
       "eissn": "1537-1611",
       "abstract": "International consensus guidelines were established in 2016 and 2020 to standardize myasthenia gravis (MG) management, but their effectiveness across medical providers remains uncertain. The aim of this study was to assess the alignment of global neurology provider practices with the international MG consensus guidelines, identify regional practice trends, and explore the impact of therapy availability. An online global survey was distributed to neurology providers, assessing their MG management practices. Respondents were categorized by years of experience, geographic region, and practice setting. Data were analyzed using descriptive and inferential statistics to evaluate provider characteristics affecting treatment decisions. Adult neurologists, who treat adults with MG, comprised the majority (85.2%, 179/210) with 61.4% (129/210) practicing in inpatient settings. Respondents were predominantly from Asia, North America, and Europe. Thymectomy for acetylcholine receptor MG was recommended by 53.3% of respondents. More than 10 years of experience [odds ratio (OR) = 2.09, confidence interval (CI) = 1.14-3.84, P = 0.017], practicing in developed countries (OR = 3.86, CI = 1.32-11.31, P = 0.014), and working primarily in inpatient settings (OR = 2.41, CI = 1.22-4.75, P = 0.011) were significantly associated with recommending thymectomy. For MuSK-MG, there was no clear consensus on first-line treatment. In the case of pregnancy in MG, 61.4% (129/210) recommended discontinuing mycophenolate mofetil, with providers in developed countries more likely to recommend intravenous immunoglobulin (OR = 2.97, CI = 1.07-8.27, P = 0.038) and cesarean section (OR = 4.86, CI = 1.66-14.21, P = 0.004). Despite international consensus guidelines, significant variability exists in MG management practices among neurology providers. These differences highlight the influence of regional cost, surgical availability, and familiarity with therapies. Further research is needed to address these disparities and improve the standardization of MG management globally.",
-      "zhSummary": "本研究通过全球神经科医生在线调查，评估他们在重症肌无力（MG）管理方面与2016及2020年国际共识指南的符合度。调查对象主要是治疗成人MG的神经科医师，涵盖亚洲、北美及欧洲。结果显示，推荐胸腺切除术与从业经验超过10年、发达国家及住院环境有关。对于MuSK相关MG，首选治疗无明确共识。MG孕妇用药方面，多数医生主张停用霉酚酸酯，且发达国家医生更倾向应用静脉注射免疫球蛋白和剖宫产。研究指出尽管有国际指南，MG管理实践存在显著区域差异，受成本、手术可及性及对治疗熟悉度影响。",
+      "zhSummary": "本研究通过在线全球调查，评估神经内科医生对重症肌无力（MG）管理实践与2016及2020年国际共识指南的符合程度。调查涵盖医生经验、地区和工作环境，主要受访者为亚洲、北美和欧洲住院科医生。结果显示，53.3%推荐对乙酰胆碱受体型MG行胸腺切除，且丰富经验、发达国家和住院环境者更倾向推荐。MuSK型MG一线治疗无共识。孕期管理上，61.4%建议停用吗替麦考酚酯，发达国家医生更倾向使用静脉免疫球蛋白和剖宫产。研究指出MG管理实践存在地区差异，与治疗可及性及成本相关，提示需进一步研究促进全球管理标准化。",
       "keyPoints": [
-        "全球神经科医生MG管理与国际指南存在显著差异",
-        "推荐胸腺切除与经验丰富、发达国家及住院环境相关",
-        "MuSK-MG首选治疗缺乏明确共识",
-        "发达国家医生孕期管理倾向静脉免疫球蛋白及剖宫产"
+        "53.3%受访医生推荐对乙酰胆碱受体MG行胸腺切除。",
+        "MuSK型MG一线治疗尚无明确共识。",
+        "孕期MG管理多建议停用吗替麦考酚酯。",
+        "MG管理存在地区和经验相关的显著差异。"
       ],
       "intelligence": {
-        "studyType": "全球横断面调查研究",
-        "population": "全球神经科医生，重点为成人重症肌无力患者的管理",
-        "keyFinding": "胸腺切除推荐受经验、发达国家和住院环境影响（OR分别2.09、3.86、2.41）；MuSK-MG治疗无统一意见；孕期管理存在地区差异",
-        "clinicalImplication": "揭示国际指南推广受限，地域医疗资源和医生经验影响MG管理，需针对差异制定改善策略",
-        "reviewFocus": "重点关注医生实践与指南间差异、不同MG亚型治疗选择及孕期管理差异"
+        "studyType": "基于在线调查的横断面描述性研究",
+        "population": "全球神经内科医生针对成人重症肌无力的管理实践",
+        "keyFinding": "MG管理实践与国际指南存在显著差异，发达国家及有经验医生更倾向推荐胸腺切除和部分治疗方案，孕期用药建议亦有地域差异",
+        "clinicalImplication": "提示MG全球管理受地区资源与医生经验影响，需关注治疗可及性和推广指南以减少实践差异",
+        "reviewFocus": "需关注调查设计、代表性、不同MG亚型与孕期用药管理的实际应用情况"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120681/",
@@ -478,7 +633,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -498,19 +653,19 @@
       "issn": "1664-3224",
       "eissn": "1664-3224",
       "abstract": "Although immune checkpoint inhibitors (ICIs) cause grade 3 or higher immune-related adverse events (irAEs), validated biomarkers for identifying patients at risk of these events are lacking. Given the potential contribution of B-cells to irAE development, we evaluated whether early changes in circulating B-cell subsets after nivolumab plus ipilimumab were associated with subsequent severe irAEs. This prospective observational study included 12 patients who received nivolumab plus ipilimumab, and an exploratory cohort of five patients who received anti-PD-1 monotherapy. Blood was sampled before treatment, at week 1, and before cycle 2. Flow cytometry quantified CD21 low B-cells, CD27 + IgD - class-switched B-cells, plasmablasts, and CD19 + CD138 + plasma cells. irAEs were assessed for 6 months, and fold changes at week 1 were compared between patients with and without severe irAEs. Paired immunoglobulin G B-cell receptor (BCR) repertoires were analyzed in four patients with grade 3 or higher irAEs. One patient developed myasthenia gravis, and anti-acetylcholine receptor (AChR) antibody was measured in serial serum samples. In the nivolumab plus ipilimumab patients, grade 3 or higher irAEs occurred in five patients. Week-1 frequency fold changes in all four activated B-cell subsets were significantly greater in these patients, whereas total CD19 + B-cell changes did not differ. Rarefied IgG BCR diversity generally increased in repertoires derived from peripheral blood mononuclear cells, while Gini coefficients decreased in all paired repertoires. In the myasthenia gravis case, anti-AChR antibody exceeded the reference range by Day 11, before symptoms and diagnosis. First-week increases in activated peripheral B-cell subset frequencies after nivolumab plus ipilimumab were associated with subsequent severe irAEs. These findings support future studies of early B-cell monitoring within integrated multimarker assessments of irAE risk.",
-      "zhSummary": "本研究前瞻性观察12例接受nivolumab加ipilimumab治疗的患者，评估治疗后1周外周血激活B细胞亚群频率变化与3级及以上免疫相关不良事件(irAEs)发生的关联。利用流式细胞术分析4种激活B细胞亚群，发现伴有严重irAEs患者该亚群频率升高明显，同时B细胞受体多样性趋势增加。单例重症肌无力患者抗乙酰胆碱受体抗体在症状出现前即升高。结果提示早期激活B细胞亚群增加与随后的严重irAEs相关，但样本量较小，结论需进一步验证。",
+      "zhSummary": "该研究旨在评估接受nivolumab加ipilimumab治疗后早期外周血B细胞亚群变化与3级及以上免疫相关不良事件(irAEs)之间的关联。采用前瞻性观察设计，纳入12例组合用药患者及5例抗PD-1单药患者，采集治疗前、第1周及第2周期前血样，采用流式细胞术检测多种激活B细胞亚群。结果显示，发生严重irAEs的患者第1周激活B细胞亚群的比例增幅显著大于未发生者，且一例重症肌无力患者治疗后第11天抗乙酰胆碱受体抗体升高早于临床症状。研究支持早期外周激活B细胞监测在联合预测严重irAEs中的潜在价值。该研究样本量有限，需进一步验证。",
       "keyPoints": [
-        "nivolumab联合ipilimumab治疗后1周激活B细胞亚群频率增高",
-        "严重（3级及以上）免疫相关不良事件与B细胞亚群变化相关",
-        "重症肌无力患者抗AChR抗体在症状前即有升高",
-        "总CD19+ B细胞数量变化无明显差异"
+        "nivolumab加ipilimumab后激活B细胞亚群1周比例显著升高",
+        "激活B细胞亚群增加与3级及以上免疫相关不良事件相关",
+        "重症肌无力患者血清抗AChR抗体升高早于症状出现",
+        "总CD19+ B细胞比例变化无明显差异"
       ],
       "intelligence": {
         "studyType": "前瞻性观察研究",
-        "population": "接受nivolumab加ipilimumab免疫检查点抑制剂治疗的癌症患者",
-        "keyFinding": "治疗1周后激活B细胞亚群频率升高与随后3级及以上免疫相关不良事件发生相关",
-        "clinicalImplication": "提示早期监测激活B细胞亚群有助识别免疫检查点抑制剂治疗中免疫相关不良事件风险，重症肌无力相关抗体早期提示可能有助安全监测",
-        "reviewFocus": "研究设计、B细胞亚群定义、免疫相关不良事件分级及重症肌无力诊断相关生物标志物"
+        "population": "接受nivolumab联合ipilimumab治疗的肿瘤患者及抗PD-1单药患者",
+        "keyFinding": "第1周激活外周B细胞亚群比例增幅显著关联随后3级及以上免疫相关不良事件发生",
+        "clinicalImplication": "提示早期监测激活B细胞亚群可作为评估免疫检查点抑制剂相关重症肌无力及其他严重irAEs风险的潜在生物标志物",
+        "reviewFocus": "关注B细胞亚群动态、免疫相关不良事件分级及其与重症肌无力抗体变化的关联"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121450/",
@@ -518,7 +673,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -538,19 +693,19 @@
       "issn": "2296-858X",
       "eissn": "",
       "abstract": "Lymphocyte-rich hepatocellular carcinoma (LRHCC) is a rare histologic variant characterized by dense lymphocytic infiltration and a distinct immunologic profile. Although hepatocellular carcinoma is rarely associated with autoimmune neurological complications, the immune-enriched microenvironment of LRHCC may raise the possibility of immune dysregulation. Myasthenia gravis (MG), particularly when accompanied by titin antibody positivity, is classically associated with thymoma as a paraneoplastic phenomenon. Reports of MG associated with hepatocellular carcinoma are very rare. We describe an 81-year-old patient who developed progressive respiratory failure and neuromuscular weakness more than one year after curative resection of LRHCC. Initial investigations were inconclusive, however serologic testing revealed strongly positive titin antibodies and high acetylcholine receptor antibody titers, supporting the diagnosis of autoimmune MG. Despite initiation of appropriate treatment for MG, the patient developed progressive hypercapnic respiratory failure and ultimately died. This case describes a previously unreported presentation of delayed-onset autoimmune MG and LRHCC. Although a causal relationship cannot be established, it raises questions regarding potential immunologic mechanisms and underscores the importance of considering paraneoplastic autoimmune disease in older patients presenting with new respiratory or neuromuscular symptoms.",
-      "zhSummary": "该病例报告描述了一例81岁患者在淋巴细胞丰富型肝细胞癌（LRHCC）根治术后一年多出现进行性呼吸衰竭和神经肌肉无力。血清学检测显示抗肌钙蛋白（titin）抗体和乙酰胆碱受体抗体高阳性，支持自身免疫性重症肌无力（MG）诊断。尽管接受了MG相关治疗，患者病情仍进展并最终死亡。此为LRHCC后延迟发作自身免疫MG的首次报道，提示需关注肿瘤切除后老年患者的新发呼吸或神经肌肉症状的副肿瘤免疫机制。研究未能证明因果关系，且为单病例报道，需谨慎解读。",
+      "zhSummary": "该病例报告描述了一位81岁患者在淋巴细胞丰富型肝细胞癌（LRHCC）根治术后一年多出现进行性呼吸衰竭及神经肌肉无力。尽管初步检查未能明确诊断，血清学检测发现抗肌钙蛋白抗体和乙酰胆碱受体抗体高度阳性，支持自身免疫重症肌无力（MG）诊断。患者接受MG相关治疗后病情仍进展并最终去世。该报告首次描述了LRHCC术后迟发自身免疫MG，提示需关注老年患者新发呼吸或神经肌肉症状的肿瘤相关自身免疫机制，但无法确立因果关系。",
       "keyPoints": [
-        "LRHCC是一种以密集淋巴细胞浸润为特点的罕见肝癌亚型",
-        "81岁患者术后一年多出现重症肌无力，抗titin和乙酰胆碱受体抗体高阳性",
-        "MG与肝细胞癌关联罕见，本例提示可能的副肿瘤自身免疫现象",
-        "患者治疗后病情恶化并死亡，提示临床需关注相似症状的潜在免疫病因"
+        "LRHCC是一种罕见且免疫丰富的肝癌亚型",
+        "81岁患者术后出现抗体阳性自身免疫MG",
+        "患者治疗后病情持续恶化最终死亡",
+        "提示需警惕老年患者新的神经肌肉症状"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "81岁LRHCC患者，术后出现自身免疫性重症肌无力",
-        "keyFinding": "术后一年多患者出现自身免疫MG，抗titin抗体和乙酰胆碱受体抗体高阳性，提示副肿瘤免疫可能",
-        "clinicalImplication": "提示在LRHCC患者术后出现新发呼吸及神经肌肉症状时应考虑副肿瘤型自身免疫MG，尽管因果关系未明确",
-        "reviewFocus": "关注病例描述的免疫学检测、疾病诊断标准及症状进展，评估MG与LRHCC间可能关联"
+        "population": "患有淋巴细胞丰富型肝细胞癌且术后出现自身免疫重症肌无力的老年患者",
+        "keyFinding": "LRHCC术后一年多出现抗肌钙蛋白和乙酰胆碱受体抗体阳性的自身免疫MG，且病情进展严重",
+        "clinicalImplication": "该病例提示LRHCC患者可能存在肿瘤相关的自身免疫病变风险，临床上应关注老年肿瘤患者新发呼吸及神经肌肉症状，纳入鉴别诊断范围",
+        "reviewFocus": "需要重点复核病例中MG的诊断依据、抗体检测结果、治疗方案及病情进展情况"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43121297/",
@@ -558,7 +713,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -578,19 +733,19 @@
       "issn": "2212-3873",
       "eissn": "2212-3873",
       "abstract": "Myasthenia Gravis (MG) is an autoimmune disorder of the neuromuscular junction driven by pathogenic autoantibody production, which is associated with dysregulated CD4+ T cells and B cells. Bulk expression quantitative trait locus (eQTL) profiles mask cell-type-specific regulation. Single-cell eQTLs (sc-eQTL) across 14 immune lineages were integrated with large-scale MG genome-wide association data using a multi-tiered causal inference framework to identify cell-type-specific mediators. Two-sample Mendelian Randomization (MR) identified candidate eGenes. Genetic colocalization and SMR/HEIDI tests separated genuine transcriptional mediation from Linkage Disequilibrium (LD) confounding. Prioritized loci were corroborated via cross-phenotype PheWAS and single-cell pseudo-bulk analysis. MR prioritized 21 cell-type-specific eGenes associated with MG risk (pFDR < 0.05). Five candidate loci (LY6G5C, PPT2-EGFL8, SAPCD1-AS1, MICA, and HSPA1B) exhibited initial colocalization (PP.H4 > 0.80). MICA lacked shared credible sets upon fine-mapping, and HSPA1B missed SMR significance. While LY6G5C and PPT2-EGFL8 satisfied SMR criteria, HEIDI testing flagged them for LD confounding (pHEIDI < 0.05). Consequently, the lncRNA SAPCD1-AS1 (OR = 1.34, 95% CI: 1.10-1.62) in CD4+ naive/central memory T cells emerged as the prioritized candidate mediator supported by SMR/HEIDI validation (pSMR < 5.73 × 10-6, pHEIDI ≥ 0.05). PheWAS demonstrated shared genetic liability across multiple autoimmune traits. Single-cell pseudo- bulk analysis revealed that SAPCD1-AS1 exhibited a concordant, nominally non-significant upregulation trend in MG CD4+ central memory T cells (p = 0.076, log2FC = 0.62). Integrating sc-eQTLs with multi-tiered causal inference, our findings identified the lncRNA SAPCD1-AS1 in CD4+ naive/central memory T cells as the prioritized candidate mediator for MG susceptibility that passed MR, genetic colocalization, and SMR/HEIDI testing. Crossphenotype PheWAS indicates shared immunogenetic liability. Key limitations include the pervasive LD across the MHC region, geographic constraints to European populations, and reliance on peripheral blood rather than thymic tissue. This study demonstrates the utility of cell-resolved causal genomics in uncovering compartment-specific prioritized candidates in MG, highlighting SAPCD1-AS1 as an immunomodulatory target warranting experimental validation.",
-      "zhSummary": "本研究通过整合14类免疫细胞的单细胞表达数量性状位点(sc-eQTL)与大规模重症肌无力(MG)基因组关联数据，运用多层级因果推断方法识别细胞类型特异的致病基因。采用两样本孟德尔随机化、遗传共定位和SMR/HEIDI检验筛选出21个与MG风险相关的eGene，最终确定了CD4+初始/中心记忆T细胞中的lncRNA SAPCD1-AS1作为优先候选易感位点。交叉表型PheWAS分析显示该位点与多种自身免疫病共享遗传风险。研究受限于MHC区强连锁不平衡，仅限欧洲人群，且取材为外周血而非胸腺组织，提示需要进一步实验验证。",
+      "zhSummary": "本研究通过整合单细胞表达数量性状位点（sc-eQTL）与大规模重症肌无力（MG）全基因组关联数据，采用多层因果推断框架鉴定MG的细胞类型特异性介导基因。找到21个与MG风险相关的候选eGenes，其中长链非编码RNA SAPCD1-AS1在CD4+初始及中心记忆T细胞中被优先验证为可能的易感位点。该基因通过多项遗传共定位及因果分析支持，与多个自身免疫表型存在共享遗传风险。研究局限包括复杂的MHC区连锁不平衡、样本局限于欧洲人群及仅使用外周血样本。结果为MG的细胞特异性遗传机制及免疫调节提供候选靶点，需进一步实验验证。",
       "keyPoints": [
-        "整合14类免疫细胞sc-eQTL与MG全基因组关联数据",
-        "孟德尔随机化及遗传共定位支持SAPCD1-AS1为MG候选基因",
-        "SAPCD1-AS1表达在CD4+初始/中心记忆T细胞中上调趋势",
-        "研究限于MHC区强LD及欧洲人群外周血样本"
+        "整合14类免疫细胞单细胞eQTL与MG GWAS数据进行因果推断",
+        "确定21个MG风险相关细胞类型特异性基因候选eGenes",
+        "SAPCD1-AS1在CD4+初始/中心记忆T细胞中是优先候选位点",
+        "研究样本局限于欧洲人群，且使用外周血样本"
       ],
       "intelligence": {
         "studyType": "机制研究",
-        "population": "重症肌无力患者相关免疫细胞，主要为欧洲人群",
-        "keyFinding": "lncRNA SAPCD1-AS1在CD4+初始/中心记忆T细胞中是MG的候选遗传易感因素(OR=1.34，95% CI:1.10-1.62)",
-        "clinicalImplication": "为MG的遗传机制和潜在免疫调控靶点提供新线索，有助于后续实验验证和药物研发",
-        "reviewFocus": "重点关注基因表达与遗传关联的多层级因果推断及不同免疫细胞类型的特异性结果"
+        "population": "重症肌无力患者相关免疫细胞，欧洲人群",
+        "keyFinding": "长链非编码RNA SAPCD1-AS1在CD4+初始及中心记忆T细胞中与MG风险显著相关（OR=1.34，95%CI:1.10-1.62），通过多项遗传因果分析验证",
+        "clinicalImplication": "揭示MG细胞特异性遗传易感机制，提示SAPCD1-AS1可能作为免疫调控靶点，有助于MG相关治疗靶标研发",
+        "reviewFocus": "因果推断框架应用的合理性、基因遗传共定位分析方法、样本代表性及MG风险评估指标"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43114076/",
@@ -598,7 +753,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -618,19 +773,19 @@
       "issn": "2296-2360",
       "eissn": "",
       "abstract": "Foodborne botulism is rare in adolescents and is frequently misdiagnosed as Guillain-Barré syndrome due to overlapping clinical features, leading to delayed appropriate treatment. A 10-year-old boy presented with a 15-day history of limb weakness, ptosis, and dysphagia, and 12 days of dyspnea. He had been initially diagnosed with myasthenia gravis or Guillain-Barré syndrome at another hospital, but showed no improvement after intravenous immunoglobulin, dexamethasone, and pyridostigmine. Botulism was suspected based on clinical signs, myasthenic features, and electromyography. A stool sample collected on day 19 of illness for routine acute flaccid paralysis surveillance was retrospectively tested positive for type-B botulinum neurotoxin by real-time PCR, and foodborne botulism was confirmed on illness day 31. At 3-month follow-up, the patient had made a complete recovery. This case underscores that botulism should be considered early in adolescents presenting with acute descending flaccid paralysis, even without a clear dietary history, and that lack of response to immunomodulatory therapy should prompt reevaluation for botulism.",
-      "zhSummary": "本文报告一例10岁男孩食源性肉毒中毒误诊为格林－巴利综合征的病例。患者表现为肢体无力、眼睑下垂、吞咽困难及呼吸困难，初诊未见免疫调节治疗效果，后通过临床表现、电生理及粪便PCR检测确诊为B型肉毒毒素感染。经调整治疗后，患者3个月完全康复。该病例提示即使无明确饮食史，青少年出现急性降解性弛缓性瘫痪时，应早期考虑肉毒中毒，免疫治疗无效时应重新评估诊断。研究局限在于单病例报告，缺乏更大规模数据支持。",
+      "zhSummary": "本文报告一例10岁男童误诊为格林-巴利综合征的食源性肉毒中毒病例。患者起初表现为肢体无力、眼睑下垂及吞咽困难，后出现呼吸困难，经免疫球蛋白、地塞米松和吡啶斯的明治疗无效。通过临床表现、电生理检查及病程中粪便标本的实时PCR检测，确认感染B型肉毒毒素，最终诊断为食源性肉毒中毒。三个月随访时患者完全恢复。该病例提示，青少年急性下降性弛缓性瘫痪时应考虑肉毒中毒，且免疫调节治疗无效需及时复查。摘要未涉及研究限制。",
       "keyPoints": [
-        "青少年食源性肉毒中毒罕见且易误诊为格林－巴利综合征",
-        "患者免疫调节治疗无效，应考虑肉毒中毒可能",
-        "粪便实时PCR检测有助于确诊B型肉毒毒素感染",
-        "无明确饮食史儿童急性降解性瘫痪应早期排查肉毒中毒"
+        "青少年食源性肉毒中毒罕见且易误诊为格林-巴利综合征",
+        "病例表现包括肢体无力、眼睑下垂、吞咽困难和呼吸困难",
+        "粪便PCR检测确认B型肉毒毒素，诊断确立晚至病程第31天",
+        "免疫治疗无效时需警惕肉毒中毒并及时调整诊断"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "10岁男孩，食源性肉毒中毒疑似病例",
-        "keyFinding": "经过免疫治疗无效的患者，粪便样本PCR检测确诊B型肉毒毒素，3个月后完全康复",
-        "clinicalImplication": "本病例提示临床上疑似MG或GBS，但治疗无效者应警惕肉毒中毒，促进诊断和治疗的及时调整，对MG鉴别诊断有间接意义",
-        "reviewFocus": "病例报告需关注诊断方法、误诊因素、治疗反应及随访恢复情况"
+        "population": "10岁男童，食源性肉毒中毒患者",
+        "keyFinding": "B型肉毒毒素经PCR检测确诊，免疫调节治疗无效，最终三个月恢复",
+        "clinicalImplication": "提示临床医生对青少年急性弛缓性瘫痪病例应排除肉毒中毒，避免误诊及延误治疗，间接关联重症肌无力鉴别诊断",
+        "reviewFocus": "全文重点关注病例诊断过程，鉴别诊断因素及临床表现，评估误诊原因及确诊手段"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43115370/",
@@ -638,7 +793,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -658,19 +813,19 @@
       "issn": "1873-5150",
       "eissn": "1873-5150",
       "abstract": "This study aims to describe the clinical profile, genetic spectrum, and genotype-phenotype correlations of children with genetically confirmed congenital myasthenic syndromes (CMSs). Children with a genetically confirmed diagnosis of CMS were identified from the clinic records. Clinical features, electrophysiology, genetics and response to therapy were collected. Outcome during follow-up was assessed with the Quantitative Myasthenia Gravis (QMG) score. A total of 35 children with CMS were enrolled; the median (interquartile range) age at enrollment was 9 (5.2-13) years, and 25 (71%) were male. The median (interquartile range) diagnostic delay from symptom identification and genetic diagnosis was 5 (1-5) years. Fatigue (94%), facial weakness (80%), limb girdle weakness (71%), ptosis (71%), ophthalmoplegia (63%), motor delay (49%), and floppiness (26%) were the most common clinical features. Repetitive nerve stimulation performed in 27 (77%) patients showed a decremental response in 24 (89%) patients. CMS-associated variants were identified in 12 known genes: CHRNE, CHRND, DOK7, GFPT1, DPAGT1, AGRN, COLQ, SYT2, CHAT, MYO9A, PLEC, and PREPL. CMS secondary to CHRNE gene was the most common subtype of CMS, affecting 20 (57%) cases, with c.1327delG being the recurrent variant. Treatment included pyridostigmine and salbutamol, with significant reduction in QMG scores from maximum 13.6 ± 4.8 to 9.6 ± 3.7 during follow-up (P <0.01). Early-onset fatigable weakness with ptosis, ophthalmoplegia, facial weakness, and limb-girdle weakness is suggestive of a diagnosis of CMS in children. CHRNE gene-related postsynaptic CMS was the most common subtype, with significant improvement in muscle strength with therapy.",
-      "zhSummary": "本研究回顾印度北部35例遗传确诊先天性肌无力综合征（CMS）儿童的临床特征、遗传谱系及基因型-表型相关性。患者中71%为男性，诊断延迟中位数为5年，常见临床表现包括疲劳、颜面无力、肢带肌无力、眼睑下垂和眼肌麻痹。27例中89%重复神经刺激试验显示递减反应。涉及12个基因，CHRNE基因变异最常见（57%），c.1327delG为高频变异。治疗以吡啶斯的明和沙丁胺醇为主，治疗后量化肌无力评分显著降低（P<0.01）。提示早发疲劳性无力伴眼睑下垂及眼肌受累应考虑CMS，CHRNE相关CMS是主要亚型，治疗可改善肌力。",
+      "zhSummary": "本研究回顾性分析了北印度35名基因确诊的先天性肌无力综合征（CMS）儿童的临床表现、遗传谱系及基因型-表型关联。患者平均确诊延迟约5年，主要临床特征包括易疲劳、面部无力、肢带肌无力、眼睑下垂和眼肌麻痹。通过基因检测发现12个相关基因变异，其中CHRNE基因变异为最常见亚型。应用吡啶斯的明和沙丁胺醇治疗后，患者肌力有显著改善。该研究支持早期综合症状提示CMS诊断及特定基因亚型的治疗反应，但为单中心病例回顾，样本量有限。",
       "keyPoints": [
-        "35例CMS儿童中71%为男性，诊断延迟中位数为5年",
-        "疲劳、颜面无力、眼睑下垂和眼肌麻痹为常见表现",
-        "12个致病基因参与，CHRNE基因变异最常见，占57%",
-        "吡啶斯的明与沙丁胺醇治疗能显著改善肌无力评分"
+        "35例儿童CMS中CHRNE基因变异最常见，占57%",
+        "临床常见表现包括疲劳、眼睑下垂和面部无力",
+        "肌电检查89%患者出现减幅反应",
+        "治疗后肌力评分显著改善（QMG分数从13.6降至9.6）"
       ],
       "intelligence": {
-        "studyType": "队列研究",
-        "population": "遗传确诊的先天性肌无力综合征儿童患者",
-        "keyFinding": "CHRNE基因突变为最常见致病变异，治疗后肌力有显著改善",
-        "clinicalImplication": "提示在儿童早发疲劳性无力伴眼肌受累时应考虑CMS，并筛查CHRNE基因，相关治疗可改善病情",
-        "reviewFocus": "基因型与临床表现关联、治疗反应及疾病诊断延迟"
+        "studyType": "回顾性病例系列研究",
+        "population": "基因确诊的先天性肌无力综合征儿童患者",
+        "keyFinding": "CHRNE基因相关CMS最常见，且治疗可显著改善肌力",
+        "clinicalImplication": "提示临床应关注该类典型症状早诊断CMS及特异性基因分型指导治疗",
+        "reviewFocus": "全文应重点复核基因检测方法、临床评分的标准及治疗方案细节"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43118863/",
@@ -678,7 +833,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -698,19 +853,19 @@
       "issn": "1479-5876",
       "eissn": "1479-5876",
       "abstract": "Acetylcholine receptor antibody-positive myasthenia gravis (AChR-MG) is a rare autoimmune disease in which AChR autoantibodies trigger complement activation and cause damage to the neuromuscular junction. In this study, the passive transfer myasthenia gravis (PTMG) rat model was used to investigate whether silencing hepatic C3 expression with a triantennary N-acetylgalactosamine (GalNAc)-targeted, C3 small interfering (si)RNA, could prevent neuromuscular damage and disease symptoms in the acute phase of MG. Female Lewis rats were injected subcutaneously with different dosages of C3-siRNA prior to PTMG induction with anti-AChR mAb35. Readout parameters included clinical scoring, muscle strength tests, electromyography, analysis of total muscle AChR and its functional levels, muscle macrophage infiltration, muscle C3 mRNA expression and complement activation at the neuromuscular junction. Two administrations of C3-siRNA (30 mg/kg, 1-week interval) reduced plasma C3 levels below detection limit (> 98% reduction). In PTMG rats, this significantly reduced complement-mediated injury at the neuromuscular junction, as evidenced by reduced membrane attack complex deposition. Treatment also decreased sectional necrosis and macrophage infiltration within the motor endplate region, reduced skeletal muscle C3 mRNA upregulation, partially preserved functional AChR levels, and effectively attenuated the development of muscle weakness, as demonstrated by muscle strength assessments and electromyography findings. Despite near total reduction of plasma C3, low levels of C3 and membrane attack complex were still detectable specifically at the neuromuscular junction. Collectively, these findings highlight the powerful pathogenic effect of C3 in AChR-MG even at very low levels and support the therapeutic potential of hepatic C3 silencing as potential an adjunctive therapeutic strategy for MG.",
-      "zhSummary": "本研究应用被动转移型重症肌无力大鼠模型，评估以GalNAc靶向的C3小干扰RNA沉默肝脏C3表达对急性期肌无力及神经肌肉接头损伤的影响。结果显示，C3-siRNA显著降低血浆C3水平，减轻神经肌肉接头处的补体介导损伤，减少肌肉坏死和巨噬细胞浸润，部分保留乙酰胆碱受体功能，缓解肌无力症状。尽管血浆C3接近检测下限，神经肌肉接头部位仍检测到低水平C3及膜攻击复合物。研究支持肝脏C3沉默作为潜在辅助治疗策略，但未说明长期效果及临床转化限制。",
+      "zhSummary": "本研究采用被动转移重症肌无力（PTMG）大鼠模型，评估了通过三联N-乙酰半乳糖胺（GalNAc）靶向肝脏C3小干扰RNA (siRNA) 沉默C3基因对急性期MG神经肌肉损伤和症状的影响。结果显示，两次给药后血浆C3水平降低超过98%，同时减轻了神经肌肉连接处的补体介导损伤、膜攻击复合物沉积和肌肉的纤维坏死及巨噬细胞浸润，部分保护了乙酰胆碱受体功能及肌力，改善电生理指标。尽管血浆C3几乎完全被降低，神经肌肉连接处仍检测到少量C3和膜攻击复合物。研究表明C3在AChR阳性MG发病机制中的重要作用，提示沉默肝脏C3表达可能作为MG的辅助治疗策略，需结合全文进一步验证和评估。",
       "keyPoints": [
-        "使用大鼠被动转移型重症肌无力模型检验C3沉默疗效",
-        "两次C3-siRNA给药使血浆C3下降超过98%",
-        "C3-siRNA减少神经肌肉接头补体损伤并减轻肌无力",
-        "低水平的C3和膜攻击复合物仍存在于神经肌肉接头"
+        "C3-siRNA显著降低血浆C3水平超过98%。",
+        "减少神经肌肉连接处膜攻击复合物及补体介导损伤。",
+        "部分保留乙酰胆碱受体功能，改善肌力及电生理表现。",
+        "即使低C3水平仍存在神经肌肉连接处补体激活迹象。"
       ],
       "intelligence": {
         "studyType": "机制研究",
-        "population": "大鼠被动转移型乙酰胆碱受体抗体阳性重症肌无力模型",
-        "keyFinding": "C3-siRNA给药显著降低血浆C3，减少神经肌肉接头补体激活和损伤，部分保护受体功能并减轻肌无力",
-        "clinicalImplication": "提示肝脏C3沉默可能作为辅助治疗策略缓解乙酰胆碱受体抗体阳性MG，需进一步验证转化潜力和长期安全性",
-        "reviewFocus": "重点关注C3-siRNA给药方案、补体活化检测手段及肌无力客观评估指标"
+        "population": "被动转移重症肌无力大鼠模型",
+        "keyFinding": "C3基因沉默显著减少补体活化及神经肌肉损伤，改善MG模型的肌无力表现",
+        "clinicalImplication": "支持针对肝脏C3沉默作为MG潜在辅助治疗策略，但需进一步临床验证",
+        "reviewFocus": "建议复核剂量方案、补体抑制效果的持续性及神经肌肉连接处低量补体激活的意义"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43114337/",
@@ -718,7 +873,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -738,19 +893,19 @@
       "issn": "1028-768X",
       "eissn": "",
       "abstract": "Oculopharyngeal muscular dystrophy (OPMD) is a rare and underdiagnosed muscular dystrophy, characterized by ptosis, bulbar weakness, and slowly progressive proximal weakness of the extremities, which may mimic myasthenia gravis (MG). Diagnostic challenges are related to overlapping manifestations, including fluctuating symptoms and partial response to MG treatment. We report the case of a 40-year-old woman previously diagnosed with seronegative MG for 5 years, with an episode of MG crisis with severe pneumonia. Despite optimal pyridostigmine dosing, she showed no significant improvement in ptosis, dysphonia, and dysarthria. Moreover, intermittent discontinuation of pyridostigmine did not result in clinical deterioration. Further evaluation revealed proximal extremity and neck weakness, a myogenic lesion on needle electromyography, and elevated creatine kinase, and lactate dehydrogenase. Genetic testing confirmed OPMD. This case highlights the diagnostic challenge of OPMD and prompts clinicians to consider the diagnosis in cases with manifestations similar to MG that show suboptimal or inconsistent response to adequate therapy.",
-      "zhSummary": "本文报道一例40岁女性患者，因重症肌无力（MG）表现被诊断为血清阴性MG并治疗5年，期间经历MG危象和严重肺炎。患者对吡啶斯的明治疗反应不明显且间断停药无明显恶化，进一步检查发现近端肢体及颈部无力、肌电图显示肌源性损伤，肌酸激酶及乳酸脱氢酶升高，最终基因检测确诊为眼咽型肌营养不良症（OPMD）。该病例提示OPMD与MG临床表现存在重叠，且对MG治疗反应不稳定，具有诊断挑战性，需在类似表现但治疗反应欠佳的病例中考虑OPMD可能。",
+      "zhSummary": "本病例报告描述一名40岁女性，原被诊断为免疫学阴性的重症肌无力（MG）5年，曾经历MG危象及严重肺炎。患者对吡啶斯的明治疗反应不佳，且间断停药后无明显病情加重。进一步检查发现近端肢体及颈部无力、肌源性电生理改变及肌酸激酶和乳酸脱氢酶升高，基因检测证实为眼咽型肌营养不良症（OPMD）。该病例强调OPMD与MG临床表现重叠，且对MG治疗反应不一，提示临床诊断时需警惕误诊。摘要未涉及其他方法和局限。",
       "keyPoints": [
-        "OPMD可表现为眼睑下垂、咽部肌无力和近端四肢无力，类似重症肌无力",
-        "OPMD患者对MG常规治疗反应有限，有波动表现导致诊断混淆",
-        "本病例治疗5年后通过肌电图及基因检测确诊为OPMD",
-        "临床应警惕对MG治疗反应不佳患者中存在OPMD的可能"
+        "OPMD表现可与MG相似，导致误诊风险",
+        "患者对MG标准治疗反应不一致",
+        "肌电图和生化指标提示肌源性损害",
+        "基因检测确诊OPMD"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "患有类似MG表现的患者，具体为眼咽型肌营养不良症患者",
-        "keyFinding": "患者原诊断为血清阴性MG且对治疗反应差，进一步检查确诊为OPMD",
-        "clinicalImplication": "提示临床上MG样表现且对治疗反应欠佳的患者应考虑OPMD，避免误诊误治",
-        "reviewFocus": "关注疾病的临床表现、肌电和基因诊断的准确性，及MG治疗效应的异质性"
+        "population": "眼咽型肌营养不良患者误诊为重症肌无力的临床病例",
+        "keyFinding": "患者确诊为OPMD，而非最初诊断的MG，且对MG治疗反应不佳",
+        "clinicalImplication": "提示临床在MG诊断及治疗效果不佳时，应考虑OPMD等鉴别诊断，避免误诊和治疗延误",
+        "reviewFocus": "本摘要重点在诊断过程和差异化诊断，关注临床表现与治疗反应的不一致性"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43111230/",
@@ -758,7 +913,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -778,19 +933,19 @@
       "issn": "2168-8184",
       "eissn": "",
       "abstract": "Polymyositis and myasthenia gravis (MG) are both autoimmune disorders with different pathophysiological mechanisms but similar clinical features. Polymyositis is one of the idiopathic inflammatory myopathies, characterised by endomysial inflammation and presents with symmetrical proximal muscle weakness, fatigue, and elevated muscle enzyme levels. MG is a neuromuscular junction disorder with clinical findings of fatigable weakness with ocular and bulbar involvement. Their coexistence is rare and may lead to significant diagnostic delay, hence, presenting this case can raise awareness of the concomitant occurrence of polymyositis and MG. We report a 68-year-old man who presented with progressive proximal muscle weakness and myalgia with markedly elevated creatine kinase levels of 6,435 U/L. He also developed fluctuating diplopia and evidence of left eye adduction failure on examination. These ocular features raised suspicion for neuromuscular junction involvement. Initial neurological, ophthalmological, and rheumatological assessments, together with imaging and negative serological testing, including acetylcholine receptor (AChR) and muscle-specific kinase antibodies (anti-MuSK), favoured polymyositis. Electromyography and MRI revealed classical myopathic changes in the pelvic girdle, thigh, and shoulder girdle musculature consistent with inflammatory myositis. Despite oral corticosteroids and methotrexate, the patient deteriorated with worsening ophthalmoplegia affecting both eyes, left eye blepharoptosis, and significant muscle weakness, requiring hospital admission, reflecting a suspected corticosteroid-induced exacerbation of MG. A repeat serological test subsequently revealed AChR antibody positivity, suggesting a probable diagnosis of MG with ocular predominance and myositis overlap. Following administration of intravenous methylprednisolone and intravenous immunoglobulin (IVIG), there was significant clinical improvement. After the initial response, rituximab was introduced as long-term immunosuppression. Ocular involvement is rare in inflammatory myopathies and should prompt evaluation for coexisting MG. This case report adds to the limited existing literature on MG-myositis overlap, highlighting the value of a multidisciplinary team approach in avoiding misdiagnosis and guiding treatment.",
-      "zhSummary": "本文报道一例68岁男性，表现为进行性近端肌无力和肌痛，伴高CK水平（6435 U/L）及波动性复视和左眼内收障碍。初步检查和影像支持多发性肌炎诊断，但治疗后眼肌麻痹加重，考虑皮质类固醇诱发重症肌无力（MG）恶化，后续检测发现乙酰胆碱受体抗体阳性，提示MG与多发性肌炎重叠。采用甲泼尼龙和静脉注射免疫球蛋白治疗后症状明显改善，长期免疫抑制用利妥昔单抗。该病例强调眼部表现提示同时存在MG的必要性及多学科诊疗价值。摘要未提及样本量及长期预后。",
+      "zhSummary": "本文报告了一例68岁男性，表现为进行性近端肌无力、肌痛及肌酸激酶显著升高，伴波动性复视和左眼内收障碍。初步诊断倾向多发性肌炎，影像及电生理支持炎症性肌病，抗体检测阴性。使用糖皮质激素及甲氨蝶呤治疗后病情恶化，复查后AChR抗体阳性，提示重症肌无力与肌炎重叠。经静脉甲强龙及免疫球蛋白治疗后明显好转，随后应用利妥昔单抗维持。该病例提示眼部受累的炎症性肌病应评估伴发重症肌无力，强调多学科诊疗的重要性。研究限制为单例报告，证据有限。",
       "keyPoints": [
-        "多发性肌炎和MG虽病理不同但临床相似，偶见重叠",
-        "患者初诊仅支持多发性肌炎，后发现MG相关抗体阳性",
-        "眼肌麻痹加重提示皮质类固醇可能诱发或恶化MG",
-        "多学科合作有助避免误诊及指导治疗"
+        "多发性肌炎与重症肌无力临床表现相似但机制不同",
+        "眼肌受累炎症性肌病应考虑合并重症肌无力",
+        "抗乙酰胆碱受体抗体可助诊断重症肌无力合并肌炎",
+        "多学科团队有助于纠正误诊及指导治疗"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "68岁男性，表现为多发性肌炎和重症肌无力重叠症状",
-        "keyFinding": "初诊表现支持多发性肌炎，后续检测乙酰胆碱受体抗体阳性，治疗调整后病情改善",
-        "clinicalImplication": "提醒临床关注多发性肌炎患者的眼部表现，以排查同时存在的MG，指导合理免疫治疗",
-        "reviewFocus": "需关注病例诊断过程与治疗应答，眼肌症状在鉴别MG与炎症性肌病中的作用"
+        "population": "68岁男性，可能同时患有重症肌无力和多发性肌炎",
+        "keyFinding": "患者初诊多发性肌炎，治疗后症状恶化，复查AChR抗体阳性，诊断合并重症肌无力，治疗调整后明显好转",
+        "clinicalImplication": "提醒临床重视炎症性肌病伴眼肌受累时可能合并重症肌无力，避免诊断延误，指导免疫治疗策略",
+        "reviewFocus": "建议人工复核病例诊断过程、神经肌肉功能评估及抗体检测，关注治疗响应和安全事件"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43109072/",
@@ -798,7 +953,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -818,19 +973,19 @@
       "issn": "2314-7156",
       "eissn": "2314-7156",
       "abstract": "Myasthenia gravis (MG) is an autoimmune neuromuscular disorder driven by pathogenic autoantibodies and sustained T-cell-mediated immune dysregulation. Clinical severity correlates poorly with autoantibody titers, highlighting the need for more informative biomarkers. Circulating blood microRNAs (miRNAs) and T-cell gene expression signatures have emerged as promising candidates, yet their cellular origin and relevance to MG remain unclear. In this study, we used qPCR to assess MG-associated miRNAs, T-cell transcription factors, immune checkpoint regulators, and inflammatory markers related to chronic activation, inflammation, and exhaustion in peripheral blood CD4 + and CD8 + T cells from patients with MG and age- and sex-matched healthy controls (HCs). We compared expression between groups and across MG subgroups and examined miRNA-mRNA associations. CD4 + T cells expressed higher levels of miR-30e-5p, miR-150-5p, and miR-21-5p than CD8 + T cells, supporting a possible contribution of CD4 + T cells to the miRNA pool in the blood. Compared with controls, CD4 + T cells from patients with MG showed an increased expression of miR-106b-3p, miR-210-3p, transcription factors (STAT1/3/4/5b/6, SMAD2/3, T-bet), checkpoint regulators (CTLA4, TIGIT, BTLA), and effector markers (ADA, CXCR5, IL2-RA, TNFSF12). Fewer differences were observed in CD8 + T cells in MG. Patterns of miRNA-mRNA associations shifted between MG and controls, and expression of many candidates varied across MG subgroups. These findings suggest selective alterations in the expression of several key T cell-related genes and miRNAs in CD4 + T cells, consistent with chronic activation and functional imbalance in MG. Integrated miRNA and mRNA profiling suggests that CD4 + T cells may represent a key cellular source of MG-associated serum biomarker signatures and can offer mechanistic insight and potential avenues for advancing biomarker development.",
-      "zhSummary": "本研究通过qPCR检测了重症肌无力（MG）患者外周血CD4+和CD8+ T细胞中与MG相关的miRNA、转录因子、免疫检查点调节因子及炎症标志物表达，分析其在MG不同亚组中的变化和miRNA-mRNA的关联。结果显示，CD4+ T细胞中miR-106b-3p、miR-210-3p及多种转录因子和免疫调节基因表达显著升高，提示CD4+ T细胞可能是MG血清生物标志物的主要来源并反映慢性激活及功能失衡。CD8+ T细胞差异较少。研究为MG的生物标志物开发提供了潜在线索，但未涉及因果关系和临床应用验证。",
+      "zhSummary": "本研究通过qPCR技术检测重症肌无力（MG）患者与健康对照外周血CD4+及CD8+ T细胞中的miRNA、转录因子、免疫检查点调节因子及炎症标志物表达。结果显示MG患者CD4+ T细胞中miR-106b-3p、miR-210-3p及多种转录因子和免疫检查点分子表达上调，而CD8+ T细胞变化较少。miRNA与mRNA的关联模式在MG患者中发生改变，不同MG亚组间表达存在差异，提示CD4+ T细胞在MG免疫异常及血清生物标志物中具有重要作用。研究未提及样本量及具体临床指标匹配，存在一定局限。",
       "keyPoints": [
-        "MG患者CD4+ T细胞中特定miRNA及转录因子表达显著升高",
-        "CD8+ T细胞在MG中的表达变化较CD4+较少",
-        "CD4+ T细胞可能是MG血清生物标志物的关键来源",
-        "miRNA-mRNA关联模式在MG患者与对照组中存在差异"
+        "MG患者CD4+ T细胞中若干miRNA和转录因子表达增加",
+        "CD8+ T细胞表达变化较少，差异不显著",
+        "miRNA与mRNA关联模式在MG患者中发生转变",
+        "不同MG亚组的基因表达存在变异"
       ],
       "intelligence": {
         "studyType": "机制研究",
-        "population": "重症肌无力患者及年龄性别匹配健康对照",
-        "keyFinding": "MG患者CD4+ T细胞中miR-106b-3p、miR-210-3p及多种转录因子与免疫检查点分子表达显著升高，提示慢性激活和功能失衡",
-        "clinicalImplication": "研究为MG血清生物标志物开发提供了潜在细胞来源及机制线索，但尚无临床验证",
-        "reviewFocus": "需关注样本量、亚组分类方法、miRNA与基因表达关联分析及其生物学意义"
+        "population": "重症肌无力患者与年龄性别匹配健康对照",
+        "keyFinding": "MG患者外周血CD4+ T细胞中miR-106b-3p、miR-210-3p及多种转录因子和免疫检查点分子表达显著上调",
+        "clinicalImplication": "提示CD4+ T细胞可能是MG血清生物标志物的主要来源，助力诊断及机制研究",
+        "reviewFocus": "重点关注MG分组、CD4+及CD8+ T细胞亚群的miRNA和mRNA表达差异"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108838/",
@@ -838,7 +993,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -858,19 +1013,19 @@
       "issn": "1863-2491",
       "eissn": "1863-2491",
       "abstract": "Obesity may increase the technical demands of minimally invasive thymectomy because of greater mediastinal adipose tissue and a potentially restricted operative workspace. Whether these challenges are associated with worse perioperative outcomes or impaired surgical quality after robotic extended thymectomy (RET), however, remains uncertain. We retrospectively analyzed 884 consecutive patients who underwent RET at a tertiary referral center between January 2011 and January 2026. Patients were stratified into obese (body mass index [BMI] ≥30 kg/m²) and non-obese groups, and 1:1 propensity score matching generated 201 matched pairs. Operative complexity, perioperative outcomes, and surgical quality were compared between groups. Among 884 patients, 201 (22.7%) had obesity. After 1:1 propensity score matching, 201 pairs were analyzed. Operative time was longer in patients with obesity than in those without obesity (153.8 ± 54.1 vs 143.5 ± 49.2 minutes; P = .046), with a 12.6-minute adjusted increase (95% CI, 5.5-19.7; P < .001). On continuous analysis, each 1-unit increase in body mass index was associated with a 2.07-minute increase in operative time (95% CI, 1.51-2.63; P < .001). In patients with myasthenia gravis without thymic tumor, median specimen weight was substantially greater among patients with obesity (168.0 [IQR, 102.0-251.0] vs 55.5 [IQR, 36.8-87.2] g; P < .001). Obesity was not statistically significantly associated with major complications (adjusted odds ratio [OR], 1.02; 95% CI, 0.39-2.65; P = .96) or overall complications (adjusted OR, 1.20; 95% CI, 0.76-1.89; P = .44). No significant differences were observed in phrenic nerve injury, chylothorax, chest tube duration, or hospital stay. Among patients with thymic epithelial tumors, lymph node yield and R0 resection rates were also comparable between groups. There were no perioperative deaths. Obesity was associated with modestly longer operative duration during robotic extended thymectomy but was not associated with worse perioperative outcomes or compromised oncological quality. These findings suggest that obesity alone should not preclude robotic extended thymectomy when performed in an experienced high-volume setting.",
-      "zhSummary": "本研究回顾性分析了884例接受机器人辅助扩大胸腺切除术患者，探讨肥胖是否增加手术复杂度及影响围手术期结局。通过倾向性评分匹配，比较肥胖组与非肥胖组手术时间、术中标本重量、并发症率及肿瘤切除质量。结果显示肥胖患者手术时间显著延长，但围手术期严重及总体并发症无显著差异，神经损伤、胸管置留时间及住院时长亦相似，肿瘤患者淋巴结采集和R0切除率一致。研究提示肥胖虽增加手术时间，但不影响手术安全性和肿瘤切除质量，适合经验丰富中心开展。该研究限制为单中心回顾性，未来需多中心验证。",
+      "zhSummary": "本研究回顾性分析了2011年至2026年间884例接受机器人延伸胸腺切除术（RET）患者，比较肥胖（BMI≥30 kg/m²）与非肥胖患者的术中复杂性、围手术期结局及手术质量。倾向评分匹配后分析了201对患者，结果显示肥胖患者手术时间略长（平均延长约12.6分钟），但围手术期主要及总体并发症发生率无显著差异，神经损伤、乳糜胸、引流管留置时间及住院时间相近。胸腺肿瘤患者的淋巴结清扫数量及R0切除率也无差异。研究提示肥胖虽增加操作难度，但不影响围手术期安全性及手术质量，且无围手术期死亡。研究限于单中心、回顾性设计，需谨慎推广。",
       "keyPoints": [
-        "肥胖患者机器人扩大胸腺切除手术时间延长约12.6分钟",
-        "肥胖不增加术中重大并发症和总体并发症风险",
-        "肥胖与神经损伤、胸管时间及住院时长无显著关联",
-        "肿瘤患者淋巴结采集和R0切除率在肥胖与非肥胖间无差异"
+        "肥胖患者RET手术时间显著延长约12.6分钟",
+        "肥胖不增加主要和总体围手术期并发症风险",
+        "肥胖组神经损伤、乳糜胸等术后指标无差异",
+        "胸腺肿瘤患者淋巴结清扫及R0切除率相当"
       ],
       "intelligence": {
-        "studyType": "回顾性队列研究",
-        "population": "接受机器人辅助扩大胸腺切除术的患者，部分伴重症肌无力及胸腺肿瘤",
-        "keyFinding": "肥胖患者手术时间较长，但无明显增加围手术期并发症及肿瘤切除质量下降",
-        "clinicalImplication": "肥胖本身不应作为机器人辅助扩大胸腺切除术的禁忌，适合经验丰富的高容量中心手术",
-        "reviewFocus": "研究设计为倾向性匹配队列，重点评估手术时间、并发症和肿瘤切除指标，涉及重症肌无力患者无安全信号"
+        "studyType": "队列研究（回顾性）",
+        "population": "接受机器人延伸胸腺切除术的成人患者，包含重症肌无力及胸腺肿瘤患者",
+        "keyFinding": "肥胖患者操作时间略增，但围手术期安全性及肿瘤切除质量无显著不利影响",
+        "clinicalImplication": "肥胖不应单独作为排除机器人延伸胸腺切除术的因素，支持高经验中心对肥胖患者开展该术式",
+        "reviewFocus": "重点评估术中操作复杂性、围手术期并发症、神经损伤发生率及肿瘤切除指标"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108249/",
@@ -878,7 +1033,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -898,19 +1053,19 @@
       "issn": "2253-1556",
       "eissn": "",
       "abstract": "Neonatal Fc receptor (FcRn) blockade with efgartigimod is an effective therapy for myasthenia gravis (MG), yet the systemic molecular changes beyond IgG clearance remain largely unknown. We performed longitudinal multi-omics profiling to characterize immune-metabolic alterations associated with FcRn blockade in MG. By utilizing a prospective cohort of MG treated with efgartigimod (n=10), longitudinal peripheral blood samples were collected for paired transcriptomic, proteomic, and metabolomic profiling. Longitudinal multi-omics analysis was performed to identify candidate molecular changes, which were further validated in a separate validation cohort (n=30). FcRn blockade was associated with changes in immune-related transcriptional signatures; transcriptomic analysis revealed altered enrichment of adaptive immune signatures and innate/interferon-related pathways. Metabolomics showed changes in sphingolipid-related metabolic profiles, including reduced sphingolipid species, lysophosphatidylcholine, phosphatidic acid, and acylcarnitines, along with altered amino acid metabolism. Proteomic profiling identified decay-accelerating factor (DAF) and gasdermin D (GSDMD) as candidate pharmacodynamic markers. In the validation cohort, serum DAF decreased from 78.55 ± 53.17 ng/mL to 24.21 ± 25.27 ng/mL, while GSDMD increased from 10.24 ± 3.71 ng/mL to 13.61 ± 4.48 ng/mL post FcRn blockade (both P < 0.0001). Longitudinal multi-omics profiling identifies peripheral molecular changes associated with FcRn blockade in MG, involving altered lipid metabolism and complement/inflammasome-related molecules. DAF and GSDMD may represent candidate pharmacodynamic markers reflecting treatment-associated molecular changes. NCT04535843.",
-      "zhSummary": "本研究针对重症肌无力患者，采用多组学方法纵向分析了接受Efgartigimod治疗后的外周血分子变化。通过前瞻性队列收集样本，进行转录组、蛋白质组和代谢组分析，并在另一个30人验证队列中确认主要发现。结果显示FcRn阻断治疗与免疫相关转录特征改变、鞘脂代谢变化及补体/炎症小体相关分子波动相关。确定DAF和GSDMD作为候选药效学标志物，治疗后DAF显著下降，GSDMD显著上升。研究揭示了FcRn阻断除IgG清除外的系统分子响应。摘要未涉及治疗效果、临床结局及安全性数据。",
+      "zhSummary": "本研究针对重症肌无力患者，利用前瞻性队列（治疗组n=10，验证组n=30），采用纵向多组学（转录组、蛋白组和代谢组）分析，探讨了使用FcRn阻断剂Efgartigimod后的外周血分子变化。结果显示FcRn阻断影响了免疫相关基因表达，改变了适应性及先天免疫通路和脂质代谢特征。蛋白组发现污染加速因子(DAF)下降，气体溶蛋白D(GSDMD)升高，二者在验证队列中均有显著变化。研究揭示了FcRn阻断治疗相关的分子标志物及代谢途径，但摘要未涉及临床疗效或安全性评估，样本量有限。",
       "keyPoints": [
-        "Efgartigimod阻断FcRn显著改变免疫相关转录组特征",
-        "代谢组显示鞘脂和氨基酸代谢异常改变",
-        "蛋白质组识别DAF与GSDMD作为药效学候选标志物",
-        "验证队列中DAF显著降低，GSDMD显著升高"
+        "FcRn阻断增强重症肌无力患者免疫转录谱及先天免疫通路变化",
+        "代谢组显示鞘脂类及氨基酸代谢受FcRn阻断影响",
+        "蛋白组中DAF下降，GSDMD升高，可能为药效学标志物",
+        "纵向多组学验证了FcRn阻断关联分子和代谢变化"
       ],
       "intelligence": {
         "studyType": "机制研究",
         "population": "重症肌无力患者",
-        "keyFinding": "FcRn阻断关联免疫和代谢路径变化，DAF由78.55±53.17降至24.21±25.27 ng/mL，GSDMD由10.24±3.71升至13.61±4.48 ng/mL（均P<0.0001）",
-        "clinicalImplication": "为FcRn阻断治疗在MG中的分子机制理解及药效学标志物开发提供参照，有助于未来疗效及安全性监测提升",
-        "reviewFocus": "建议关注全文中群体特征、分子检测方法、标志物临床相关性及各组学数据整合分析"
+        "keyFinding": "FcRn阻断治疗后血液中免疫转录信号及脂质代谢改变，蛋白DAF水平下降、GSDMD水平升高（均P<0.0001）",
+        "clinicalImplication": "为FcRn阻断剂在MG治疗中的分子作用机制提供线索，DAF和GSDMD有望作为药物作用监测指标",
+        "reviewFocus": "建议重点复核研究设计的样本量、验证队列设置及药效学标志物的稳定性和特异性"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43107414/",
@@ -918,7 +1073,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -938,19 +1093,19 @@
       "issn": "2666-6065",
       "eissn": "2666-6065",
       "abstract": "Large-scale, prospectively designed studies are needed to characterize clinical profiles, treatment exposure, and disease burden in myasthenia gravis (MG) cohorts in China. We aimed to describe these features using baseline data from a multicenter cohort (MG-China). We conducted a baseline cross-sectional analysis of MG-China, an ongoing prospective registry comprising a tertiary-hospital, referral-based, quota-enriched cohort. Between September 2024 and June 2025, 1199 patients with MG were enrolled at 32 tertiary hospitals across China. Baseline and retrospectively reconstructed historical medical data were collected, including demographics, clinical assessments (Quantitative Myasthenia Gravis [QMG) Score, Myasthenia Gravis Activities of Daily Living [MG-ADL) score), and treatment regimes. This study is registered with ClinicalTrials.gov (NCT06700616). Very late-onset patients (≥65 years; n = 284 [23.7%]) showed a higher burden of comorbidity and significantly greater residual disease burden, as reflected by higher QMG and MG-ADL scores and lower EQ-5D utility values. Refractory MG (n = 267 [22.3%]) showed a longer disease duration and consistently greater disease burden across all clinical measurements. Targeted biologics exposure was more frequent among patients with refractory MG and those with very late-onset age. Among participants enrolled in this tertiary-hospital referral-based cohort, clinical characteristics and disease burden differed across age-at-onset and disease severity subgroups. Very late-onset and refractory MG were associated with greater residual disease burden at enrollment. Prospective follow-up of this cohort will be important for identifying factors independently associated with disease burden and for clarifying how treatment selection and timing relate to long-term clinical outcomes. AstraZeneca Global R&D (China) Co., Ltd.",
-      "zhSummary": "本研究基于MG-China多中心队列的基线横断面数据，描述了中国重症肌无力（MG）患者的临床特征、治疗暴露及疾病负担。共纳入1199例患者，收集人口学、临床评分及治疗信息。结果显示，极晚发型MG患者（≥65岁）伴随较高合并症及更重残留疾病负担，难治性MG患者病程更长且疾病负担更重。靶向生物制剂使用在这两类患者中更常见。研究强调未来随访对识别影响疾病负担因素及治疗选择时机的重要性。摘要未涉及研究局限性细节。",
+      "zhSummary": "本研究基于中国多中心MG-China队列的基线横断面数据，描述了重症肌无力（MG）患者的临床特征、治疗情况及疾病负担。共纳入1199例患者，收集了人口学资料、临床评估（QMG、MG-ADL）及治疗方案。结果显示，晚发型（≥65岁）患者合并症多且疾病负担较重，难治性MG患者病程更长且疾病负担更大。难治性及晚发患者更常使用靶向生物制剂。该队列未来的前瞻随访有助于明确影响疾病负担的独立因素及治疗选择与预后的关系。研究受限于基线横断面设计，暂无法推断因果。 ",
       "keyPoints": [
-        "纳入1199例来自中国32家三级医院的MG患者。",
-        "极晚发型MG患者合并症多，残留疾病负担显著更重。",
-        "难治性MG患者病程更长，疾病负担持续较高。",
-        "难治型及极晚发型患者靶向生物制剂使用率较高。"
+        "晚发型MG患者（≥65岁）合并症多，疾病负担高",
+        "难治性MG患者病程长，临床疾病负担显著增加",
+        "靶向生物制剂主要用于难治性及晚发型患者",
+        "不同发病年龄及疾病严重度亚组临床特征与负担存在差异"
       ],
       "intelligence": {
-        "studyType": "队列研究",
-        "population": "中国重症肌无力患者，三级医院转诊来源",
-        "keyFinding": "极晚发型（≥65岁）和难治型MG患者基线残留疾病负担较重，靶向生物制剂使用频率较高",
-        "clinicalImplication": "提示不同年龄及疾病严重度亚组患者的疾病负担差异，为后续个体化治疗策略提供参考",
-        "reviewFocus": "全文复核基线数据收集方法、亚组定义（极晚发型、难治型）、疾病负担评估指标及治疗暴露情况"
+        "studyType": "队列研究（基线横断面分析）",
+        "population": "中国32家三级医院收治的1199例重症肌无力患者",
+        "keyFinding": "晚发型及难治性MG患者在临床评估指标（QMG、MG-ADL）和生活质量方面病情负担更重，靶向生物制剂使用频率较高",
+        "clinicalImplication": "提示需关注晚发型及难治性MG患者的疾病管理和治疗调整，为中国MG患者的临床治疗和生物制剂使用提供基线数据支持",
+        "reviewFocus": "重点关注基线数据收集方法、亚组划分依据（年龄发病与难治性）、疾病负担评估工具和生物制剂使用情况"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106991/",
@@ -958,7 +1113,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -978,19 +1133,19 @@
       "issn": "2949-8201",
       "eissn": "2949-8201",
       "abstract": "Immune checkpoint inhibitors (ICIs) often induce immune-related adverse events (irAEs). A potentially fatal irAE is immune-related (ir) myositis and ir-myocarditis, particularly the ir-myositis-myocarditis-myasthenia overlap (ir-MMM). Evidence derives from trials, pharmacovigilance and specialist-centre series, leaving population-based incidence and phenotype-specific risk poorly defined. In a retrospective, population-based cohort, we included all adult patients with cancer treated with ICIs (anti-programmed cell death protein 1/anti-programmed death-ligand 1 and/or anti-cytotoxic T-lymphocyte-associated protein 4) in the Region of Southern Denmark from September 2013 to December 2024. Natural language processing of electronic health records and laboratory data identified potential cases, which were confirmed by expert adjudication. Patients were classified as having isolated ir-myositis, isolated ir-myocarditis or ir-myositis-myocarditis overlap; bulbar/ocular involvement defined ir-MMM. Primary outcomes were phenotype distribution and toxicity-related mortality. Among 2893 ICI-treated patients, 53 (1.8%) developed ir-myositis and/or ir-myocarditis: isolated ir-myositis in 13 of 53 (24%), isolated ir-myocarditis in 12 of 53 (23%), and overlap in 28 of 53 (53%), including 15 (28%) with ir-MMM. Five (9%) died of toxicity, all in the overlap group, and four of five (80%) had ir-MMM. Dyspnoea and bulbar/ocular symptoms were present in 100% and 80% of fatal cases. Median peak high-sensitivity cardiac troponin T (hs-cTnT) was nearly 10-fold higher in fatal (2540 ng/l) than in nonfatal cases (274 ng/l). Isolated ir-myositis caused no deaths but was long-lasting (92% experienced for >6 months). Ir-myositis and/or ir-myocarditis occurred in ∼2% of ICI-treated patients. Mortality was confined to overlap, particularly ir-MMM, and was associated with dyspnoea, bulbar/ocular symptoms and markedly elevated hs-cTnT concentration, features not captured by Common Terminology Criteria for Adverse Events (CTCAE) grading. Our findings support phenotype-based risk stratification over CTCAE grading.",
-      "zhSummary": "该研究回顾性分析了丹麦南部地区使用免疫检查点抑制剂（ICI）治疗的2893例癌症患者中发生免疫相关肌炎和/或心肌炎的情况。通过电子健康记录和专家确认，识别出53例（1.8%）患者出现相关不良事件，包含孤立肌炎、孤立心肌炎及两者重叠（ir-MMM）。重叠型患者死亡率较高（9%），尤其是伴有球状/眼部表现的ir-MMM。死亡病例均表现呼吸困难，hs-cTnT显著升高。孤立肌炎无致死案例但病程长。研究指出传统不良事件分级未能充分反映严重性，支持基于表型的风险分层。研究局限未详述。",
+      "zhSummary": "本研究回顾丹麦南部地区2013年至2024年间所有接受免疫检查点抑制剂治疗的成人癌症患者，评估免疫相关肌炎(ir-myositis)、心肌炎(ir-myocarditis)及其重叠综合征(ir-MMM)的发生率、临床表现及相关毒性死亡率。通过电子健康记录自然语言处理识别病例，经专家确认后分类。结果显示2%的患者出现此类免疫相关不良事件，死亡仅发生于重叠综合征，尤其是伴有球部和眼部症状的ir-MMM，相关临床表现及心肌损伤标志物明显升高。研究强调基于表型的风险分层优于传统CTCAE分级。",
       "keyPoints": [
-        "ICI治疗患者中约1.8%发生免疫相关肌炎和/或心肌炎",
-        "53%患者为肌炎与心肌炎重叠型，其中28%为ir-MMM",
-        "重叠型尤其ir-MMM患者死亡率较高，相关症状包括呼吸困难和球状/眼部表现",
-        "hs-cTnT峰值在死亡患者显著升高，孤立肌炎无死亡但病程长"
+        "ICIs治疗患者中约2%发生免疫相关肌炎和/或心肌炎。",
+        "53例患者中53%表现为肌炎和心肌炎重叠，其中28%为ir-MMM。",
+        "所有毒性导致死亡病例均为重叠组，80%为ir-MMM，伴有明显呼吸困难和球部/眼部症状。",
+        "致死病例的高敏肌钙蛋白T峰值显著高于非致死病例。"
       ],
       "intelligence": {
         "studyType": "回顾性队列研究",
-        "population": "接受免疫检查点抑制剂治疗的成年癌症患者",
-        "keyFinding": "约2%患者发生ir-myositis和/或ir-myocarditis，死亡仅见于重叠型，尤其是ir-MMM，且与临床表现及hs-cTnT升高相关",
-        "clinicalImplication": "提示对免疫相关肌无力样综合征患者应结合表型风险进行监测，传统CTCAE分级可能不足以评估严重性",
-        "reviewFocus": "人工复核电子健康记录筛查与专家确认的方法、不同表型的分布及死亡率、关键临床表现与生物标志物关联"
+        "population": "接受免疫检查点抑制剂治疗的成人癌症患者",
+        "keyFinding": "ir-myositis及/或ir-myocarditis发生率约2%，死亡仅见于重叠型，特别是伴球部/眼部症状的ir-MMM，且高敏肌钙蛋白T显著升高。",
+        "clinicalImplication": "提示基于临床表型的风险评估优于传统毒性分级，有助于免疫治疗相关重症肌无力样并发症的识别与管理。",
+        "reviewFocus": "重点复核病例识别方法、临床表型分类、死亡风险关联指标及其与CTCAE分级的相关性。"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105153/",
@@ -998,7 +1153,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -1018,19 +1173,19 @@
       "issn": "2050-0904",
       "eissn": "",
       "abstract": "Achalasia and myasthenia gravis cause dysphagia through different mechanisms and may be difficult to distinguish when they occur in the same patient. A 57-year-old man with a 32-year history of achalasia treated with recurrent endoscopic dilations developed a new 3-month history of difficulty initiating swallowing, which worsened later in the day, together with fatigable proximal weakness, diplopia, and ptosis. Examination revealed bilateral ptosis, diplopia, and exertional proximal weakness. Endoscopy revealed a markedly dilated esophagus with retained fluid and food residue. Chest computed tomography revealed no radiographic evidence of thymoma. Antibody testing and electrodiagnostic studies were unavailable. The clinical pattern was considered compatible with probable bulbar-onset myasthenia gravis superimposed on long-standing achalasia. The patient received pyridostigmine, followed by corticosteroids and azathioprine, with pneumatic dilation planned as needed for esophageal retention. The clinical course was uneventful for myasthenic crisis, and neither intravenous immunoglobulin nor plasmapheresis was required, leading to good clinical improvement in the patient. This case highlights the importance of reassessing the nature of dysphagia when its characteristics change in patients with established achalasia. However, because objective neuromuscular-junction testing was unavailable, the diagnosis should be presented as clinically probable rather than confirmed solely by treatment response.",
-      "zhSummary": "本病例报告描述了一例57岁男性，具有32年食管弛缓症病史，近期出现病程改变，包括吞咽困难加重、疲劳性近端无力、复视及眼睑下垂。体检及影像检查提示可能存在球后型重症肌无力叠加长期食管弛缓症，尽管缺乏抗体及电生理检查支持。治疗包括吡啶斯的明、皮质类固醇及硫唑嘌呤，临床症状明显改善，未发生重症肌无力危象。此案例强调在既往食管弛缓症患者吞咽困难性质变化时应重新评估神经肌肉病变可能，但诊断仍需谨慎，不能仅凭治疗反应确诊。",
+      "zhSummary": "报告一例57岁男性，长期食管贲门失弛缓症患者，新出现吞咽启动困难伴疲劳性近端无力、复视及眼睑下垂。检查发现淋巴瘤无体征，内镜示食管明显扩张。临床诊断为重症肌无力（疑似球麻痹型）叠加已知食管失弛缓症。患者接受吡啶斯的明、皮质类固醇与硫唑嘌呤治疗，症状改善，无危象发生。本文强调当食管失弛缓症患者吞咽障碍特征变化时应重新评估诊断，但因缺乏神经肌肉接头检测，该MG诊断为临床疑似。",
       "keyPoints": [
-        "食管弛缓症与重症肌无力均可引起吞咽困难且机制不同",
-        "患者新出现吞咽启动困难及典型重症肌无力表现",
-        "缺乏抗体和神经电生理数据，诊断为临床可能的球后型重症肌无力",
-        "药物治疗有效改善症状，无重症肌无力危象发生"
+        "重症肌无力和贲门失弛缓症吞咽障碍机制不同",
+        "病例患者32年贲门失弛缓症基础上出现新发MG症状",
+        "治疗包括吡啶斯的明及免疫抑制剂，症状明显改善",
+        "诊断缺乏神经肌肉功能检测，仅为临床疑似"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "长期食管弛缓症患者合并怀疑球后型重症肌无力",
-        "keyFinding": "在长期食管弛缓症患者中，出现新的吞咽困难并伴眼肌症状，应考虑重症肌无力叠加，治疗后症状改善",
-        "clinicalImplication": "提示临床应警惕食管弛缓症患者症状改变可能提示重症肌无力，强化鉴别诊断和治疗调整",
-        "reviewFocus": "人工复核需重点关注诊断依据有限及治疗反应非确诊证据的说明"
+        "population": "长期食管贲门失弛缓症患者合并疑似球麻痹型重症肌无力",
+        "keyFinding": "患者新出现肌无力相关神经肌肉症状，接受治疗后临床改善，未出现危象",
+        "clinicalImplication": "提示在既往食管异常患者吞咽障碍特点改变时，应考虑重症肌无力可能并存，进行必要的诊断评估",
+        "reviewFocus": "因未进行神经肌肉接头抗体及电生理检查，诊断依赖临床表现及治疗反应，需关注诊断标准和排除其他病因"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105093/",
@@ -1038,7 +1193,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -1058,19 +1213,19 @@
       "issn": "2193-8253",
       "eissn": "",
       "abstract": "Generalized (gMG) and refractory (rgMG) myasthenia gravis (MG) remain poorly characterized. The RELIEF study aims to clarify their epidemiology in France. Patients with MG, gMG, and rgMG were identified between 2014 and 2023 using specific ICD-10 diagnosis codes and treatment algorithms in the French National Health Data System (SNDS). Annual crude prevalence and incidence rates were calculated per million inhabitants, using INSEE's estimate of the French population. Patient characteristics and comorbidities were evaluated for the 2023 prevalent population. Among 24,033 patients with MG, 11,954 (49.7%) had gMG, and 3966 (16.5%) had rgMG. In adults, MG crude prevalence estimates increased from 249 to 331 per million between 2014 and 2023, while it rose from 91 to 172 for gMG and from 24 to 60 for rgMG. Incidence showed limited year-to-year variation, reaching 20.5 (MG), 16.5 (gMG), and 5.8 (rgMG) per million in 2023. In 2022, MG was newly diagnosed in nearly equal numbers of men (557) and women (553), and its crude incidence estimates ranged from 3.3 to 48.7 per million in individuals under 18 and those ≥ 80 years, respectively. Similar patterns were observed for gMG and rgMG. Common comorbidities in patients with MG were diabetes (12.4%), depressive episodes (3.7%), and thymus neoplasm (2.5%), with thymus neoplasm reported for 4.2% and 4.3% of patients with gMG and rgMG, respectively. The RELIEF study provides a comprehensive assessment of the MG, gMG, and rgMG epidemiology in France using claims-based identification algorithms. These updated nationwide estimates may support future epidemiological research and healthcare planning. Myasthenia gravis is a rare disease that causes muscle weakness and can become more severe over time. Some patients develop generalized myasthenia gravis, in which several muscle groups are affected, while others develop refractory myasthenia gravis, meaning that the disease does not respond well to standard treatments. Despite their severity, these forms remain poorly characterized. Using data from the French National Health Data System, which covers most of the population, this study analyzed patients diagnosed between 2014 and 2023 and measured the number of people living with the disease and the number of new cases each year. The analysis identified 24,033 patients with myasthenia gravis, 11,954 with generalized disease, and 3966 with refractory disease. In 2023, the prevalence of myasthenia gravis was 331 cases per million inhabitants, and the incidence was 20.5 new cases per million inhabitants. The disease affected men and women in similar proportions but became more common with age, particularly in those ≥ 80 years. Many patients also had other conditions, including diabetes, depression, and tumors of the thymus (a small organ in the chest involved in immune function). Overall, these findings provide important information to help better estimate the disease burden and support healthcare planning, particularly in the context of emerging treatment options.",
-      "zhSummary": "本回顾性队列研究利用法国国家健康数据系统的医保理赔数据，识别2014至2023年间重症肌无力（MG）患者及其广泛型（gMG）、难治型（rgMG）亚型，分析其患病率、发病率及共病情况。2023年MG成年患者粗患病率为331/百万，发病率20.5/百万。gMG和rgMG分别占49.7%和16.5%。MG患者男女分布均衡，发病率随年龄增长显著升高。常见共病为糖尿病、抑郁症及胸腺肿瘤。研究基于理赔识别算法，数据覆盖广泛，但限于行政数据库，缺乏临床详细信息。",
+      "zhSummary": "本研究基于法国国家健康数据库，回顾性分析2014至2023年期间重症肌无力（MG）、广泛型MG（gMG）及难治型MG（rgMG）的流行病学特征。共纳入24033例MG患者，其中gMG占49.7%，rgMG占16.5%。成人MG的估计患病率从2014年的249例/百万增至2023年的331例/百万，gMG和rgMG患病率同期均显著上升。发病率在2023年分别为20.5、16.5和5.8例/百万。MG男女患病比例接近，且年龄较大者患病率更高。常见合并症包括糖尿病、抑郁症及胸腺肿瘤。研究限于基于诊断编码和治疗算法的数据库数据，可能存在诊断准确性和临床细节不足。该研究为法国MG不同类型的流行病学提供了系统描述，有利于未来研究和医疗资源规划。",
       "keyPoints": [
-        "法国2014-2023年MG成年患者患病率从249升至331/百万",
-        "2023年MG发病率为20.5/百万，男女比例相当",
-        "gMG占MG患者49.7%，rgMG占16.5%",
-        "MG患者糖尿病、抑郁和胸腺肿瘤是主要共病"
+        "法国2014-2023年MG患病率和发病率呈上升趋势",
+        "gMG和rgMG分别占MG患者的约50%和16.5%",
+        "MG男女发病比较接近，老年患者患病率升高",
+        "常见合并症为糖尿病、抑郁及胸腺肿瘤"
       ],
       "intelligence": {
-        "studyType": "回顾性队列研究",
-        "population": "法国重症肌无力患者，包含广泛型和难治型",
-        "keyFinding": "2023年MG患病率331/百万，gMG、rgMG患病率均显著增加，常见共病包括糖尿病和胸腺肿瘤",
-        "clinicalImplication": "提供法国MG及其亚型最新流行病学数据，有助于疾病负担估计和未来医疗规划，支持新疗法应用环境评估",
-        "reviewFocus": "建议审查MG和亚型的定义标准、难治性判定算法及共病数据的准确性和代表性"
+        "studyType": "回顾性数据库队列研究",
+        "population": "法国重症肌无力患者，包括广泛型和难治型患者",
+        "keyFinding": "MG总患病率2023年达到331例/百万，难治型MG患病率显著增加至60例/百万",
+        "clinicalImplication": "为MG疾病负担评估和医疗资源配置提供数据支持，有助于制定针对广泛型及难治型患者的管理策略",
+        "reviewFocus": "需重点关注MG及其不同亚型的定义、诊断编码准确性、患者分型标准及合并症报告"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106422/",
@@ -1078,7 +1233,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -1098,19 +1253,19 @@
       "issn": "1664-3224",
       "eissn": "1664-3224",
       "abstract": "Neuromyelitis optica spectrum disorder (NMOSD) is a rare spectrum autoimmune disease of the central nervous system, primarily characterized by recurrent episodes of severe optic neuritis and myelitis. Area postrema syndrome (APS) is a common manifestation of NMOSD that is often misdiagnosed initially. Myasthenia gravis (MG) is another uncommon autoimmune disease that occasionally coexists with NMOSD. To date, there are no approved therapies specifically for NMOSD coexists with autoimmune disease. Inebilizumab is a humanized anti-CD19 monoclonal antibody used to treat autoimmune diseases associated with CD19-positive B cells. The first global approval of inebilizumab for the treatment of adult patients with aquaporin-4 antibody (AQP4)-IgG-seropositive NMOSD was announced in June 2020. We present two patients with AQP4-IgG-positive NMOSD and coexisting autoimmune disease. One patient presented with APS and coexisting systemic lupus erythematosus (SLE), and the other had established, clinically stable NMOSD and newly diagnosed acetylcholine receptor (AChR)-IgG-positive generalized MG. Both patients showed significant clinical improvement following treatment with inebilizumab, and no relapse has been recorded to date. The two cases highlight the potential efficacy of inebilizumab in the treatment of NMOSD. The findings suggest that inebilizumab may be an effective therapeutic option for patients with NMOSD, particularly those who are seropositive for AQP4-IgG or have coexisting autoimmune diseases.",
-      "zhSummary": "本报告介绍两例AQP4-IgG阳性的神经脊髓炎光谱障碍（NMOSD）合并自身免疫病患者的病例，一例伴系统性红斑狼疮（SLE）出现后区综合征，另一例为既往稳定NMOSD合并新诊断的广泛型重症肌无力（MG）。两患者使用Inebilizumab治疗后临床显著改善，且目前无复发。研究提示Inebilizumab在AQP4-IgG阳性NMOSD患者及合并自身免疫病的患者中可能有效，但基于病例报告，证据有限。",
+      "zhSummary": "本病例系列报道了两例AQP4-IgG阳性的视神经脊髓炎谱系障碍(NMOSD)合并自身免疫疾病患者，一例伴系统性红斑狼疮(SLE)及后区综合征(APS)，另一例伴重症肌无力(MG)。两例患者均接受抗CD19单抗inebilizumab治疗后临床显著改善，且未见复发。该研究基于案例观察，提示inebilizumab或为此类复杂病情患者的潜在有效治疗选择，但限于病例数量和非对照设计，尚需更多研究验证。",
       "keyPoints": [
-        "NMOSD是一种以复发性视神经炎和脊髓炎为主的罕见自身免疫病。",
-        "两例患者分别合并APS和SLE或MG，均为AQP4-IgG阳性。",
-        "Inebilizumab治疗后两例患者临床均显著改善，无复发。",
-        "该药物或为合并自身免疫病的NMOSD患者潜在有效治疗选择。"
+        "NMOSD常伴自身免疫疾病如SLE和MG，治疗选择有限",
+        "Inebilizumab为抗CD19单抗，已获AQP4-IgG阳性NMOSD批准应用",
+        "两例合并自身免疫病NMOSD患者用药后症状改善，无复发",
+        "病例观察提示inebilizumab可能在多重自身免疫背景NMOSD中有效"
       ],
       "intelligence": {
         "studyType": "病例报告",
-        "population": "AQP4-IgG阳性NMOSD患者，合并系统性红斑狼疮或重症肌无力",
-        "keyFinding": "两例患者接受Inebilizumab治疗后症状明显改善，未见复发",
-        "clinicalImplication": "提示Inebilizumab可能适用于合并自身免疫病的NMOSD患者，对重症肌无力患者间接相关，尚需更多证据",
-        "reviewFocus": "需进一步关注病例详细临床数据、长期疗效安全性及MG诊断标准等"
+        "population": "AQP4-IgG阳性NMOSD合并自身免疫病患者",
+        "keyFinding": "两例患者经inebilizumab治疗后均表现出明显临床改善，且未发生病情复发",
+        "clinicalImplication": "inebilizumab可能成为合并MG等自身免疫疾病NMOSD患者的治疗选项，对MG治疗间接相关，提示抗B细胞治疗的潜力",
+        "reviewFocus": "需重点审查治疗效果的临床评估指标、安全性信息及合并自身免疫病患者的具体反应"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43105114/",
@@ -1118,7 +1273,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -1153,7 +1308,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -1173,19 +1328,19 @@
       "issn": "1872-8332",
       "eissn": "1872-8332",
       "abstract": "With the growing use of immune checkpoint inhibitors (ICIs) in thymic epithelial tumours (TETs), immune-related adverse events (irAEs) have emerged as a critical safety concern in this rare malignancy. This study aimed to quantify irAE incidence and organ-specific patterns across TET subtypes through meta-analysis and to characterise real-world toxicity signals using pharmacovigilance data. We systematically searched PubMed, Embase, Web of Science, and the Cochrane Library for studies on ICI-based therapy in TETs. Data from eligible studies were pooled for meta-analysis. Additionally, a disproportionality analysis of ICI-associated toxicities was conducted using the FDA Adverse Event Reporting System (FAERS) database. Twenty-six studies (797 patients) were analysed. Pooled all-grade irAE incidence was 57.7 % (95 % CI 40.7-73.0 %); grade ≥ 3 events occurred in 14.5 %. Severe irAEs were markedly more frequent in thymoma than thymic carcinoma (49.1 % vs. 10.2 %), with a predominant cardiac-neuromuscular clustering pattern (myositis 33.3 %, myocarditis 28.0 %, myasthenia gravis 12.0 %) and frequent thyroid dysfunction (27.8 %), whereas thymic carcinoma showed a more diffuse and generally less severe toxicity profile. FAERS data revealed a higher fatal proportion among reported irAE cases (26.1 %) versus prospective cohorts (0.1 %), underscoring a potential gap between real-world and trial-reported fatality.Disproportionality analysis further identified elevated cardiac and neuromuscular toxicity signals in TETs compared with non-TET malignancies. Median irAE onset was 16 days. TETs exhibit histology-specific irAE profiles characterised by early onset and high severity. The marked gap between real-world and trial-reported fatality rates suggests that current prospective data may underestimate the true risk. These findings support protocolised cardiac and neuromuscular monitoring from the first treatment cycle, with risk stratification by histological subtype.",
-      "zhSummary": "本研究通过系统综述与Meta分析整合了26项涉及797名胸腺上皮肿瘤患者的免疫检查点抑制剂治疗相关免疫相关不良事件（irAEs）数据，结合FDA不良事件报告系统的药物警戒分析，量化了irAEs的发生率及其组织学亚型特异性模式。结果显示，所有级别irAE发生率为57.7%，≥3级严重事件为14.5%，胸腺瘤患者严重irAE显著高于胸腺癌，主要表现为心脏-神经肌肉毒性聚集，且发病中位时间为16天。现实世界死亡率高于临床试验报道，提示当前前瞻性研究可能低估风险。研究支持根据组织学亚型早期加强心脏和神经肌肉监测。",
+      "zhSummary": "本研究通过系统综述、Meta分析及药物警戒数据库分析，评价了免疫检查点抑制剂（ICI）在胸腺上皮肿瘤（TETs）中免疫相关不良事件（irAEs）的发生率及组织学特异性病变模式。纳入26项研究共797例患者，发现总体irAE发生率为57.7%，严重者占14.5%。胸腺瘤相较于胸腺癌表现出更高严重irAE率，主要为心脏-神经肌肉相关毒性和甲状腺功能异常。FDA不良事件报告系统数据显示真实世界的死亡率（26.1%）显著高于前瞻性队列（0.1%），提示临床试验可能低估风险。研究建议根据组织学亚型从首次治疗即加强心脏和神经肌肉监测。",
       "keyPoints": [
-        "所有级别免疫相关不良事件发生率约58%，严重事件占14.5%",
-        "胸腺瘤较胸腺癌更易出现严重心脏和神经肌肉毒性",
-        "现实世界死亡率远高于临床试验报告",
-        "irAEs多见于治疗后16天内出现，应早期监测"
+        "胸腺瘤患者严重免疫毒性发生率显著高于胸腺癌",
+        "心肌炎、肌炎及重症肌无力为主要免疫相关严重不良事件",
+        "FDA数据库显示真实世界死亡率远高于临床试验报告",
+        "建议根据组织类型早期开展心脏和神经肌肉监测"
       ],
       "intelligence": {
         "studyType": "系统综述/Meta分析及药物警戒研究",
         "population": "胸腺上皮肿瘤患者接受免疫检查点抑制剂治疗",
-        "keyFinding": "胸腺瘤患者发生严重irAEs比例显著高于胸腺癌，且以心脏和神经肌肉毒性为主，irAE中位发病时间16天，现实世界致死率高于临床试验",
-        "clinicalImplication": "提示需依据胸腺肿瘤组织学亚型从首次治疗起加强心脏及神经肌肉监测，以识别和管理免疫相关不良事件风险。对MG患者相关神经肌肉毒性具有间接提示意义",
-        "reviewFocus": "重点关注免疫相关不良事件的发生率、严重度、组织学亚型差异、发病时间及现实世界与临床试验报告的安全性差异"
+        "keyFinding": "胸腺瘤患者严重irAE发生率达49.1%，主要表现为心脏-神经肌肉损害，真实世界死亡率显著高于临床试验报告",
+        "clinicalImplication": "提示免疫检查点抑制剂治疗TETs需密切监测心脏及神经肌肉毒性，特别是胸腺瘤，尚需警惕真实世界中更高的严重不良事故风险，对MG患者安全监测具有参考价值",
+        "reviewFocus": "评价免疫毒性发生率及组织学差异，结合药物警戒数据探讨真实世界安全性，重点关注严重免疫相关不良事件及其发病时间"
       },
       "translationStatus": "translated",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103180/",
@@ -1193,242 +1348,7 @@
         "sourceType": "PubMed",
         "evidenceLevel": "文献摘要",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
-        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
-      },
-      "tags": [
-        "latest",
-        "PubMed",
-        "免疫机制"
-      ]
-    },
-    {
-      "id": "latest-43101555",
-      "pmid": "43101555",
-      "title": "Peripheral nerve involvement in a family with neuronal intranuclear inclusion disease: a case report.",
-      "journal": "Frontiers in genetics",
-      "authors": "Ziyang Huang, Lina Zhang, Zheng Wang, Tian Zhang, Jiefang Chen, Meiduo Gesang",
-      "date": "2026-01-01",
-      "indexedAt": "2026-11-27",
-      "issn": "1664-8021",
-      "eissn": "",
-      "abstract": "Neuronal intranuclear inclusion disease (NIID) is a rare neurodegenerative disorder characterized by a broad spectrum of clinical manifestations, including progressive dementia, limb weakness, cerebellar ataxia, and autonomic dysfunction. Peripheral nerve involvement is a recognized clinical feature of NIID and may be prominent in patients with NOTCH2NLC GGC repeat expansions. We report a familial case of NIID with prominent peripheral nerve involvement in a 48-year-old woman. The patient developed asymmetric limb weakness, sensory deficits on neurological examination, and postural tremor without the characteristic corticomedullary junction hyperintensity on diffusion-weighted imaging. Myasthenia gravis and anxiety-related episodes were initially considered during the diagnostic evaluation, but subsequent investigations supported a diagnosis of NIID. Nerve conduction studies revealed reduced conduction velocities in multiple motor and sensory nerves, raising suspicion of NIID. The diagnosis was confirmed by identification of a NOTCH2NLC GGC repeat expansion and skin biopsy showing intranuclear inclusions. Family screening identified additional NOTCH2NLC GGC repeat-expansion carriers, including the proband's younger brother, who showed electrophysiological abnormalities suggestive of subclinical peripheral nerve involvement despite the absence of overt neurological symptoms. NIID may exhibit substantial phenotypic heterogeneity and may present with prominent peripheral nerve involvement even in the absence of characteristic corticomedullary DWI abnormalities. Electrophysiological abnormalities may also be detected in clinically asymptomatic expansion carriers. Although this observation is based on a single family and has limited representativeness, it provides a rationale for further evaluation in larger cohorts.",
-      "zhSummary": "本病例报告描述一48岁女性家族性神经元核内包涵体病（NIID）患者，表现为外周神经明显受累，包括肢体无力和感觉障碍。诊断通过NOTCH2NLC GGC重复扩增和皮肤活检确认。神经传导研究显示多条运动和感觉神经传导速度减慢。家族筛查发现无明显症状的携带者也有电生理异常，提示NIID临床表现异质，外周神经损害可在无典型脑影像改变时出现。该结论基于单一家族，代表性有限，需更大规模进一步验证。",
-      "keyPoints": [
-        "NIID可伴随显著外周神经损伤表现",
-        "无典型皮质髓质分界扩散加权异常也可为NIID",
-        "NOTCH2NLC GGC重复扩增是诊断关键",
-        "电生理异常可见于无临床症状携带者"
-      ],
-      "intelligence": {
-        "studyType": "病例报告",
-        "population": "神经元核内包涵体病患者及其家族成员",
-        "keyFinding": "外周神经功能减退及NOTCH2NLC GGC重复扩增证实NIID，家族中无症状者亦有电生理异常",
-        "clinicalImplication": "增强了对NIID外周神经受累的认识，虽非重症肌无力（MG）核心研究但对鉴别诊断及家族筛查有参考价值",
-        "reviewFocus": "关注NIID临床表现异质性、诊断方法及家族性电生理异常特征"
-      },
-      "translationStatus": "translated",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101555/",
-      "trust": {
-        "sourceType": "PubMed",
-        "evidenceLevel": "文献摘要",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
-        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
-      },
-      "tags": [
-        "latest",
-        "PubMed",
-        "综合研究"
-      ]
-    },
-    {
-      "id": "latest-43101562",
-      "pmid": "43101562",
-      "title": "Generalized Myasthenia Gravis Identified During Evaluation for Streptococcal Pharyngitis: A Case Report.",
-      "journal": "Cureus",
-      "authors": "Kian Memari, Brianna Yanover, Sergio A Rodriguez, Joren Manuel, Shane Williams, Peter Cohen",
-      "date": "2026-10-01",
-      "indexedAt": "2026-11-27",
-      "issn": "2168-8184",
-      "eissn": "",
-      "abstract": "Myasthenia gravis is an autoimmune disorder of the neuromuscular junction characterized by fluctuating skeletal muscle weakness that worsens with exertion and improves with rest. Ocular manifestations, including ptosis and diplopia, are common early features, but generalized disease may also involve bulbar, limb, axial, or respiratory muscles. Because symptoms may be intermittent or occur alongside common acute illnesses, first-contact clinicians must avoid prematurely attributing fatigue or malaise to a concurrent infection when focal fatigable weakness is present. We present a case of a 50-year-old woman with hypertension, obesity, postmenopausal bleeding, and 12 lb of unintentional weight loss over three months who presented to an outpatient clinic with upper respiratory symptoms and generalized fatigue. Rapid antigen testing was positive for group A Streptococcus, and antibiotic therapy with amoxicillin was initiated. During the same evaluation, she reported several weeks of progressive right eyelid drooping, intermittent diplopia, worsening fatigue later in the day, evening gait difficulty, and slurred speech that became more noticeable during prolonged conversations. Examination demonstrated right-sided ptosis, preserved pupillary responses, and ocular misalignment worsened by sustained upward gaze. The ice-pack test improved right margin reflex distance 1 from 1 mm to 4 mm after two minutes of cooling. Given the combination of ocular, bulbar, and limb fatigability, the presentation was classified as generalized myasthenia gravis, Myasthenia Gravis Foundation of America class IIb. Acetylcholine receptor binding antibody was elevated at 8.6 nmol/L, repetitive nerve stimulation demonstrated a 17% decrement in compound muscle action potential amplitude with 3-Hz stimulation of the right facial nerve recording from the nasalis, and chest computed tomography showed no thymoma. Pyridostigmine was initiated at 30 mg orally three times daily and later increased to 60 mg three times daily as tolerated, with improvement in ptosis and dysarthria at two-week follow-up. This case highlights the importance of recognizing generalized myasthenia gravis when fatigable ptosis, diplopia, dysarthria, and end-of-day weakness coexist with a common acute infection. Streptococcal pharyngitis explained the patient's upper respiratory symptoms but did not explain the pattern of fluctuating ocular and bulbar weakness. Bedside fatigability testing, careful differential diagnosis, medication review, and urgent neurology referral are essential because infection can precipitate clinical worsening and myasthenic crisis.",
-      "zhSummary": "本文报告了一例50岁女性在评估链球菌性咽喉炎过程中确诊广泛型重症肌无力的病例。患者早期表现包括右侧眼睑下垂、间歇性复视及晚间疲劳加重，体检冰敷试验阳性，抗乙酰胆碱受体抗体升高，电生理检查显示神经传导减退。胸部CT未见胸腺瘤。给予吡啶斯的明治疗后症状改善。该病例强调在急性感染背景下，临床应警惕疲劳性局灶性无力症状提示重症肌无力，及时鉴别诊断及神经科转诊的重要性。",
-      "keyPoints": [
-        "患者链球菌性咽喉炎伴随疲劳性眼睑下垂、复视等症状",
-        "乙酰胆碱受体抗体升高，3Hz神经重复刺激试验示幅度下降",
-        "吡啶斯的明治疗后眼睑下垂和构音障碍有所改善",
-        "感染可诱发重症肌无力症状加重，需警惕并急诊转诊"
-      ],
-      "intelligence": {
-        "studyType": "病例报告",
-        "population": "1例50岁女性，广泛型重症肌无力合并链球菌性咽喉炎",
-        "keyFinding": "患者表现为眼睑下垂、复视和疲劳性肌无力，抗乙酰胆碱受体抗体明显升高，电生理检查支持诊断，吡啶斯的明治疗有效改善症状",
-        "clinicalImplication": "提示临床医师在急性感染伴疲劳性肌无力症状时应考虑重症肌无力，避免误诊延误，并重视急性发作诱因及尽早神经科干预",
-        "reviewFocus": "病例诊断过程、体格及辅助检查特点、治疗方案及疗效评价建议重点审核"
-      },
-      "translationStatus": "translated",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43101562/",
-      "trust": {
-        "sourceType": "PubMed",
-        "evidenceLevel": "文献摘要",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
-        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
-      },
-      "tags": [
-        "latest",
-        "PubMed",
-        "综合研究"
-      ]
-    },
-    {
-      "id": "latest-43094089",
-      "pmid": "43094089",
-      "title": "Effectiveness of a Structured Nursing Intervention on Knowledge, Fatigue, Activities of Daily Living, and Self-Efficacy Among Patients With Myasthenia Gravis: A Quasi-Experimental Two-Group Study.",
-      "journal": "Nursing open",
-      "authors": "Eman Ali Metwaly Badr, Amal Hemed Hamad, Samah Elawady Bassam, Mohamed Goda Elbqry, Fatma Mohamed Elmansy",
-      "date": "2026-12-01",
-      "indexedAt": "2026-11-26",
-      "issn": "2054-1058",
-      "eissn": "2054-1058",
-      "abstract": "Myasthenia gravis is a chronic autoimmune neuromuscular disorder that negatively affects patients' physical functioning, daily activities, and psychological well-being. Patients commonly experience fatigue and reduced self-efficacy, which may impair their ability to perform activities of daily living independently. This study aimed to evaluate the effect of a structured nursing intervention on patients' knowledge, fatigue, activities of daily living, and self-efficacy among patients with myasthenia gravis. A quasi-experimental two-group design was conducted in the neurological department at Zagazig University Hospitals, Egypt, following the TREND reporting guidelines. A purposive sample of 80 adults with myasthenia gravis was sequentially allocated to a control group (n = 40) followed by a study group (n = 40) to minimize contamination. Data were collected using the Patient Interviewing Questionnaire, Myasthenia Gravis Fatigue Scale, Myasthenia Gravis Activities of Daily Living Scale, and General Self-Efficacy Scale. Continuous outcome scores were analysed using linear mixed-effects models incorporating group, time, and group × time interactions, with adjustment for relevant baseline covariates. Compared with the control group, patients in the study group demonstrated greater improvements over time in knowledge and self-efficacy and greater reductions in fatigue and MG-ADL impairment. Adjusted linear mixed-effects analyses showed significant group × time interactions for knowledge (B = 11.10, 95% CI: 10.31-11.89), fatigue (B = -41.25, 95% CI: -44.86 to -37.64), MG-ADL impairment (B = -10.72, 95% CI: -12.05 to -9.39), and self-efficacy (B = 17.84, 95% CI: 15.91-19.77), all p < 0.001. The findings provide preliminary evidence that the structured nursing intervention was associated with improvements in knowledge, fatigue, MG-ADL impairment, and self-efficacy among patients with myasthenia gravis. Given the non-randomized design and baseline group differences, causal attribution remains limited. Further adequately powered randomized controlled trials or rigorously controlled prospective studies are needed to confirm these findings.",
-      "zhSummary": "本研究采用拟准实验设计，评估结构化护理干预对重症肌无力患者知识水平、疲劳感、日常生活活动能力及自我效能的影响。研究在埃及Zagazig大学神经科进行，80名患者分为对照组和研究组，使用多种量表评估。结果显示干预组在知识和自我效能上有显著提升，疲劳和日常生活能力受损显著减少。鉴于非随机分配和基线差异，结果的因果解释存在局限，需进一步随机对照试验验证。",
-      "keyPoints": [
-        "结构化护理干预改善重症肌无力患者知识和自我效能",
-        "干预组患者疲劳感显著降低，日常生活活动能力改善",
-        "研究采用非随机分组，因果关系解释有限",
-        "需通过随机对照试验进一步确认效果"
-      ],
-      "intelligence": {
-        "studyType": "拟准实验设计两组研究",
-        "population": "重症肌无力患者，埃及Zagazig大学医院神经科成人患者",
-        "keyFinding": "干预组知识(B=11.10)、疲劳(B=-41.25)、日常生活能力(B=-10.72)、自我效能(B=17.84)较对照组改善显著，均p<0.001",
-        "clinicalImplication": "结构化护理可能有助于缓解重症肌无力患者疲劳，提升自我管理和日常功能，需更多高质量试验确认以指导临床护理实践",
-        "reviewFocus": "关注干预设计、非随机分配的潜在影响、主要终点测量（疲劳、知识、自我效能、日常生活功能）及统计分析方法"
-      },
-      "translationStatus": "translated",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094089/",
-      "trust": {
-        "sourceType": "PubMed",
-        "evidenceLevel": "文献摘要",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
-        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
-      },
-      "tags": [
-        "latest",
-        "PubMed",
-        "综合研究"
-      ]
-    },
-    {
-      "id": "latest-43094542",
-      "pmid": "43094542",
-      "title": "Symptom network structure and its association with quality of life in myasthenia gravis: a cross-sectional study.",
-      "journal": "Frontiers in neurology",
-      "authors": "Yaoyi Huang, Yinxuan Wang, Xunnuo Cai, Hailing Bu, Yunying Yang, Yuying Yan",
-      "date": "2026-01-01",
-      "indexedAt": "2026-11-26",
-      "issn": "1664-2295",
-      "eissn": "1664-2295",
-      "abstract": "Myasthenia gravis (MG) is characterized by heterogeneous symptoms that often co-occur and may collectively impair quality of life (QOL). This study aimed to characterize symptom burden and symptom interrelationships in patients with MG and to examine the associations between symptom clusters and QOL. In this cross-sectional study, 220 patients with MG recruited from a tertiary hospital in China between March 2025 and February 2026 completed the Myasthenia Gravis Symptom Cluster Scale and the 15-item Myasthenia Gravis Quality of Life Scale. Network analysis was used to estimate symptom interrelationships, identify central and bridge symptoms, and assess node predictability. Hierarchical linear regression was performed to examine symptom clusters independently associated with QOL. The most prevalent symptoms were ptosis, upper limb weakness, diplopia, anxiety, and lower limb weakness. Dysphagia had the highest estimated strength and expected influence. Anxiety had the highest bridge strength, and the psychological symptom cluster showed the highest centrality in the symptom-cluster network. Greater generalized and psychological symptom-cluster burden was independently associated with poorer QOL. Dysphagia and anxiety may warrant priority assessment in patients with MG. The observed associations of psychological and generalized symptom clusters with QOL warrant further examination in longitudinal and intervention studies.",
-      "zhSummary": "本研究针对重症肌无力（MG）患者的症状负担及其相互关系进行了网络分析，并探讨了症状簇与生活质量（QOL）的关联。采用横断面设计，纳入220例MG患者，使用MG症状簇量表和MG生活质量量表。结果显示眼睑下垂、上肢无力、复视、焦虑和下肢无力为最常见症状，吞咽困难具有最高的症状强度，焦虑为连接症状簇的桥梁症状，心理症状簇在网络中中心性最高；广泛性和心理症状簇负担越重，生活质量越差。研究提示应重点关注吞咽困难和焦虑。研究结果来自单中心横断面，因果关系需进一步纵向和干预研究验证。",
-      "keyPoints": [
-        "MG患者常见症状包括眼睑下垂和焦虑等。",
-        "吞咽困难是症状网络中影响力最大的症状。",
-        "心理症状簇是症状网络中的关键中心和桥梁。",
-        "广泛性与心理症状负担越重，生活质量越差。"
-      ],
-      "intelligence": {
-        "studyType": "横断面研究",
-        "population": "220例中国三级医院重症肌无力患者",
-        "keyFinding": "吞咽困难和焦虑为核心症状，且心理和广泛性症状负担与生活质量负相关",
-        "clinicalImplication": "提示临床评估中应优先关注吞咽困难和焦虑，心理症状管理可能有助改善MG患者生活质量",
-        "reviewFocus": "重点复核症状网络分析方法、症状簇划分及其与生活质量的独立关联分析"
-      },
-      "translationStatus": "translated",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094542/",
-      "trust": {
-        "sourceType": "PubMed",
-        "evidenceLevel": "文献摘要",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
-        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
-      },
-      "tags": [
-        "latest",
-        "PubMed",
-        "队列与预后"
-      ]
-    },
-    {
-      "id": "latest-43090395",
-      "pmid": "43090395",
-      "title": "Beyond Lipid-Lowering and Stroke Prevention: Unraveling the Role of Statins in Neurological Diseases.",
-      "journal": "Metabolites",
-      "authors": "Nikolaos Nektarios Karamanolis, Natalia G Vallianou, Maria Dalamaga, Apostolos Evangelopoulos, Myrsini Ronioti, Dimitris C Kounatidis",
-      "date": "2026-11-05",
-      "indexedAt": "2026-11-26",
-      "issn": "2218-1989",
-      "eissn": "",
-      "abstract": "Background: Statins are established therapies for reducing cardiovascular and cerebrovascular risk. Beyond their lipid-lowering effects, they exert pleiotropic actions, including anti-inflammatory, immunomodulatory, antioxidant, anti-apoptotic, and vascular effects. Methods: This narrative review explores the effects of statins in a range of characteristic neurological disorders beyond stroke prevention, encompassing migraine, neurodegenerative and neuroinflammatory diseases, myasthenia gravis (MG), traumatic brain injury (TBI), brain tumors, epilepsy, and peripheral neuropathy (PN). A literature search was conducted in PubMed, Embase, and Scopus, focusing on proposed mechanisms of action, clinical outcomes, and potential neurological adverse effects. Results: Research suggests potential benefits of statins in migraine, TBI and its complications, brain tumors, and epilepsy. Favorable findings have also been reported in neurodegenerative and neuroinflammatory conditions, including Parkinson's disease, Huntington's disease, and multiple sclerosis. Despite earlier concerns regarding a possible association between statin use and an increased risk of dementia, subsequent studies have challenged this association, with some suggesting even a protective effect. Potential neurological adverse effects also warrant attention, particularly the reported association between statin exposure and new-onset or worsening MG. In contrast, data linking statin use to amyotrophic lateral sclerosis and PN are controversial and do not support causality. Interpretation of the available findings is complicated by heterogeneity in statin type and lipophilicity, dosage, treatment duration, disease stage, and study design. Clinical evidence is derived predominantly from observational studies, which are susceptible to confounding and other methodological limitations. Randomized controlled trials remain relatively few, with some further limited by small sample sizes. Conclusions: The pleiotropic properties of statins provide a rationale for investigating their potential therapeutic role across a broad spectrum of neurological disorders. Nevertheless, the available evidence remains heterogeneous and, in several conditions, conflicting. Further adequately powered randomized controlled trials are needed to establish whether statins translate their proposed pleiotropic effects into clinically meaningful benefits in specific neurological disorders and to better characterize their potential neurological risks.",
-      "zhSummary": "本综述通过PubMed等数据库文献检索，探讨了他汀类药物在偏头痛、神经退行性和神经炎症性疾病、重症肌无力（MG）、创伤性脑损伤、脑肿瘤、癫痫及周围神经病等多种神经疾病中的潜在作用。研究显示他汀可能对偏头痛、创伤性脑损伤及其并发症、脑肿瘤和癫痫有一定益处，帕金森病、亨廷顿病和多发性硬化症等神经疾病亦有积极报道。早期关于他汀与痴呆风险增加的担忧被后续研究质疑部分研究甚至提示保护作用。神经系统不良反应中需关注他汀与MG新发或加重的相关报道，但与肌萎缩侧索硬化及周围神经病的关系尚不明确。现有证据多为观察性研究，存在异质性及方法学限制，RCT较少且样本有限，需进一步高质量研究确认他汀的临床价值及安全性。",
-      "keyPoints": [
-        "他汀可能对多种神经疾病具有潜在益处",
-        "他汀与MG新发或加重存在相关报道",
-        "他汀与痴呆风险关系尚存争议",
-        "现有研究多为观察性，RCT证据有限"
-      ],
-      "intelligence": {
-        "studyType": "叙述性综述",
-        "population": "多种脑神经疾病患者，包括MG",
-        "keyFinding": "他汀在神经疾病中的多效性作用复杂，他汀与MG发病或恶化的关联值得关注，痴呆相关性结果不一致",
-        "clinicalImplication": "他汀对MG患者可能存在神经毒性风险，提示临床需警惕其新发或加重，且应重视潜在安全性监测",
-        "reviewFocus": "详评他汀多靶点机制、临床效果及神经系统安全事件，特别关注MG相关神经不良反应的证据与研究设计"
-      },
-      "translationStatus": "translated",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43090395/",
-      "trust": {
-        "sourceType": "PubMed",
-        "evidenceLevel": "文献摘要",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
-        "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
-      },
-      "tags": [
-        "latest",
-        "PubMed",
-        "综合研究"
-      ]
-    },
-    {
-      "id": "latest-43094283",
-      "pmid": "43094283",
-      "title": "A Pediatric Case of Systemic Lupus Erythematosus With Anti-MuSK Antibody-Positive Myasthenia Gravis.",
-      "journal": "Pediatrics international : official journal of the Japan Pediatric Society",
-      "authors": "Masato Ozaki, Kazuo Kubota, Tomoki Yamauchi, Mayuka Shiraki, Saori Endo, Norio Kawamoto",
-      "date": "2026-01-01",
-      "indexedAt": "2026-11-26",
-      "issn": "1442-200X",
-      "eissn": "1442-200X",
-      "abstract": "",
-      "zhSummary": "PubMed 记录暂未提供摘要。请打开原文查看全文或出版商页面。",
-      "keyPoints": [],
-      "intelligence": {
-        "studyType": "PubMed 记录无摘要",
-        "population": "",
-        "keyFinding": "",
-        "clinicalImplication": "",
-        "reviewFocus": "打开 PubMed 原文或出版商页面，确认题目、文章类型和全文内容。"
-      },
-      "translationStatus": "no-abstract",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43094283/",
-      "trust": {
-        "sourceType": "PubMed",
-        "evidenceLevel": "文献摘要",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-04",
+        "lastChecked": "2026-12-05",
         "reviewNote": "自动抓取 PubMed 记录；中文摘要或要点需结合英文摘要和全文复核。"
       },
       "tags": [
@@ -1483,8 +1403,8 @@
     }
   ],
   "updateRun": {
-    "runStartedAt": "2026-12-04T01:59:01.837Z",
-    "runFinishedAt": "2026-12-04T02:03:23.705Z",
+    "runStartedAt": "2026-12-05T09:00:51.063Z",
+    "runFinishedAt": "2026-12-05T09:04:08.997Z",
     "scope": "all",
     "status": "success",
     "failedSources": []
