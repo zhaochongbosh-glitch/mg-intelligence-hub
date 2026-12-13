@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-12T15:37:14.076Z",
+  "updatedAt": "2026-12-13T14:28:40.535Z",
   "provenance": {
     "sourceType": "PubMed Affiliation",
     "evidenceLevel": "文献索引",
-    "reviewStatus": "自动更新",
-    "lastChecked": "2026-12-12",
+    "reviewStatus": "沿用旧数据",
+    "lastChecked": "2026-12-13",
     "reviewNote": "中国研究者/机构通过 PubMed 机构字段近似识别，仍需人工查看原文记录确认。"
   },
   "updatePolicy": {
@@ -3117,10 +3117,12 @@
     }
   ],
   "updateRun": {
-    "runStartedAt": "2026-12-12T15:34:35.378Z",
-    "runFinishedAt": "2026-12-12T15:37:14.076Z",
+    "runStartedAt": "2026-12-13T14:25:28.263Z",
+    "runFinishedAt": "2026-12-13T14:28:40.535Z",
     "scope": "all",
-    "status": "success",
-    "failedSources": []
+    "status": "partial",
+    "failedSources": [
+      "china-research"
+    ]
   }
 }

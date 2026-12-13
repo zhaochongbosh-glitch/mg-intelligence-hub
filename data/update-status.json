@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-12T15:37:41.017Z",
-  "runStartedAt": "2026-12-12T15:34:35.378Z",
-  "runFinishedAt": "2026-12-12T15:37:41.017Z",
+  "updatedAt": "2026-12-13T14:29:07.287Z",
+  "runStartedAt": "2026-12-13T14:25:28.263Z",
+  "runFinishedAt": "2026-12-13T14:29:07.287Z",
   "scope": "all",
-  "status": "success",
+  "status": "partial",
   "sources": [
     {
       "name": "fda-rss",
@@ -11,8 +11,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版 FDA RSS 命中条目。",
       "status": "success",
-      "startedAt": "2026-12-12T15:34:35.386Z",
-      "finishedAt": "2026-12-12T15:34:35.626Z",
+      "startedAt": "2026-12-13T14:25:28.274Z",
+      "finishedAt": "2026-12-13T14:25:28.502Z",
       "count": 0
     },
     {
@@ -21,8 +21,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版 PubMed 文献信息流。",
       "status": "success",
-      "startedAt": "2026-12-12T15:34:35.386Z",
-      "finishedAt": "2026-12-12T15:34:36.348Z",
+      "startedAt": "2026-12-13T14:25:28.274Z",
+      "finishedAt": "2026-12-13T14:25:29.228Z",
       "count": 16
     },
     {
@@ -31,19 +31,19 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版近 7 天研究摘要。",
       "status": "success",
-      "startedAt": "2026-12-12T15:34:36.747Z",
-      "finishedAt": "2026-12-12T15:37:10.964Z",
-      "count": 24
+      "startedAt": "2026-12-13T14:25:29.628Z",
+      "finishedAt": "2026-12-13T14:28:35.086Z",
+      "count": 27
     },
     {
       "name": "china-research",
       "type": "automatic",
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版中国研究列表。",
-      "status": "success",
-      "startedAt": "2026-12-12T15:37:11.364Z",
-      "finishedAt": "2026-12-12T15:37:14.076Z",
-      "count": 100
+      "status": "failed",
+      "startedAt": "2026-12-13T14:28:35.486Z",
+      "finishedAt": "2026-12-13T14:28:40.534Z",
+      "error": "terminated"
     },
     {
       "name": "huashan-team",
@@ -51,8 +51,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版华山 MG 团队论文列表。",
       "status": "success",
-      "startedAt": "2026-12-12T15:37:14.476Z",
-      "finishedAt": "2026-12-12T15:37:40.804Z",
+      "startedAt": "2026-12-13T14:28:40.935Z",
+      "finishedAt": "2026-12-13T14:29:07.141Z",
       "count": 111
     },
     {
@@ -61,8 +61,8 @@
       "frequency": "DAILY",
       "fallbackPolicy": "失败时保留上一版临床试验雷达。",
       "status": "success",
-      "startedAt": "2026-12-12T15:37:40.805Z",
-      "finishedAt": "2026-12-12T15:37:41.004Z",
+      "startedAt": "2026-12-13T14:29:07.142Z",
+      "finishedAt": "2026-12-13T14:29:07.271Z",
       "count": 30
     }
   ],
@@ -74,13 +74,13 @@
     },
     {
       "file": "data/latest-research.json",
-      "count": 25,
+      "count": 28,
       "status": "success"
     },
     {
       "file": "data/china-research.json",
       "count": 100,
-      "status": "success"
+      "status": "partial"
     },
     {
       "file": "data/huashan-team.json",
