@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T07:33:06.501Z",
+  "updatedAt": "2026-12-23T07:15:57.686Z",
   "provenance": {
     "sourceType": "ClinicalTrials.gov",
     "evidenceLevel": "试验登记",
     "reviewStatus": "自动更新",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-23",
     "reviewNote": "登记状态、入组地区和完成日期可能变化；疗效结论需等待结果披露或论文发表。"
   },
   "updatePolicy": {
@@ -37,12 +37,12 @@
       ],
       "startDate": "",
       "completionDate": "",
-      "lastUpdate": "2026-12-22",
+      "lastUpdate": "2026-12-23",
       "trust": {
         "sourceType": "ChiCTR",
         "evidenceLevel": "中国试验注册入口",
         "reviewStatus": "人工复核入口",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "ChiCTR 页面可能需要验证，当前作为人工检索入口；命中试验需逐条核对注册号、版本、研究状态和入排标准。"
       },
       "url": "https://www.chictr.org.cn/"
@@ -74,10 +74,144 @@
         "sourceType": "ChiCTR",
         "evidenceLevel": "中国试验注册",
         "reviewStatus": "待复核",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "来自 ChiCTR 公开索引线索；因官网可能触发访问验证，需人工打开原始记录核对版本和状态。"
       },
       "url": "https://www.chictr.org.cn/hvshowproject.html?id=156285&v=1.5"
+    },
+    {
+      "id": "NCT08008975",
+      "nctId": "NCT08008975",
+      "registry": "ClinicalTrials.gov",
+      "title": "MIL62 in Generalized Myasthenia Gravis",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE3",
+      "mechanism": "其他/观察性",
+      "sponsor": "Beijing Mabworks Biotech Co., Ltd.",
+      "interventions": [
+        "MIL62",
+        "Placebo"
+      ],
+      "conditions": [
+        "Generalized Myasthenia Gravis"
+      ],
+      "countries": [
+        "China"
+      ],
+      "startDate": "2026-12",
+      "completionDate": "2032-09",
+      "lastUpdate": "2026-12-22",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT08008975"
+    },
+    {
+      "id": "NCT06414954",
+      "nctId": "NCT06414954",
+      "registry": "ClinicalTrials.gov",
+      "title": "Safety and Efficacy of 3 Dose Levels of NMD670 in Adult Patients With Myasthenia Gravis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE2",
+      "mechanism": "其他/观察性",
+      "sponsor": "NMD Pharma A/S",
+      "interventions": [
+        "NMD670",
+        "Placebo"
+      ],
+      "conditions": [
+        "Myasthenia Gravis",
+        "Myasthenia Gravis, MuSK"
+      ],
+      "countries": [
+        "United States",
+        "Denmark",
+        "France",
+        "Georgia",
+        "Italy",
+        "Netherlands",
+        "Poland",
+        "Serbia"
+      ],
+      "startDate": "2024-05-16",
+      "completionDate": "2026-12",
+      "lastUpdate": "2026-12-22",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT06414954"
+    },
+    {
+      "id": "NCT07653984",
+      "nctId": "NCT07653984",
+      "registry": "ClinicalTrials.gov",
+      "title": "Cohort Study on Neuroimmune Diseases in the Reproductive Age",
+      "status": "RECRUITING",
+      "phase": "Not specified",
+      "mechanism": "其他/观察性",
+      "sponsor": "Third Affiliated Hospital, Sun Yat-Sen University",
+      "interventions": [],
+      "conditions": [
+        "Neuromyelitis Optica Spectrum Disorders (NMOSD)",
+        "Multiple Sclerosis",
+        "Autoimmune Encephalitis",
+        "Myasthenia Gravis",
+        "Guillain-Barré Syndrome (GBS)",
+        "Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease (MOGAD)"
+      ],
+      "countries": [
+        "China"
+      ],
+      "startDate": "2024-04-21",
+      "completionDate": "2030-04",
+      "lastUpdate": "2026-12-22",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT07653984"
+    },
+    {
+      "id": "NCT07673744",
+      "nctId": "NCT07673744",
+      "registry": "ClinicalTrials.gov",
+      "title": "A Study to Evaluate the Efficacy and Safety of Maintenance Ublituximab Following Induction With Efgartigimod Administration in Participants With Myasthenia Gravis (MG)",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "mechanism": "FcRn",
+      "sponsor": "TG Therapeutics, Inc.",
+      "interventions": [
+        "Ublituximab",
+        "Placebo"
+      ],
+      "conditions": [
+        "Myasthenia Gravis"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "startDate": "2027-01-01",
+      "completionDate": "2030-01-01",
+      "lastUpdate": "2026-12-21",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT07673744"
     },
     {
       "id": "NCT06392386",
@@ -111,41 +245,10 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT06392386"
-    },
-    {
-      "id": "NCT07673744",
-      "nctId": "NCT07673744",
-      "registry": "ClinicalTrials.gov",
-      "title": "A Study to Evaluate the Efficacy and Safety of Maintenance Ublituximab Following Induction With Efgartigimod Administration in Participants With Myasthenia Gravis (MG)",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "mechanism": "FcRn",
-      "sponsor": "TG Therapeutics, Inc.",
-      "interventions": [
-        "Ublituximab",
-        "Placebo"
-      ],
-      "conditions": [
-        "Myasthenia Gravis"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "startDate": "2027-01-01",
-      "completionDate": "2030-01-01",
-      "lastUpdate": "2026-12-21",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT07673744"
     },
     {
       "id": "NCT05265273",
@@ -175,10 +278,52 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT05265273"
+    },
+    {
+      "id": "NCT07673627",
+      "nctId": "NCT07673627",
+      "registry": "ClinicalTrials.gov",
+      "title": "ADAPT Forward 2 - ISA2 - a Study to Evaluate the Safety, Tolerability and Efficacy of Empasiprubart IV Monotherapy in Participants With AChR-Ab Seropositive Generalized Myasthenia Gravis",
+      "status": "RECRUITING",
+      "phase": "PHASE2",
+      "mechanism": "FcRn",
+      "sponsor": "argenx",
+      "interventions": [
+        "Empasiprubart IV",
+        "Placebo IV",
+        "Efgartigimod PH20 SC PFS"
+      ],
+      "conditions": [
+        "AChR-Ab Seropositive Generalized Myasthenia Gravis",
+        "Myasthenia Gravis (MG)",
+        "MG - Myasthenia Gravis",
+        "gMG"
+      ],
+      "countries": [
+        "United States",
+        "Belgium",
+        "Germany",
+        "Greece",
+        "Italy",
+        "Japan",
+        "Netherlands",
+        "Poland"
+      ],
+      "startDate": "2026-07-10",
+      "completionDate": "2028-04",
+      "lastUpdate": "2026-12-16",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT07673627"
     },
     {
       "id": "NCT07294170",
@@ -220,7 +365,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07294170"
@@ -250,45 +395,10 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07246564"
-    },
-    {
-      "id": "NCT06298565",
-      "nctId": "NCT06298565",
-      "registry": "ClinicalTrials.gov",
-      "title": "A Non-interventional, Post-authorisation Safety Study of Patients Treated With Efgartigimod Alfa",
-      "status": "RECRUITING",
-      "phase": "Not specified",
-      "mechanism": "FcRn",
-      "sponsor": "argenx",
-      "interventions": [
-        "efgartigimod"
-      ],
-      "conditions": [
-        "Myasthenia Gravis"
-      ],
-      "countries": [
-        "United States",
-        "Austria",
-        "Belgium",
-        "Germany",
-        "Italy",
-        "Spain"
-      ],
-      "startDate": "2024-11-04",
-      "completionDate": "2034-06",
-      "lastUpdate": "2026-12-16",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT06298565"
     },
     {
       "id": "NCT05556096",
@@ -323,52 +433,45 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT05556096"
     },
     {
-      "id": "NCT07673627",
-      "nctId": "NCT07673627",
+      "id": "NCT06298565",
+      "nctId": "NCT06298565",
       "registry": "ClinicalTrials.gov",
-      "title": "ADAPT Forward 2 - ISA2 - a Study to Evaluate the Safety, Tolerability and Efficacy of Empasiprubart IV Monotherapy in Participants With AChR-Ab Seropositive Generalized Myasthenia Gravis",
+      "title": "A Non-interventional, Post-authorisation Safety Study of Patients Treated With Efgartigimod Alfa",
       "status": "RECRUITING",
-      "phase": "PHASE2",
+      "phase": "Not specified",
       "mechanism": "FcRn",
       "sponsor": "argenx",
       "interventions": [
-        "Empasiprubart IV",
-        "Placebo IV",
-        "Efgartigimod PH20 SC PFS"
+        "efgartigimod"
       ],
       "conditions": [
-        "AChR-Ab Seropositive Generalized Myasthenia Gravis",
-        "Myasthenia Gravis (MG)",
-        "MG - Myasthenia Gravis",
-        "gMG"
+        "Myasthenia Gravis"
       ],
       "countries": [
         "United States",
+        "Austria",
         "Belgium",
         "Germany",
-        "Greece",
         "Italy",
-        "Japan",
-        "Netherlands",
-        "Poland"
+        "Spain"
       ],
-      "startDate": "2026-07-10",
-      "completionDate": "2028-04",
+      "startDate": "2024-11-04",
+      "completionDate": "2034-06",
       "lastUpdate": "2026-12-16",
       "trust": {
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
-      "url": "https://clinicaltrials.gov/study/NCT07673627"
+      "url": "https://clinicaltrials.gov/study/NCT06298565"
     },
     {
       "id": "NCT06558279",
@@ -403,7 +506,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT06558279"
@@ -442,7 +545,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT06463587"
@@ -476,7 +579,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07337785"
@@ -506,10 +609,77 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07677852"
+    },
+    {
+      "id": "NCT07463521",
+      "nctId": "NCT07463521",
+      "registry": "ClinicalTrials.gov",
+      "title": "A Study to Evaluate the Efficacy and Safety of Rozanolixizumab in Adult Participants With Ocular Myasthenia Gravis",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "mechanism": "FcRn",
+      "sponsor": "UCB Biopharma SRL",
+      "interventions": [
+        "Rozanolixizumab",
+        "Placebo"
+      ],
+      "conditions": [
+        "Ocular Myasthenia Gravis"
+      ],
+      "countries": [
+        "United States",
+        "Canada",
+        "China",
+        "France",
+        "Georgia",
+        "Germany",
+        "Japan",
+        "Poland"
+      ],
+      "startDate": "2026-05-27",
+      "completionDate": "2029-01-22",
+      "lastUpdate": "2026-12-04",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT07463521"
+    },
+    {
+      "id": "NCT06743490",
+      "nctId": "NCT06743490",
+      "registry": "ClinicalTrials.gov",
+      "title": "Capturing Key MG-symptoms Using Smartphone Recordings.",
+      "status": "RECRUITING",
+      "phase": "Not specified",
+      "mechanism": "其他/观察性",
+      "sponsor": "Leiden University Medical Center",
+      "interventions": [],
+      "conditions": [
+        "Myasthenia Gravis",
+        "Fatigue"
+      ],
+      "countries": [
+        "Netherlands"
+      ],
+      "startDate": "2025-03-18",
+      "completionDate": "2027-01-30",
+      "lastUpdate": "2026-12-04",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT06743490"
     },
     {
       "id": "NCT07039916",
@@ -546,77 +716,10 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07039916"
-    },
-    {
-      "id": "NCT07463521",
-      "nctId": "NCT07463521",
-      "registry": "ClinicalTrials.gov",
-      "title": "A Study to Evaluate the Efficacy and Safety of Rozanolixizumab in Adult Participants With Ocular Myasthenia Gravis",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "mechanism": "FcRn",
-      "sponsor": "UCB Biopharma SRL",
-      "interventions": [
-        "Rozanolixizumab",
-        "Placebo"
-      ],
-      "conditions": [
-        "Ocular Myasthenia Gravis"
-      ],
-      "countries": [
-        "United States",
-        "Canada",
-        "China",
-        "France",
-        "Georgia",
-        "Germany",
-        "Japan",
-        "Poland"
-      ],
-      "startDate": "2026-05-27",
-      "completionDate": "2029-01-22",
-      "lastUpdate": "2026-12-04",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT07463521"
-    },
-    {
-      "id": "NCT06743490",
-      "nctId": "NCT06743490",
-      "registry": "ClinicalTrials.gov",
-      "title": "Capturing Key MG-symptoms Using Smartphone Recordings.",
-      "status": "RECRUITING",
-      "phase": "Not specified",
-      "mechanism": "其他/观察性",
-      "sponsor": "Leiden University Medical Center",
-      "interventions": [],
-      "conditions": [
-        "Myasthenia Gravis",
-        "Fatigue"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "startDate": "2025-03-18",
-      "completionDate": "2027-01-30",
-      "lastUpdate": "2026-12-04",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT06743490"
     },
     {
       "id": "NCT07939802",
@@ -642,7 +745,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07939802"
@@ -677,45 +780,10 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT05635266"
-    },
-    {
-      "id": "NCT07647510",
-      "nctId": "NCT07647510",
-      "registry": "ClinicalTrials.gov",
-      "title": "A Phase 3 Study to Evaluate Claseprubart in Adults With Generalized Myasthenia Gravis (EMERGE)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "mechanism": "其他/观察性",
-      "sponsor": "Dianthus Therapeutics",
-      "interventions": [
-        "Claseprubart",
-        "Placebo",
-        "Claseprubart",
-        "Placebo"
-      ],
-      "conditions": [
-        "Myasthenia Gravis, Generalized"
-      ],
-      "countries": [
-        "United States",
-        "Georgia",
-        "Ukraine"
-      ],
-      "startDate": "2026-06-29",
-      "completionDate": "2031-09",
-      "lastUpdate": "2026-12-01",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT07647510"
     },
     {
       "id": "NCT07968220",
@@ -750,10 +818,45 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07968220"
+    },
+    {
+      "id": "NCT07647510",
+      "nctId": "NCT07647510",
+      "registry": "ClinicalTrials.gov",
+      "title": "A Phase 3 Study to Evaluate Claseprubart in Adults With Generalized Myasthenia Gravis (EMERGE)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "mechanism": "其他/观察性",
+      "sponsor": "Dianthus Therapeutics",
+      "interventions": [
+        "Claseprubart",
+        "Placebo",
+        "Claseprubart",
+        "Placebo"
+      ],
+      "conditions": [
+        "Myasthenia Gravis, Generalized"
+      ],
+      "countries": [
+        "United States",
+        "Georgia",
+        "Ukraine"
+      ],
+      "startDate": "2026-06-29",
+      "completionDate": "2031-09",
+      "lastUpdate": "2026-12-01",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT07647510"
     },
     {
       "id": "NCT06680037",
@@ -780,7 +883,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT06680037"
@@ -807,7 +910,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07965152"
@@ -844,7 +947,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT06987539"
@@ -874,7 +977,7 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT05451212"
@@ -906,10 +1009,40 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT07954102"
+    },
+    {
+      "id": "NCT06909253",
+      "nctId": "NCT06909253",
+      "registry": "ClinicalTrials.gov",
+      "title": "Ravulizumab Treatment Outcomes in Patients With Generalized Myasthenia Gravis",
+      "status": "RECRUITING",
+      "phase": "Not specified",
+      "mechanism": "补体",
+      "sponsor": "AstraZeneca",
+      "interventions": [
+        "Ravulizumab"
+      ],
+      "conditions": [
+        "Myasthenia Gravis, Generalized"
+      ],
+      "countries": [
+        "Poland"
+      ],
+      "startDate": "2025-05-15",
+      "completionDate": "2029-12-31",
+      "lastUpdate": "2026-11-20",
+      "trust": {
+        "sourceType": "ClinicalTrials.gov",
+        "evidenceLevel": "试验登记",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
+      },
+      "url": "https://clinicaltrials.gov/study/NCT06909253"
     },
     {
       "id": "NCT06744920",
@@ -945,70 +1078,10 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT06744920"
-    },
-    {
-      "id": "NCT06909253",
-      "nctId": "NCT06909253",
-      "registry": "ClinicalTrials.gov",
-      "title": "Ravulizumab Treatment Outcomes in Patients With Generalized Myasthenia Gravis",
-      "status": "RECRUITING",
-      "phase": "Not specified",
-      "mechanism": "补体",
-      "sponsor": "AstraZeneca",
-      "interventions": [
-        "Ravulizumab"
-      ],
-      "conditions": [
-        "Myasthenia Gravis, Generalized"
-      ],
-      "countries": [
-        "Poland"
-      ],
-      "startDate": "2025-05-15",
-      "completionDate": "2029-12-31",
-      "lastUpdate": "2026-11-20",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT06909253"
-    },
-    {
-      "id": "NCT06909214",
-      "nctId": "NCT06909214",
-      "registry": "ClinicalTrials.gov",
-      "title": "A Study to Evaluate the Clinical Outcomes of Efgartigimod PH20 SC in Adults With New-onset Generalized Myasthenia Gravis (gMG)",
-      "status": "RECRUITING",
-      "phase": "PHASE4",
-      "mechanism": "FcRn",
-      "sponsor": "argenx",
-      "interventions": [
-        "Efgartigimod PH20 SC"
-      ],
-      "conditions": [
-        "New Onset Generalized Myasthenia Gravis (gMG)"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "startDate": "2025-04-17",
-      "completionDate": "2027-12",
-      "lastUpdate": "2026-11-19",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT06909214"
     },
     {
       "id": "NCT05150210",
@@ -1038,81 +1111,15 @@
         "sourceType": "ClinicalTrials.gov",
         "evidenceLevel": "试验登记",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
       },
       "url": "https://clinicaltrials.gov/study/NCT05150210"
-    },
-    {
-      "id": "NCT07304154",
-      "nctId": "NCT07304154",
-      "registry": "ClinicalTrials.gov",
-      "title": "Study of KITE-363 in Participants With Autoimmune Neurologic Diseases That Did Not Respond to Usual Treatment",
-      "status": "RECRUITING",
-      "phase": "PHASE1",
-      "mechanism": "其他/观察性",
-      "sponsor": "Kite, A Gilead Company",
-      "interventions": [
-        "KITE-363",
-        "Fludarabine",
-        "Cyclophosphamide"
-      ],
-      "conditions": [
-        "Chronic Inflammatory Demyelinating Polyneuropathy",
-        "Myasthenia Gravis",
-        "Multiple Sclerosis"
-      ],
-      "countries": [
-        "United States",
-        "Australia",
-        "Canada"
-      ],
-      "startDate": "2026-04-10",
-      "completionDate": "2031-12",
-      "lastUpdate": "2026-11-17",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT07304154"
-    },
-    {
-      "id": "NCT07936084",
-      "nctId": "NCT07936084",
-      "registry": "ClinicalTrials.gov",
-      "title": "Clinical Trial of GenSci136 in Patients With Myasthenia Gravis",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE1, PHASE2",
-      "mechanism": "其他/观察性",
-      "sponsor": "Changchun GeneScience Pharmaceutical Co., Ltd.",
-      "interventions": [
-        "GenSci136 for injection"
-      ],
-      "conditions": [
-        "Patients With MG (gMG and oMG)"
-      ],
-      "countries": [
-        "China"
-      ],
-      "startDate": "2026-12",
-      "completionDate": "2029-06",
-      "lastUpdate": "2026-11-13",
-      "trust": {
-        "sourceType": "ClinicalTrials.gov",
-        "evidenceLevel": "试验登记",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "登记信息用于研发监测，不代表疗效或安全性已获证实。"
-      },
-      "url": "https://clinicaltrials.gov/study/NCT07936084"
     }
   ],
   "updateRun": {
-    "runStartedAt": "2026-12-22T07:30:52.174Z",
-    "runFinishedAt": "2026-12-22T07:33:06.501Z",
+    "runStartedAt": "2026-12-23T07:13:41.163Z",
+    "runFinishedAt": "2026-12-23T07:15:57.686Z",
     "scope": "all",
     "status": "success",
     "failedSources": []

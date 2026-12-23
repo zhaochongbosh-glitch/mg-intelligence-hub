@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-22T07:32:37.880Z",
+  "updatedAt": "2026-12-23T07:15:30.975Z",
   "provenance": {
     "sourceType": "PubMed Affiliation",
     "evidenceLevel": "文献索引",
     "reviewStatus": "自动更新",
-    "lastChecked": "2026-12-22",
+    "lastChecked": "2026-12-23",
     "reviewNote": "中国研究者/机构通过 PubMed 机构字段近似识别，仍需人工查看原文记录确认。"
   },
   "updatePolicy": {
@@ -15,6 +15,99 @@
   "scopeNote": "自动检索 PubMed 中 MG 主题且作者机构字段命中 China、Chinese、Hong Kong、Taiwan 或 Macau 的论文；用于透明地近似识别中国研究者/中国机构相关研究。",
   "query": "(\"myasthenia gravis\"[Title/Abstract] OR \"generalized myasthenia gravis\"[Title/Abstract] OR \"ocular myasthenia\"[Title/Abstract]) AND (China[Affiliation] OR Chinese[Affiliation] OR \"Hong Kong\"[Affiliation] OR Taiwan[Affiliation] OR Macau[Affiliation])",
   "items": [
+    {
+      "id": "pubmed-43227734",
+      "pmid": "43227734",
+      "category": "中国研究",
+      "source": "PubMed China-affiliated",
+      "language": "en",
+      "date": "2026-12-20",
+      "indexedAt": "2026-12-22",
+      "title": "Probable acute bulbar thyrotoxic myopathy with suspected thyroid storm after methimazole-induced liver injury, managed with early thyroidectomy: a case report.",
+      "authors": "Fangfang Kan, Yuqian Jin, Conghui Liu, Xiao Zhang, Naijun Wu",
+      "journal": "Neuro endocrinology letters",
+      "issn": "2354-4716",
+      "eissn": "2354-4716",
+      "abstract": "Thyrotoxic myopathy usually causes slowly progressive proximal weakness. Rarely, it presents acutely with bulbar weakness, which can lead to aspiration pneumonia and respiratory failure. We report a probable case with suspected thyroid storm in a patient who could not take antithyroid drugs. A 55-year-old man with newly diagnosed Graves' disease stopped methimazole after 10 days because of pruritus and drug-induced liver injury. About three weeks later he developed rapidly progressive dysphagia, dysarthria, severe weakness of all four limbs, unsteady gait, delirium and hallucinations. Brain MRI and cerebrospinal fluid were normal. Aspiration pneumonia and respiratory failure required invasive ventilation (Days 4-5). The Burch-Wartofsky score was 55, but the Japan Thyroid Association criteria for thyroid storm were not met. Swallowing did not clearly improve with propranolol, intravenous hydrocortisone and three days of Lugol's iodine, and bilateral subtotal thyroidectomy was performed on Day 10. He resumed oral intake 9 days after surgery and was discharged on Day 25. Parathyroid hormone was low after surgery, with normal calcium. At 2 months, his modified Rankin Scale score was 1 and limb strength was Medical Research Council grade 5. Acute bulbar weakness can be the first sign of severe hyperthyroidism and may be mistaken for a brainstem stroke. When antithyroid drugs cannot be used, rapid preparation with iodine, a beta-blocker and glucocorticoids followed by thyroidectomy is a feasible option. Because myasthenia gravis was not excluded and several treatments were given together, the diagnosis remains probable and the specific contribution of surgery cannot be determined.",
+      "summary": "Thyrotoxic myopathy usually causes slowly progressive proximal weakness.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227734/",
+      "trust": {
+        "sourceType": "PubMed Affiliation",
+        "evidenceLevel": "文献索引",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
+      },
+      "tags": [
+        "中国研究",
+        "PubMed",
+        "综合研究"
+      ],
+      "topic": "综合研究",
+      "institutionHint": "North China University of Science and Technology Affiliated Hospital, Tangshan, China."
+    },
+    {
+      "id": "pubmed-43225167",
+      "pmid": "43225167",
+      "category": "中国研究",
+      "source": "PubMed China-affiliated",
+      "language": "en",
+      "date": "2026-01-01",
+      "indexedAt": "2026-12-22",
+      "title": "Cell-type-resolved eQTL analysis identifies SESN3 as a protective T-cell signal in myasthenia gravis.",
+      "authors": "Chenlu Hou, Rongjing Guo, Zhe Ruan, Ting Chang",
+      "journal": "Frontiers in immunology",
+      "issn": "1664-3224",
+      "eissn": "1664-3224",
+      "abstract": "Genome-wide association studies (GWAS) have identified myasthenia gravis (MG) risk loci, but the effector genes, regulatory directions, and relevant immune-cell types remain incompletely resolved. We therefore investigated cell-type-specific expression signals at MG risk loci. Single-cell cis-expression quantitative trait locus (cis-eQTL) data from 14 OneK1K immune cell types were integrated with MG GWAS summary statistics from 5,708 cases and 432,028 controls. The extended major histocompatibility complex (MHC) region was excluded before instrument selection and colocalization, and genotype-expression correlations were converted to per-allele exposure effects. Significant signals were summarized using linkage disequilibrium (LD)-based loci. SESN3 was further evaluated using donor-level pseudobulk analysis of an in-house peripheral blood mononuclear cell (PBMC) single-cell RNA sequencing (scRNA-seq) dataset comprising three controls and four patients, exact donor-label permutation, and quantitative real-time PCR (qPCR) with two reference genes in 15 controls and 17 patients. Among 7,328 post-exclusion gene-cell-type pairs, 39 reached a global false discovery rate (FDR) < 0.05. These included 33 lead variants consolidated into 13 LD-based loci, and 31 pairs showed strong colocalization (posterior probability for a shared causal variant [PP.H4] > 0.80). SESN3 was the only gene with strong colocalization in both CD4+ and CD8+ naïve/central memory T cells through the same variant, rs4409785 (PP.H4 = 0.9999 and 0.9998). Higher genetically predicted SESN3 expression was associated with lower MG risk, with per-allele odds ratios of 0.72 (95% confidence interval [CI], 0.65-0.79) and 0.65 (95% CI, 0.57-0.73), respectively. Donor-level SESN3 expression was lower in patients in both populations (log2 fold change, -1.09 and -1.12; exact donor-label P = 0.057 and 0.029), whereas the qPCR comparison showed the same direction but did not reach statistical significance (median, 0.679 in patients vs. 0.921 in controls; exact P = 0.089). After exclusion of the extended MHC region and conversion of eQTL effects to the per-allele scale, SESN3 was prioritized as the only gene supported in both CD4+ and CD8+ naïve/central memory T cells through the same protective genetic signal. Its lower disease-context expression was directionally consistent but did not provide statistically conclusive evidence.",
+      "summary": "Genome-wide association studies (GWAS) have identified myasthenia gravis (MG) risk loci, but the effector genes, regulatory directions, and relevant immune-cell types remain incompletely resolved.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225167/",
+      "trust": {
+        "sourceType": "PubMed Affiliation",
+        "evidenceLevel": "文献索引",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
+      },
+      "tags": [
+        "中国研究",
+        "PubMed",
+        "综合研究"
+      ],
+      "topic": "综合研究",
+      "institutionHint": "Department of Neurology, Tangdu Hospital, The Fourth Military Medical University, Xi'an, China."
+    },
+    {
+      "id": "pubmed-43225658",
+      "pmid": "43225658",
+      "category": "中国研究",
+      "source": "PubMed China-affiliated",
+      "language": "en",
+      "date": "2026-04-01",
+      "indexedAt": "2026-12-22",
+      "title": "Decades of Misdiagnosis as Myasthenia Gravis: Late-Onset POLG-Related Ophthalmoplegia Unveiled by Whole-Genome Sequencing.",
+      "authors": "Tanli Lu, Huadong Lv, Xiaodan Luo, Xiuying Liu",
+      "journal": "Clinical case reports",
+      "issn": "2050-0904",
+      "eissn": "",
+      "abstract": "A 55-year-old male developed POLG-related ophthalmoplegia in 2015 and was misdiagnosed with seronegative myasthenia gravis for 10 years. Whole-genome sequencing identified compound heterozygous POLG mutations, highlighting its value in diagnosing refractory neuromuscular disorders.",
+      "summary": "A 55-year-old male developed POLG-related ophthalmoplegia in 2015 and was misdiagnosed with seronegative myasthenia gravis for 10 years.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225658/",
+      "trust": {
+        "sourceType": "PubMed Affiliation",
+        "evidenceLevel": "文献索引",
+        "reviewStatus": "自动更新",
+        "lastChecked": "2026-12-23",
+        "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
+      },
+      "tags": [
+        "中国研究",
+        "PubMed",
+        "诊断与评估"
+      ],
+      "topic": "诊断与评估",
+      "institutionHint": "Department of Neurology The Tenth Affiliated Hospital of Guangxi Medical University (Qinzhou First People's Hospital) Qinzhou China."
+    },
     {
       "id": "pubmed-43218324",
       "pmid": "43218324",
@@ -35,7 +128,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -54,7 +147,7 @@
       "language": "en",
       "date": "2026-12-15",
       "indexedAt": "2026-12-15",
-      "title": "Fatal Spontaneous Triple M Syndrome Associated with Thymoma: A Case Report and Literature Review.",
+      "title": "Fatal spontaneous triple M syndrome associated with thymoma: A case report and literature review.",
       "authors": "Li-Ping Xu, Jian Wang, Na Lin",
       "journal": "The American journal of the medical sciences",
       "issn": "1538-2990",
@@ -66,7 +159,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -75,7 +168,7 @@
         "胸腺相关"
       ],
       "topic": "胸腺相关",
-      "institutionHint": "Rheumatology and Immunology department, The First Affiliated Hospital of Zhejiang Chinese Medical University (Zhejiang Provincial Hospital of Chinese Medicine), Hangzhou, Zhejiang, China."
+      "institutionHint": "Rheumatology and Immunology department, The First Affiliated Hospital of Zhejiang Chinese Medical University (Zhejiang Provincial Hospital of Chinese Medicine), No. 54 in You-dian Road, Hangzhou, Zhejiang, 310000, China."
     },
     {
       "id": "pubmed-43190543",
@@ -97,7 +190,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -128,7 +221,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -159,7 +252,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -190,7 +283,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -221,7 +314,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -252,7 +345,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -283,7 +376,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -314,7 +407,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -345,7 +438,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -376,7 +469,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -407,7 +500,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -438,7 +531,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -469,7 +562,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -500,7 +593,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -531,7 +624,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -562,7 +655,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -593,7 +686,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -624,7 +717,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -655,7 +748,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -686,7 +779,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -717,7 +810,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -748,7 +841,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -779,7 +872,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -810,7 +903,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -841,7 +934,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -872,7 +965,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -903,7 +996,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -934,7 +1027,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -965,7 +1058,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -996,7 +1089,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1027,7 +1120,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1058,7 +1151,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1089,7 +1182,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1120,7 +1213,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1151,7 +1244,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1182,7 +1275,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1213,7 +1306,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1244,7 +1337,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1275,7 +1368,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1306,7 +1399,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1337,7 +1430,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1368,7 +1461,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1399,7 +1492,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1430,7 +1523,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1461,7 +1554,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1492,7 +1585,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1523,7 +1616,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1554,7 +1647,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1585,7 +1678,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1616,7 +1709,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1647,7 +1740,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1678,7 +1771,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1709,7 +1802,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1740,7 +1833,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1771,7 +1864,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1802,7 +1895,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1833,7 +1926,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1864,7 +1957,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1895,7 +1988,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1926,7 +2019,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1957,7 +2050,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -1988,7 +2081,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2019,7 +2112,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2050,7 +2143,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2081,7 +2174,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2112,7 +2205,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2143,7 +2236,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2174,7 +2267,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2205,7 +2298,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2236,7 +2329,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2267,7 +2360,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2298,7 +2391,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2329,7 +2422,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2360,7 +2453,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2391,7 +2484,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2422,7 +2515,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2453,7 +2546,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2463,37 +2556,6 @@
       ],
       "topic": "免疫机制",
       "institutionHint": "Graduate Institute of Biodefense, National Defense Medical University, Taipei, 114201, Taiwan; iReal Biotechnology Inc., Hsinchu, 30060, Taiwan."
-    },
-    {
-      "id": "pubmed-42761102",
-      "pmid": "42761102",
-      "category": "中国研究",
-      "source": "PubMed China-affiliated",
-      "language": "en",
-      "date": "2026-01-01",
-      "indexedAt": "2026-09-19",
-      "title": "Case Report: Recurrent metastatic thymoma-associated multiple paraneoplastic syndromes: myasthenia gravis, dysgeusia, and acute intestinal pseudo-obstruction.",
-      "authors": "Yunlong Guo, Guangxin Zhang, Chengyan Jin",
-      "journal": "Frontiers in oncology",
-      "issn": "2234-943X",
-      "eissn": "",
-      "abstract": "Paraneoplastic syndromes (PNS) are frequently associated with thymoma. The unusual clustering of myasthenia gravis, dysgeusia, and AIPO during thymoma recurrence has been sparsely reported in the literature. We report the case of a man who developed pleural metastasis three years after thymoma resection and shortly thereafter experienced dysgeusia, ocular MG (diplopia and ophthalmoplegia), and AIPO. This triad has received limited documentation. Serum testing was positive for acetylcholine receptor antibody (AChR-Ab), anti-MURC antibody, and anti-recoverin antibody. After combined CAP chemotherapy and symptomatic pyridostigmine therapy, the pleural lesions regressed, and the ocular, taste, and gastrointestinal symptoms also resolved. This case illustrates that multisystem PNS can arise years after thymectomy and may cluster, emphasizing the need for early recognition and multidisciplinary, comprehensive management.",
-      "summary": "Paraneoplastic syndromes (PNS) are frequently associated with thymoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42761102/",
-      "trust": {
-        "sourceType": "PubMed Affiliation",
-        "evidenceLevel": "文献索引",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
-      },
-      "tags": [
-        "中国研究",
-        "PubMed",
-        "胸腺相关"
-      ],
-      "topic": "胸腺相关",
-      "institutionHint": "Department of Thoracic Surgery, Second Hospital of Jilin University, Changchun, China."
     },
     {
       "id": "pubmed-42727063",
@@ -2515,7 +2577,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2546,7 +2608,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2577,7 +2639,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2608,7 +2670,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2639,7 +2701,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2670,7 +2732,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2701,7 +2763,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2732,7 +2794,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2763,7 +2825,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2794,7 +2856,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2825,7 +2887,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2856,7 +2918,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2887,7 +2949,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2918,7 +2980,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2949,7 +3011,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -2980,7 +3042,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -3011,7 +3073,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -3042,7 +3104,7 @@
         "sourceType": "PubMed Affiliation",
         "evidenceLevel": "文献索引",
         "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
+        "lastChecked": "2026-12-23",
         "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
       },
       "tags": [
@@ -3052,73 +3114,11 @@
       ],
       "topic": "胸腺相关",
       "institutionHint": "Department of Neurology, West China Hospital, Sichuan University, No.37 Guo Xue Xiang, Chengdu 610041, Sichuan Province, China."
-    },
-    {
-      "id": "pubmed-42366592",
-      "pmid": "42366592",
-      "category": "中国研究",
-      "source": "PubMed China-affiliated",
-      "language": "en",
-      "date": "2026-11-01",
-      "indexedAt": "2026-06-29",
-      "title": "RAPSN/rapsyn aggregation-induced HSPA/HSP70-BAG3 aggrephagy maintains CHRN integrity in myasthenia gravis.",
-      "authors": "Yujia Liu, Guofang Xia, Huaiying Shi, Simeng Zhu, Hailong Li, Yifan Shi",
-      "journal": "Autophagy",
-      "issn": "1554-8635",
-      "eissn": "1554-8635",
-      "abstract": "Accelerated CHRN/AChR/nicotinic acetylcholine receptor internalization induced by auto-antibodies impairs neuromuscular junction transmission and contributes to myasthenia gravis (MG), a typical autoimmune disease. Although CHRN internalization is well established in MG pathogenesis, the downstream cellular events, especially those related to autophagy, remain poorly described. Here, we report that RAPSN/rapsyn, an intracellular CHRN-binding protein essential for its clustering, accumulates as aggregates in experimental autoimmune myasthenia gravis (EAMG) mice. In CHRN antibody-treated myotubes, RAPSN dissociates from internalized CHRN and forms aggregates due to exposure of its hydrophobic domains. These aggregates in turn impair the trafficking and membrane incorporation of newly synthesized CHRN, thereby exacerbating CHRN loss. Notably, the accumulation of RAPSN aggregates facilitates formation of HSPA/HSP70-BAG3 complex, which recognizes and transports the aggregates along microtubules to form perinuclear aggresomes for subsequent lysosomal degradation. Accordingly, pharmacological inhibition or knockdown of HSPA-BAG3 complex increases RAPSN aggregation, which participates in enhanced CHRN loss and worsened muscle weakness in EAMG mice. This study identifies HSPA-BAG3 aggrephagy as a protective mechanism that clears RAPSN aggregates to maintain CHRN integrity and suggests a potential therapeutic strategy for MG. Abbreviation: 3-MA: 3-methyladenine; AAV: adeno-associated virus; CASA: chaperone-assisted selective autophagy; CHRN/nicotinic acetylcholine receptor: cholinergic receptor nicotinic; CHRN-ab: CHRN antibodies; CHX: cycloheximide; CMAP: compound muscle action potential; CQ: chloroquine; EAMG: experimental autoimmune myasthenia gravis; ER: endoplasmic reticulum; GAS: gastrocnemius; MAP1LC3A/B: microtubule associated protein 1 light chain 3 alpha/beta; MG: myasthenia gravis; NMJ: neuromuscular junction; Rapa: rapamycin; RAPSN/rapsyn: receptor associated protein of the synapse; SQSTM1: sequestosome 1; TA: tibialis anterior; αBTX-A594: α-bungarotoxin-Alexa-594.",
-      "summary": "Accelerated CHRN/AChR/nicotinic acetylcholine receptor internalization induced by auto-antibodies impairs neuromuscular junction transmission and contributes to myasthenia gravis (MG), a typical autoimmune disease.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42366592/",
-      "trust": {
-        "sourceType": "PubMed Affiliation",
-        "evidenceLevel": "文献索引",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
-      },
-      "tags": [
-        "中国研究",
-        "PubMed",
-        "综合研究"
-      ],
-      "topic": "综合研究",
-      "institutionHint": "Department of Neurology, Songjiang Hospital Affiliated to Shanghai Jiao Tong University School of Medicine, Shanghai, China."
-    },
-    {
-      "id": "pubmed-42365147",
-      "pmid": "42365147",
-      "category": "中国研究",
-      "source": "PubMed China-affiliated",
-      "language": "en",
-      "date": "2026-08-01",
-      "indexedAt": "2026-06-27",
-      "title": "Extended Preoperative Immunotherapy Duration Reduces the Risk of Myasthenia Gravis Exacerbation for Patients with Thymoma: A Multicenter Retrospective Cohort Study.",
-      "authors": "Xianglin Chu, Jie Song, Nana Zhang, Huahua Zhong, Zhangyu Zou, Hui Wu",
-      "journal": "Neurology and therapy",
-      "issn": "2193-8253",
-      "eissn": "",
-      "abstract": "Patients with thymoma-associated myasthenia gravis (TAMG) frequently have a higher risk for clinical deterioration. Previous studies primarily focused on postoperative myasthenic crisis (MC), leaving intermediate and long-term MG outcomes after thymectomy largely unexplored. This study aimed to identify predictors of postoperative acute exacerbation within 1 year after thymectomy and explore the potential benefits of preoperative immunotherapies. This multicenter retrospective study enrolled 347 patients with TAMG from 1756 individuals between February 2008 and October 2024. The primary endpoint was defined as the occurrence of acute exacerbation within 1 year postoperatively. Statistical evaluation employed logistic regression, Cox proportional hazards models, receiver operating characteristic analysis, and Kaplan-Meier curves. Of the study cohort, 96 patients (27.7%) had postoperative acute exacerbation of MG within 1 year. Multivariate Cox regression analysis identified that preoperative Myasthenia Gravis Foundation of America (MGFA) III-V was an independent risk factor for postoperative acute exacerbation (hazard ratio, HR 3.913, P < 0.001); preoperative immunotherapy duration > 14 days was associated with a protective effect (HR 0.419, P < 0.001). Multivariate logistic regression analysis identified preoperative MGFA III-V (odds ratio, OR 0.392, P < 0.05), reduced rate of R0 resection (OR 0.440, P < 0.05), and postoperative acute exacerbation (OR 0.245, P < 0.001) as independent risk predictors for achieving minimal symptom expression (MSE) at 1 year postoperatively. A preoperative immunotherapy duration exceeding 14 days is crucial for improving postoperative outcomes for TAMG.",
-      "summary": "Patients with thymoma-associated myasthenia gravis (TAMG) frequently have a higher risk for clinical deterioration.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42365147/",
-      "trust": {
-        "sourceType": "PubMed Affiliation",
-        "evidenceLevel": "文献索引",
-        "reviewStatus": "自动更新",
-        "lastChecked": "2026-12-22",
-        "reviewNote": "中国研究者/机构由 PubMed 机构字段近似识别，需打开原文记录人工确认。"
-      },
-      "tags": [
-        "中国研究",
-        "PubMed",
-        "治疗与真实世界"
-      ],
-      "topic": "治疗与真实世界",
-      "institutionHint": "Huashan Rare Disease Center & Department of Neurology, Huashan Hospital, Shanghai Medical College, National Center for Neurological Disorders, Fudan University, Shanghai, China."
     }
   ],
   "updateRun": {
-    "runStartedAt": "2026-12-22T07:30:52.174Z",
-    "runFinishedAt": "2026-12-22T07:32:37.880Z",
+    "runStartedAt": "2026-12-23T07:13:41.163Z",
+    "runFinishedAt": "2026-12-23T07:15:30.975Z",
     "scope": "all",
     "status": "success",
     "failedSources": []
